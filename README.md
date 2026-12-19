@@ -43,6 +43,28 @@ Os CSVs vão para `dados/pnds_2023/`. O recorte padrão é Brasil, Centro-Oeste,
 
 ---
 
+## 🎓 Indicadores educacionais (INEP)
+
+IDEB e Saeb (2005 a 2025) e, de 2012 a 2025, aprovação, reprovação, abandono e distorção idade-série de Guapó, por município e por escola:
+
+```bash
+python scripts/baixar_educacao.py                                # carga completa (cerca de 2 GB de download)
+python scripts/baixar_educacao.py --anos 2025 --saida teste      # só um ano, em outra pasta
+python -m unittest discover -s tests                             # testes, sem acessar a rede
+```
+
+O resultado vai para `dados/educacao/indicadores.csv`, uma linha por valor, no formato definido em `scripts/schema_indicadores.py`. Os links e a data da consulta ficam em `fontes.json`. O arquivo só é substituído se todas as fontes forem lidas e validadas.
+
+Cuidados ao usar os números:
+
+- **Valor vazio não é zero**: a coluna `simbolo` traz a marca original do INEP (`--`, `-`, `ND`).
+- **Não compare escolas por um único ano**: em turmas pequenas, um só aluno muda muito a taxa.
+- **2020 e 2021** refletem a pandemia, e muitas redes adotaram aprovação automática.
+- **Abandono não é evasão**: abandono é deixar a escola durante o ano; evasão é não se matricular no ano seguinte.
+- As **metas do IDEB** vão só até 2021.
+
+---
+
 ## 🤝 OSCs ativas de Guapó
 
 Lista de associações, organizações religiosas e fundações com CNPJ ativo em Guapó, pela API [Minha Receita](https://minhareceita.org) (dados públicos da Receita Federal):
