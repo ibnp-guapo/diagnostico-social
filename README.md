@@ -1,6 +1,6 @@
 # Diagnóstico Social - IBNP Guapó
 
-Plataforma de inteligência territorial e diagnóstico social do município de **Guapó - GO** (código IBGE: `5209201`), desenvolvida para orientar e embasar a tomada de decisão das ações comunitárias, ministérios e projetos sociais da **Igreja Batista Nacional do Povo (IBNP)**.
+Plataforma de inteligência territorial e diagnóstico social do município de **Guapó - GO** (código IBGE: `5209200`), desenvolvida para orientar e embasar a tomada de decisão das ações comunitárias, ministérios e projetos sociais da **Igreja Batista Nacional da Paz de Guapó (IBNP)**.
 
 ---
 
@@ -25,6 +25,58 @@ Plataforma de inteligência territorial e diagnóstico social do município de *
    - Índice composto de vulnerabilidade social por bairro.
    - Matriz de priorização de ações sociais (Urgência Territorial × Capacidade Operacional).
    - Registro de acolhimentos comunitários em conformidade com a LGPD.
+
+---
+
+## 📥 Dados da PNDS 2023 (IBGE)
+
+Baixa as tabelas da Pesquisa Nacional de Demografia e Saúde pela API do SIDRA (requer só Python 3.10+):
+
+```bash
+python scripts/baixar_pnds.py               # todas as tabelas
+python scripts/baixar_pnds.py 10871         # só as tabelas informadas
+python scripts/baixar_pnds.py --todas-ufs   # todas as regiões, UFs e capitais
+python scripts/baixar_pnds.py --listar      # catálogo de tabelas
+```
+
+Os CSVs vão para `dados/pnds_2023/`. O recorte padrão é Brasil, Centro-Oeste, Goiás e Goiânia, conforme o que cada tabela publica. **A PNDS não publica dados de Guapó**: use os números como referência regional, não como retrato do município. Quando não há número, a coluna `Símbolo` traz a convenção do IBGE (`-`, `..`, `...`).
+
+---
+
+## 🎓 Indicadores educacionais (INEP)
+
+IDEB e Saeb (2005 a 2025) e, de 2012 a 2025, aprovação, reprovação, abandono e distorção idade-série de Guapó, por município e por escola:
+
+```bash
+python scripts/baixar_educacao.py                                # carga completa (cerca de 2 GB de download)
+python scripts/baixar_educacao.py --anos 2025 --saida teste      # só um ano, em outra pasta
+python -m unittest discover -s tests                             # testes, sem acessar a rede
+```
+
+O resultado vai para `dados/educacao/indicadores.csv`, uma linha por valor, no formato definido em `scripts/schema_indicadores.py`. Os links e a data da consulta ficam em `fontes.json`. O arquivo só é substituído se todas as fontes forem lidas e validadas.
+
+Cuidados ao usar os números:
+
+- **Valor vazio não é zero**: a coluna `simbolo` traz a marca original do INEP (`--`, `-`, `ND`).
+- **Não compare escolas por um único ano**: em turmas pequenas, um só aluno muda muito a taxa.
+- **2020 e 2021** refletem a pandemia, e muitas redes adotaram aprovação automática.
+- **Abandono não é evasão**: abandono é deixar a escola durante o ano; evasão é não se matricular no ano seguinte.
+- As **metas do IDEB** vão só até 2021.
+
+---
+
+## 🤝 OSCs ativas de Guapó
+
+Lista de associações, organizações religiosas e fundações com CNPJ ativo em Guapó, pela API [Minha Receita](https://minhareceita.org) (dados públicos da Receita Federal):
+
+```bash
+python scripts/atualizar_oscs.py              # grava a lista para revisão
+python scripts/atualizar_oscs.py --conferir   # só compara, sem gravar
+```
+
+A lista vai para `dados/oscs_guapo/oscs-ativas.csv`, e a data da consulta para `fonte.json`. Telefones, e-mails, endereços e dirigentes ficam de fora por causa da LGPD. **Revise os nomes antes de publicar**: a razão social pode conter o nome de uma pessoa.
+
+Todo dia 20, o GitHub Actions compara a lista com a Receita e, se algo mudou, abre uma issue só com as quantidades. Ele não altera a lista.
 
 ---
 
