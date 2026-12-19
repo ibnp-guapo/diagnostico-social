@@ -1,0 +1,6 @@
+{
+  "versao_schema": 1,
+  "codigo_ibge": "5209200",
+  "instrucoes": "Cadastre iniciativas comunitárias, esportivas e culturais pelo formulário em painel/terceiro_setor.html, exporte o JSON para este arquivo (sem telefone, e-mail, CPF ou nomes pessoais) e execute: python scripts/gerar_painel_terceiro_setor.py",
+  "iniciativas": []
+}
