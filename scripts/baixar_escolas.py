@@ -567,30 +567,30 @@ def gerar_mapa_html(escolas_geojson, bairros_geojson, municipio_geojson):
         integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <style>
     :root {{
-      --bg: #f8fafc;
+      --bg: #fbf8f3;
       --panel: #ffffff;
-      --ink: #0f172a;
+      --ink: #111c2d;
       --muted: #475569;
-      --border: #e2e8f0;
-      --municipal: #2563eb;
-      --estadual: #7c3aed;
-      --creche: #059669;
-      --alerta: #d97706;
+      --border: #ece6dc;
+      --municipal: #111c2d;
+      --estadual: #b7791f;
+      --creche: #64748b;
+      --alerta: #b61800;
     }}
     * {{ box-sizing: border-box; }}
     body {{
-      margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      margin: 0; font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
       color: var(--ink); background: var(--bg); display: flex; flex-direction: column; height: 100vh;
     }}
     header {{
-      background: #0f172a; color: #f8fafc; padding: 12px 20px;
+      background: #111c2d; color: #fbf8f3; padding: 12px 20px;
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
     }}
     header h1 {{ margin: 0; font-size: 1.05rem; font-weight: 700; }}
     header p {{ margin: 2px 0 0; font-size: 0.8rem; color: #cbd5e1; }}
     .nav-btns {{ display: flex; gap: 6px; flex-wrap: wrap; }}
     .nav-btns button {{
-      background: #1e293b; color: #e2e8f0; border: 1px solid #334155;
+      background: #1e293b; color: #ece6dc; border: 1px solid #334155;
       border-radius: 6px; padding: 6px 10px; font-size: 0.78rem; cursor: pointer;
     }}
     .nav-btns button:hover {{ background: #334155; }}
@@ -601,7 +601,7 @@ def gerar_mapa_html(escolas_geojson, bairros_geojson, municipio_geojson):
     }}
     .kpis {{
       display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;
-      padding: 12px; border-bottom: 1px solid var(--border); background: #f1f5f9;
+      padding: 12px; border-bottom: 1px solid var(--border); background: #f7f1e6;
     }}
     .kpi {{ background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 8px 6px; text-align: center; }}
     .kpi strong {{ display: block; font-size: 1.15rem; }}
@@ -618,7 +618,7 @@ def gerar_mapa_html(escolas_geojson, bairros_geojson, municipio_geojson):
       border: 1px solid var(--border); border-radius: 8px; padding: 10px; margin-bottom: 8px;
       cursor: pointer; transition: border-color 0.15s, background 0.15s;
     }}
-    .card:hover {{ border-color: #94a3b8; background: #f8fafc; }}
+    .card:hover {{ border-color: #94a3b8; background: #fbf8f3; }}
     .card h3 {{ margin: 0 0 4px; font-size: 0.85rem; line-height: 1.25; }}
     .card .meta {{ font-size: 0.76rem; color: var(--muted); margin-bottom: 5px; }}
     .badges {{ display: flex; flex-wrap: wrap; gap: 4px; }}
@@ -629,7 +629,7 @@ def gerar_mapa_html(escolas_geojson, bairros_geojson, municipio_geojson):
     .b-mun {{ background: var(--municipal); }}
     .b-est {{ background: var(--estadual); }}
     .b-cre {{ background: var(--creche); }}
-    .b-off {{ background: #e2e8f0; color: #334155; }}
+    .b-off {{ background: #ece6dc; color: #334155; }}
     main {{ flex: 1; position: relative; min-height: 360px; }}
     #mapa {{ width: 100%; height: 100%; }}
     .legenda {{
@@ -643,12 +643,12 @@ def gerar_mapa_html(escolas_geojson, bairros_geojson, municipio_geojson):
     }}
     .legenda .swatch {{ border-radius: 2px; border: 1.5px solid; }}
     .popup-grid {{ display: grid; grid-template-columns: 1fr 1fr; gap: 3px 10px; margin: 6px 0; font-size: 0.78rem; }}
-    .ok {{ color: #059669; font-weight: 600; }}
-    .no {{ color: #dc2626; font-weight: 600; }}
+    .ok {{ color: #64748b; font-weight: 600; }}
+    .no {{ color: #b61800; font-weight: 600; }}
     .offline-fallback {{ padding: 20px; overflow: auto; height: 100%; }}
     table {{ width: 100%; border-collapse: collapse; font-size: 0.82rem; background: #fff; }}
     th, td {{ border: 1px solid var(--border); padding: 6px 8px; text-align: left; }}
-    th {{ background: #f1f5f9; }}
+    th {{ background: #f7f1e6; }}
     @media (max-width: 820px) {{
       .layout {{ flex-direction: column; }}
       aside {{ width: 100%; height: 46vh; border-right: 0; border-bottom: 1px solid var(--border); }}
@@ -718,9 +718,9 @@ def gerar_mapa_html(escolas_geojson, bairros_geojson, municipio_geojson):
     const MUNICIPIO_GEOJSON = {municipio_js};
 
     function corEscola(p) {{
-      if (p.tipo_unidade === "Creche / CMEI") return "#059669";
-      if (p.dependencia === "Estadual") return "#7c3aed";
-      return "#2563eb";
+      if (p.tipo_unidade === "Creche / CMEI") return "#64748b";
+      if (p.dependencia === "Estadual") return "#b7791f";
+      return "#111c2d";
     }}
 
     function simNao(v) {{
@@ -738,7 +738,7 @@ def gerar_mapa_html(escolas_geojson, bairros_geojson, municipio_geojson):
         <div style="min-width:260px">
           <strong style="font-size:0.92rem">${{p.escola}}</strong><br>
           <small style="color:#475569">INEP ${{p.codigo_escola}} · ${{p.tipo_unidade}} · ${{p.dependencia}} (${{p.localizacao}})</small>
-          <hr style="border:0;border-top:1px solid #e2e8f0;margin:6px 0">
+          <hr style="border:0;border-top:1px solid #ece6dc;margin:6px 0">
           <div style="font-size:0.8rem">
             <b>Endereço:</b> ${{p.endereco}}${{p.cep ? " — CEP " + p.cep : ""}}<br>
             <b>Bairro:</b> ${{p.bairro}} (${{p.nucleo}})<br>
@@ -767,7 +767,7 @@ def gerar_mapa_html(escolas_geojson, bairros_geojson, municipio_geojson):
       }};
       const status = p.total_escolas_no_bairro > 0
         ? `<span class="ok">${{p.total_escolas_no_bairro}} unidade(s) no bairro</span>`
-        : `<span style="color:#d97706;font-weight:600">Sem unidade escolar própria</span>`;
+        : `<span style="color:#b61800;font-weight:600">Sem unidade escolar própria</span>`;
       return `
         <div style="min-width:250px;font-size:0.8rem">
           <strong style="font-size:0.92rem">${{p.bairro}}</strong> (${{p.nucleo}})<br>
@@ -836,7 +836,7 @@ def gerar_mapa_html(escolas_geojson, bairros_geojson, municipio_geojson):
       }}).addTo(mapa);
 
       camadaMunicipio = L.geoJSON(MUNICIPIO_GEOJSON, {{
-        style: {{ color: "#0f172a", weight: 2, fillOpacity: 0.03, dashArray: "6 4" }}
+        style: {{ color: "#111c2d", weight: 2, fillOpacity: 0.03, dashArray: "6 4" }}
       }}).addTo(mapa);
 
       camadaBairros = L.geoJSON(BAIRROS_GEOJSON, {{
@@ -844,15 +844,15 @@ def gerar_mapa_html(escolas_geojson, bairros_geojson, municipio_geojson):
         style: f => {{
           const tem = f.properties.total_escolas_no_bairro > 0;
           return {{
-            color: tem ? "#0284c7" : "#d97706",
+            color: tem ? "#64748b" : "#b61800",
             weight: 1.5,
             dashArray: tem ? null : "4 4",
-            fillColor: tem ? "#38bdf8" : "#fbbf24",
+            fillColor: tem ? "#94a3b8" : "#e08a7a",
             fillOpacity: tem ? 0.14 : 0.18
           }};
         }},
         pointToLayer: (f, latlng) => L.circleMarker(latlng, {{
-          radius: 6, color: "#d97706", fillColor: "#fbbf24", fillOpacity: 0.5
+          radius: 6, color: "#b61800", fillColor: "#e08a7a", fillOpacity: 0.5
         }}),
         onEachFeature: (f, layer) => layer.bindPopup(popupBairro(f.properties))
       }}).addTo(mapa);
@@ -863,11 +863,11 @@ def gerar_mapa_html(escolas_geojson, bairros_geojson, municipio_geojson):
       legenda.onAdd = () => {{
         const div = L.DomUtil.create("div", "legenda");
         div.innerHTML = `
-          <div><i style="background:#2563eb"></i> Escola Municipal</div>
-          <div><i style="background:#059669"></i> Creche / CMEI</div>
-          <div><i style="background:#7c3aed"></i> Escola Estadual</div>
-          <div><i class="swatch" style="background:rgba(56,189,248,0.3);border-color:#0284c7"></i> Bairro com escola</div>
-          <div><i class="swatch" style="background:rgba(251,191,36,0.35);border-color:#d97706"></i> Bairro sem escola própria</div>
+          <div><i style="background:#111c2d"></i> Escola Municipal</div>
+          <div><i style="background:#64748b"></i> Creche / CMEI</div>
+          <div><i style="background:#b7791f"></i> Escola Estadual</div>
+          <div><i class="swatch" style="background:rgba(148,163,184,0.3);border-color:#64748b"></i> Bairro com escola</div>
+          <div><i class="swatch" style="background:rgba(224,138,122,0.35);border-color:#b61800"></i> Bairro sem escola própria</div>
         `;
         return div;
       }};

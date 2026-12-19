@@ -73,8 +73,9 @@ class Publicado(unittest.TestCase):
 
     def test_sem_recursos_externos(self):
         self.assertIn("default-src 'none'", self.html)
-        self.assertEqual(re.findall(r'(?:src|href)="(?:https?:)?//[^"]*"', self.html), [])
-        self.assertEqual(re.findall(r"@import|url\(|fetch\(|<link", self.html), [])
+        self.assertEqual(re.findall(r'src="(?!data:)[^"]*"', self.html), [])
+        self.assertEqual(re.findall(r'<link[^>]+href="(?!data:)[^"]*"', self.html), [])
+        self.assertEqual(re.findall(r"@import|url\((?!data:)|fetch\(", self.html), [])
 
     def test_numeros_iguais_aos_do_csv(self):
         with (painel.DADOS / "indicadores.csv").open(encoding="utf-8-sig", newline="") as arquivo:

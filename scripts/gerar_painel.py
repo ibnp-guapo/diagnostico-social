@@ -10,8 +10,10 @@ O desenho fica em modelo_painel.html; aqui ficam a seleção dos dados e a regra
 """
 
 import argparse
+import base64
 import csv
 import json
+import struct
 import sys
 from pathlib import Path
 
@@ -19,6 +21,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "dados" / "educacao"
 SAIDA = RAIZ / "painel"
 MODELO = Path(__file__).resolve().parent / "modelo_painel.html"
+MARCA = Path(__file__).resolve().parent / "marca"  # logo e fonte da identidade da IBNP
 
 ETAPAS = ["Anos iniciais", "Anos finais", "Ensino médio"]
 ANOS_ESCOLARES = [f"{n}º ano" for n in range(1, 10)] + [f"{n}ª série" for n in range(1, 4)]
@@ -133,13 +136,27 @@ def montar_dados(registros, escolas, bairros, fontes):
     }
 
 
+def _base64(conteudo):
+    return base64.b64encode(conteudo).decode("ascii")
+
+
 def gerar_html(dados):
     # "<" escapado: um texto dos dados nunca fecha a tag <script>
     texto = json.dumps(dados, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    modelo = MODELO.read_text(encoding="utf-8")
-    if modelo.count("__DADOS__") != 1:
-        raise RuntimeError("o modelo precisa ter um único marcador __DADOS__")
-    return modelo.replace("__DADOS__", texto)
+    html = MODELO.read_text(encoding="utf-8")
+    logo = (MARCA / "logo-ibnp.png").read_bytes()
+    largura, altura = struct.unpack(">II", logo[16:24])  # cabeçalho do PNG
+    trocas = {"__LOGO__": _base64(logo), "__LOGO_L__": str(largura), "__LOGO_A__": str(altura),
+              "__ICONE__": _base64((MARCA / "icone.png").read_bytes())}
+    for peso in (400, 700, 800):
+        fonte = MARCA / f"plus-jakarta-sans-latin-{peso}-normal.woff2"
+        trocas[f"__FONTE_{peso}__"] = _base64(fonte.read_bytes())
+    trocas["__DADOS__"] = texto
+    for marcador, conteudo in trocas.items():
+        if html.count(marcador) != 1:
+            raise RuntimeError(f"o modelo precisa ter um único marcador {marcador}")
+        html = html.replace(marcador, conteudo)
+    return html
 
 
 def carregar(pasta=DADOS):

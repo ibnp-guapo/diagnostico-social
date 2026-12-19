@@ -3,63 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:">
 <meta name="description" content="Evasão, defasagem e IDEB das escolas públicas de Guapó, Goiás, com dados do INEP.">
+<link rel="icon" href="data:image/png;base64,__ICONE__">
 <title>Evasão e defasagem escolar em Guapó</title>
 <style>
+/* Identidade da IBNP: creme, vermelho institucional e Plus Jakarta Sans.
+   O ocre das escolas estaduais é um tom escuro do "sand" da marca. */
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 400; src: url(data:font/woff2;base64,__FONTE_400__) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; src: url(data:font/woff2;base64,__FONTE_700__) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 800; src: url(data:font/woff2;base64,__FONTE_800__) format("woff2"); }
 :root {
-  color-scheme: light dark;
-  --plano: #f9f9f9; --superficie: #fff; --tinta: #191919; --tinta2: #5f5f5f;
-  --grade: #e7e7e7; --eixo: #c2c2c2; --bairro: #ececec;
-  --azul: #257de0; --laranja: #f47230; --neutro: #a3a3a3; --critico: #dc3c3d; --link: #1b64be;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --plano: #0b0b0b; --superficie: #191919; --tinta: #efefef; --tinta2: #a6a6a6;
-    --grade: #303030; --eixo: #474747; --bairro: #2a2a2a;
-    --azul: #338ced; --laranja: #e76624; --neutro: #7a7a7a; --critico: #eb6263; --link: #84b9f3;
-  }
+  color-scheme: light;
+  --plano: #fbf8f3; --superficie: #fff; --tinta: #111c2d; --tinta2: #56657a;
+  --grade: #ece6dc; --eixo: #c9c0b2; --bairro: #f3ebdd; --areia: #f1d6a7;
+  --vermelho: #b61800; --ferrugem: #a83900; --municipal: #111c2d; --estadual: #b7791f; --neutro: #94a3b8;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--plano); color: var(--tinta);
-  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  font: 16px/1.5 "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
 .largura { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
-header { padding: 32px 0 20px; }
-header p { margin: 8px 0 0; max-width: 68ch; color: var(--tinta2); }
-h1 { margin: 0; font-size: clamp(1.6rem, 5vw, 2.2rem); line-height: 1.2; text-wrap: balance; }
-h2 { margin: 0 0 4px; font-size: 1.3rem; line-height: 1.3; text-wrap: balance; }
+.topo { background: radial-gradient(circle at 100% 0, rgb(241 214 167 / .55), transparent 420px); }
+.topo header { padding-top: 24px; padding-bottom: 24px; }
+header p { margin: 12px 0 0; max-width: 62ch; color: var(--tinta2); }
+.marca-ibnp { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; line-height: 1.25; }
+.marca-ibnp img { width: 132px; height: auto; padding: 18px; background: #fff; border-radius: 24px;
+  box-shadow: 0 8px 24px rgb(17 28 45 / .08); }
+.marca-ibnp strong { display: block; font-size: 1.25rem; font-weight: 800; }
+.marca-ibnp span { color: var(--tinta2); }
+.rotulo { margin: 0 0 8px; color: var(--ferrugem); font-size: .8rem; font-weight: 700;
+  letter-spacing: .12em; text-transform: uppercase; }
+h1 { margin: 0; max-width: 18ch; font-size: clamp(2rem, 6vw, 3.2rem); font-weight: 800; line-height: 1.08;
+  letter-spacing: -.02em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--vermelho); }
+h2 { margin: 0 0 4px; font-size: 1.5rem; font-weight: 800; line-height: 1.2; letter-spacing: -.01em; text-wrap: balance; }
 h3 { margin: 0 0 8px; font-size: 1rem; line-height: 1.4; }
 section { margin: 40px 0; }
 section > p { margin: 0 0 16px; max-width: 72ch; color: var(--tinta2); }
-a { color: var(--link); }
-:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+a { color: var(--vermelho); }
+:focus-visible { outline: 2px solid var(--vermelho); outline-offset: 2px; }
 .filtros { position: sticky; top: 0; z-index: 5; background: var(--plano);
   border-bottom: 1px solid var(--grade); }
 .filtros form { display: flex; flex-wrap: wrap; gap: 12px; padding: 12px 16px; }
 .filtros label { font-size: .8rem; color: var(--tinta2); flex: 1 1 90px; max-width: 220px; }
 select { display: block; width: 100%; min-height: 44px; margin-top: 2px; padding: 0 8px;
   font: inherit; color: var(--tinta); background: var(--superficie);
-  border: 1px solid var(--eixo); border-radius: 8px; }
+  border: 1px solid var(--eixo); border-radius: 12px; }
 .grade { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
 .numeros { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
-.cartao { background: var(--superficie); border: 1px solid var(--grade); border-radius: 12px;
-  padding: 16px; min-width: 0; }
+.cartao { background: var(--superficie); border: 1px solid var(--grade); border-radius: 24px;
+  padding: 20px; min-width: 0; }
 .numeros dt { font-size: .9rem; }
 .numeros dd { margin: 0; }
-.numeros .valor { font-size: 2rem; font-weight: 600; line-height: 1.3; }
+.numeros .valor { font-size: 2.25rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.3; }
 .nota { font-size: .875rem; color: var(--tinta2); margin: 8px 0 0; }
 .legenda { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 8px; padding: 0;
   list-style: none; font-size: .875rem; color: var(--tinta2); }
 .legenda li { display: flex; align-items: center; gap: 6px; }
 svg { display: block; width: 100%; overflow: visible; }
 svg text { font-size: 12px; fill: var(--tinta2); }
-svg .forte { fill: var(--tinta); font-weight: 600; }
+svg .forte { fill: var(--tinta); font-weight: 700; }
 svg .nome { fill: var(--tinta); font-size: 13px; }
 svg .nome, svg .forte { paint-order: stroke; stroke: var(--superficie); stroke-width: 4px; stroke-linejoin: round; }
 svg [tabindex]:focus-visible { outline-offset: 0; }
-.mapa svg { overflow: hidden; border-radius: 8px; }
+.mapa svg { overflow: hidden; border-radius: 12px; }
 details { margin-top: 12px; }
-summary { cursor: pointer; font-size: .875rem; color: var(--link); padding: 8px 0; }
+summary { cursor: pointer; font-size: .875rem; color: var(--vermelho); padding: 8px 0; }
 .rolagem { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; font-size: .875rem; font-variant-numeric: tabular-nums; }
 th, td { text-align: right; padding: 6px 10px; border-bottom: 1px solid var(--grade); white-space: nowrap; }
@@ -67,27 +76,30 @@ th:first-child, td:first-child { text-align: left; white-space: normal; min-widt
 .lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .lista li { display: flex; gap: 12px; }
 .lista p { margin: 0; }
-.selo { font-weight: 600; }
+.selo { font-weight: 700; }
 .marca { flex: none; width: 24px; height: 24px; display: grid; place-items: center; font-size: 12px;
-  font-weight: 700; color: #0b0b0b; border-radius: 50%; }
-.marca.Estadual { border-radius: 4px; }
+  font-weight: 700; color: #fff; border-radius: 50%; }
+.marca.Estadual { border-radius: 4px; color: var(--tinta); }
 #dica { position: fixed; z-index: 10; pointer-events: none; max-width: 260px; padding: 8px 10px;
-  background: var(--superficie); border: 1px solid var(--eixo); border-radius: 8px;
-  box-shadow: 0 4px 16px rgb(0 0 0 / .18); font-size: .85rem; }
+  background: var(--superficie); border: 1px solid var(--eixo); border-radius: 12px;
+  box-shadow: 0 8px 24px rgb(17 28 45 / .16); font-size: .85rem; }
 #dica[hidden] { display: none; }
 #dica div { display: flex; align-items: center; gap: 6px; }
 #dica span { color: var(--tinta2); }
 footer { border-top: 1px solid var(--grade); padding: 24px 0 48px; font-size: .9rem; color: var(--tinta2); }
 footer li { margin-bottom: 6px; max-width: 80ch; }
-@media (max-width: 520px) { .filtros form { gap: 8px; } select { padding: 0 4px; } }
+@media (max-width: 520px) { .cartao { padding: 16px; } .filtros form { gap: 8px; } select { padding: 0 4px; } }
 @media print { .filtros { position: static; } }
 </style>
 </head>
 <body>
-<header class="largura">
-  <h1>Evasão e defasagem escolar em Guapó</h1>
+<div class="topo"><header class="largura">
+  <div class="marca-ibnp"><img src="data:image/png;base64,__LOGO__" width="__LOGO_L__" height="__LOGO_A__" alt="Logo da IBNP: Esta igreja ama você">
+    <div><strong>IBNP</strong><span>Guapó-GO</span></div></div>
+  <p class="rotulo">Diagnóstico social</p>
+  <h1><em>Evasão</em> e defasagem escolar em Guapó</h1>
   <p>Onde os estudantes das escolas públicas deixam de estudar ou ficam para trás. Dados oficiais do INEP, reunidos pela Igreja Batista Nacional da Paz de Guapó para orientar ações de apoio escolar.</p>
-</header>
+</header></div>
 
 <div class="filtros"><form class="largura" aria-label="Filtros do painel">
   <label>Etapa<select id="f-etapa"></select></label>
@@ -153,6 +165,7 @@ footer li { margin-bottom: 6px; max-width: 80ch; }
     <li>“Sem dado” não significa zero: o INEP não publicou o número.</li>
     <li>O painel mostra só escolas públicas em atividade.</li>
   </ul>
+  <p>Igreja Batista Nacional da Paz, Guapó-GO · <a href="https://ibnpguapo.org.br/">ibnpguapo.org.br</a></p>
 </footer>
 <div id="dica" role="status" hidden></div>
 
@@ -161,7 +174,7 @@ footer li { margin-bottom: 6px; max-width: 80ch; }
 "use strict";
 const D = JSON.parse(document.getElementById("dados").textContent);
 const $ = id => document.getElementById(id);
-const COR = { Municipal: "var(--azul)", Estadual: "var(--laranja)", "Pública": "var(--azul)" };
+const COR = { Municipal: "var(--municipal)", Estadual: "var(--estadual)", "Pública": "var(--vermelho)" };
 const METRICAS = [
   { id: "ideb", nome: "IDEB", unidade: "", max: 10 },
   { id: "distorcao_idade_serie", nome: "Distorção idade-série", unidade: "%" },
@@ -358,7 +371,7 @@ function desenharResumo(escolas) {
 function desenharEvasao() {
   const ano = ultimoAte(D.evasao["Ensino médio"], estado.ano), alvo = $("g-barras");
   $("h-barras").textContent = `Evasão e abandono por ano escolar, rede pública, ${ano}`;
-  const cores = [["Evasão", "var(--azul)"], ["Abandono", "var(--neutro)"]];
+  const cores = [["Evasão", "var(--vermelho)"], ["Abandono", "var(--neutro)"]];
   alvo.replaceChildren(legenda(cores.map(([n, c]) => ["barra", c, n === "Evasão" ? `Evasão (de ${passagem(ano)})` : `Abandono (durante ${ano})`])));
   barras(alvo, { unidade: "%", rotulo: $("h-barras").textContent, linhas: D.anosEscolares.map(e => ({ nome: e, barras: [
     { nome: "evasão", valor: D.evasao[e][ano], cor: cores[0][1] }, { nome: "abandono", valor: D.abandono[e][ano], cor: cores[1][1] }] })) });
@@ -369,7 +382,7 @@ function desenharEvasao() {
   $("h-evasao").textContent = `Evasão: ${minuscula(estado.etapa)}, rede pública, ${anos[0]} a ${anos[anos.length - 1]}`;
   alvo2.replaceChildren();
   linhas(alvo2, { unidade: "%", rotulo: $("h-evasao").textContent, rotuloAno: a => `De ${passagem(a)}`, marcado: ano,
-    series: [{ nome: "evasão", cor: "var(--azul)", dados: serie }] });
+    series: [{ nome: "evasão", cor: "var(--vermelho)", dados: serie }] });
   alvo2.append(tabela($("h-evasao").textContent, ["Passagem", "Evasão"], anos.map(a => [passagem(a), numero(serie[a], "%")])));
 }
 
@@ -434,7 +447,7 @@ function desenharAtencao(escolas) {
       el("p", { class: "nota", style: "margin:0" }, `${e.bairro}, rede ${e.rede.toLowerCase()}. Em atraso: ${historico}`)));
   }) : [el("li", {}, "Nenhuma escola deste recorte entra na regra.")]));
   $("mapa-legenda").replaceChildren(...legenda([["circulo", COR.Municipal, "Municipal"], ["barra", COR.Estadual, "Estadual"],
-    ["anel", "var(--critico)", "Atenção ou observar"]]).children);
+    ["anel", "var(--vermelho)", "Atenção ou observar"]]).children);
 
   const alvo = $("mapas");
   alvo.replaceChildren();
@@ -462,9 +475,9 @@ function desenharAtencao(escolas) {
       const g = svg("g", { tabindex: 0, role: "img", "aria-label": `${e.nome}, ${e.bairro}: ${numero(valor, "%")} em atraso${t ? ", " + t : ""}` });
       const quadrado = e.rede === "Estadual", forma = (r, extra) => quadrado
         ? svg("rect", { x: px - r, y: py - r, width: 2 * r, height: 2 * r, rx: 4, ...extra }) : svg("circle", { cx: px, cy: py, r, ...extra });
-      if (t) g.append(forma(15, { fill: "var(--superficie)", stroke: "var(--critico)", "stroke-width": 2.5 }));
+      if (t) g.append(forma(15, { fill: "var(--superficie)", stroke: "var(--vermelho)", "stroke-width": 2.5 }));
       g.append(forma(11, { fill: COR[e.rede], stroke: "var(--superficie)", "stroke-width": 2 }));
-      g.append(svg("text", { x: px, y: py + 4, "text-anchor": "middle", style: "fill:#0b0b0b;font-weight:700" }, escolas.indexOf(e) + 1));
+      g.append(svg("text", { x: px, y: py + 4, "text-anchor": "middle", style: `fill:${quadrado ? "var(--tinta)" : "#fff"};font-weight:700` }, escolas.indexOf(e) + 1));
       ligarDica(g, e.nome, [[null, numero(valor, "%"), `em atraso (${e.bairro})`]]);
       s.append(g);
     }
