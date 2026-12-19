@@ -119,6 +119,25 @@ Saídas em `dados/cultura/`:
 
 ---
 
+## 🧭 Painel da juventude e dos desertos culturais
+
+Cruza onde moram os jovens de 12 a 24 anos com as praças e os espaços esportivos, por bairro:
+
+```bash
+python scripts/baixar_juventude.py          # calcula jovens e distâncias (Censo 2022 e CNEFE, IBGE)
+python scripts/gerar_painel_juventude.py    # gera painel/juventude.html, sem rede
+```
+
+O cálculo grava `juventude_bairros.csv`, `juventude_malha.json` (quadrados de 150 m, sem endereços) e `fontes_juventude.json` em `dados/cultura/`. **Rode os dois comandos se `equipamentos.geojson` mudar**: o gerador para e avisa quando o cálculo está desatualizado.
+
+- **Índice de acesso (0 a 100):** parcela dos jovens que mora a até 800 m, em linha reta, de uma praça ou espaço esportivo. A página também mostra 500 m e 1 km.
+- **Deserto cultural:** bairro urbano com índice abaixo de 50 e pelo menos 30 jovens. Com menos jovens, aparece como **observar**.
+- **Não contam** feiras, parque agropecuário e áreas de evento, porque não funcionam todo dia.
+- Os números por bairro são **estimativas**: o Censo publica as idades por setor, e elas são divididas por igual entre as casas.
+- O painel mede acesso a lazer, não pobreza nem violência. Os espaços ainda não foram vistoriados.
+
+---
+
 ## 🤝 OSCs ativas de Guapó
 
 Lista de associações, organizações religiosas e fundações com CNPJ ativo em Guapó, pela API [Minha Receita](https://minhareceita.org) (dados públicos da Receita Federal):

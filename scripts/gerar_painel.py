@@ -140,10 +140,10 @@ def _base64(conteudo):
     return base64.b64encode(conteudo).decode("ascii")
 
 
-def gerar_html(dados):
+def gerar_html(dados, modelo=MODELO):
     # "<" escapado: um texto dos dados nunca fecha a tag <script>
     texto = json.dumps(dados, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    html = MODELO.read_text(encoding="utf-8")
+    html = modelo.read_text(encoding="utf-8")
     logo = (MARCA / "logo-ibnp.png").read_bytes()
     largura, altura = struct.unpack(">II", logo[16:24])  # cabeçalho do PNG
     trocas = {"__LOGO__": _base64(logo), "__LOGO_L__": str(largura), "__LOGO_A__": str(altura),
