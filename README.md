@@ -132,6 +132,16 @@ A lista vai para `dados/oscs_guapo/oscs-ativas.csv`, e a data da consulta para `
 
 Todo dia 20, o GitHub Actions compara a lista com a Receita e, se algo mudou, abre uma issue só com as quantidades. Ele não altera a lista.
 
+### Painel do terceiro setor e cadastro de iniciativas culturais
+
+Gera o painel estático autocontido (sem recursos externos, mesma identidade visual de `painel/index.html`) com os bairros das OSCs padronizados com `dados/educacao/bairros.geojson`, mapa coroplético por bairro, análise de sinergias/lacunas e formulário de cadastro de iniciativas comunitárias (esporte, cultura, música, artesanato e projetos sociais):
+
+```bash
+python scripts/gerar_painel_terceiro_setor.py   # gera painel/terceiro_setor.html, oscs-padronizadas.csv e iniciativas.csv
+```
+
+Abra `painel/terceiro_setor.html` no navegador. Qualquer novo CNPJ vindo da Receita precisa ser revisado para LGPD em `scripts/curadoria_terceiro_setor.py` antes de gerar o painel. Novas iniciativas podem ser registradas no formulário da página e exportadas em JSON para `dados/cultura/iniciativas.json`.
+
 ---
 
 ## 📌 Épicos no GitHub

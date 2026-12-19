@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:">
+<meta name="description" content="Panorama do terceiro setor (OSCs ativas) e cadastro de iniciativas culturais, esportivas e comunitárias de Guapó, Goiás.">
+<link rel="icon" href="data:image/png;base64,__ICONE__">
+<title>Terceiro setor e iniciativas culturais em Guapó</title>
+<style>
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 400; src: url(data:font/woff2;base64,__FONTE_400__) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; src: url(data:font/woff2;base64,__FONTE_700__) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 800; src: url(data:font/woff2;base64,__FONTE_800__) format("woff2"); }
+:root {
+  color-scheme: light;
+  --plano: #fbf8f3; --superficie: #fff; --tinta: #111c2d; --tinta2: #56657a;
+  --grade: #ece6dc; --eixo: #c9c0b2; --bairro: #f3ebdd; --areia: #f1d6a7;
+  --vermelho: #b61800; --ferrugem: #a83900; --ocre: #b7791f; --verde: #2f6f5e; --neutro: #94a3b8;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--plano); color: var(--tinta);
+  font: 16px/1.5 "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.largura { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+.topo { background: radial-gradient(circle at 100% 0, rgb(241 214 167 / .55), transparent 420px); }
+.topo header { padding-top: 24px; padding-bottom: 24px; }
+header p { margin: 12px 0 0; max-width: 68ch; color: var(--tinta2); }
+.marca-ibnp { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; margin-bottom: 24px; line-height: 1.25; }
+.marca-esq { display: flex; align-items: center; gap: 14px; }
+.marca-ibnp img { width: 132px; height: auto; padding: 18px; background: #fff; border-radius: 24px;
+  box-shadow: 0 8px 24px rgb(17 28 45 / .08); }
+.marca-ibnp strong { display: block; font-size: 1.25rem; font-weight: 800; }
+.marca-ibnp span { color: var(--tinta2); }
+.nav-topo { display: flex; gap: 14px; flex-wrap: wrap; font-size: .88rem; }
+.rotulo { margin: 0 0 8px; color: var(--ferrugem); font-size: .8rem; font-weight: 700;
+  letter-spacing: .12em; text-transform: uppercase; }
+h1 { margin: 0; max-width: 22ch; font-size: clamp(1.9rem, 5.5vw, 3rem); font-weight: 800; line-height: 1.08;
+  letter-spacing: -.02em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--vermelho); }
+h2 { margin: 0 0 6px; font-size: 1.5rem; font-weight: 800; line-height: 1.2; letter-spacing: -.01em; text-wrap: balance; }
+h3 { margin: 0 0 8px; font-size: 1rem; line-height: 1.4; }
+section { margin: 40px 0; }
+section > p { margin: 0 0 16px; max-width: 74ch; color: var(--tinta2); }
+a { color: var(--vermelho); }
+:focus-visible { outline: 2px solid var(--vermelho); outline-offset: 2px; }
+
+.aviso { margin-top: 20px; padding: 14px 18px; border-radius: 16px; background: #fff;
+  border: 1px solid var(--areia); border-left: 4px solid var(--vermelho); font-size: .92rem; color: var(--tinta); }
+.aviso strong { color: var(--vermelho); }
+
+.filtros { position: sticky; top: 0; z-index: 5; background: var(--plano); border-bottom: 1px solid var(--grade); }
+.filtros form { display: flex; flex-wrap: wrap; gap: 10px; padding: 12px 16px; align-items: end; }
+.filtros label { font-size: .78rem; color: var(--tinta2); flex: 1 1 160px; }
+select, input[type="search"], input[type="text"], textarea {
+  display: block; width: 100%; min-height: 42px; margin-top: 3px; padding: 8px 10px;
+  font: inherit; font-size: .92rem; color: var(--tinta); background: var(--superficie);
+  border: 1px solid var(--eixo); border-radius: 12px; }
+textarea { min-height: 78px; resize: vertical; }
+
+.grade { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.grade-3 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.numeros { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); margin: 0; }
+.cartao { background: var(--superficie); border: 1px solid var(--grade); border-radius: 24px; padding: 20px; min-width: 0; }
+.numeros dt { font-size: .88rem; color: var(--tinta2); }
+.numeros dd { margin: 0; }
+.numeros .valor { font-size: 2.15rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.25; }
+.nota { font-size: .86rem; color: var(--tinta2); margin: 8px 0 0; }
+
+.barra-acoes { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin: 12px 0; }
+.botoes { display: flex; flex-wrap: wrap; gap: 8px; }
+button, .btn {
+  display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 12px;
+  border: 1px solid var(--eixo); background: var(--superficie); color: var(--tinta);
+  font: inherit; font-size: .86rem; font-weight: 700; cursor: pointer; text-decoration: none;
+}
+button:hover, .btn:hover { background: var(--bairro); }
+.btn-primario { background: var(--tinta); color: #fff; border-color: var(--tinta); }
+.btn-primario:hover { background: #1e293b; }
+.btn-alerta { color: var(--vermelho); border-color: #e5b4ac; }
+.btn-ativo { background: var(--tinta); color: #fff; border-color: var(--tinta); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.chip { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: .75rem; font-weight: 700;
+  background: var(--bairro); color: var(--tinta); }
+.chip-vermelho { background: #fde8e5; color: var(--vermelho); }
+.chip-ocre { background: #faeed7; color: #8c5a12; }
+.chip-verde { background: #e3f1ed; color: var(--verde); }
+
+.legenda { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 10px; padding: 0;
+  list-style: none; font-size: .84rem; color: var(--tinta2); }
+.legenda li { display: flex; align-items: center; gap: 6px; }
+.amostra { display: inline-block; width: 14px; height: 14px; border-radius: 3px; border: 1px solid var(--eixo); }
+
+svg { display: block; width: 100%; overflow: visible; }
+svg text { font-size: 12px; fill: var(--tinta2); }
+svg .forte { fill: var(--tinta); font-weight: 700; }
+.mapa svg { overflow: hidden; border-radius: 12px; background: var(--plano); border: 1px solid var(--grade); }
+
+.rolagem { overflow-x: auto; margin-top: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: .85rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--grade); vertical-align: top; }
+th { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--tinta2); background: var(--plano); }
+td.num, th.num { text-align: right; white-space: nowrap; }
+
+.form-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.form-full { grid-column: 1 / -1; }
+.checks-publico { display: flex; flex-wrap: wrap; gap: 10px 16px; margin-top: 6px; }
+.checks-publico label { display: inline-flex; align-items: center; gap: 6px; font-size: .9rem; color: var(--tinta); cursor: pointer; }
+.msg-form { font-size: .88rem; margin: 8px 0 0; min-height: 1.3em; }
+.msg-erro { color: var(--vermelho); font-weight: 700; }
+.msg-ok { color: var(--verde); font-weight: 700; }
+
+.lista-simples { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; font-size: .88rem; }
+.lista-simples li { padding-bottom: 8px; border-bottom: 1px solid var(--grade); }
+.lista-simples li:last-child { border-bottom: 0; padding-bottom: 0; }
+
+#dica { position: fixed; z-index: 10; pointer-events: none; max-width: 280px; padding: 8px 12px;
+  background: var(--superficie); border: 1px solid var(--eixo); border-radius: 12px;
+  box-shadow: 0 8px 24px rgb(17 28 45 / .16); font-size: .84rem; }
+#dica[hidden] { display: none; }
+footer { border-top: 1px solid var(--grade); padding: 24px 0 48px; font-size: .88rem; color: var(--tinta2); }
+footer li { margin-bottom: 6px; max-width: 82ch; }
+@media (max-width: 560px) { .cartao { padding: 16px; } }
+@media print { .filtros, .sem-impressao { display: none; } }
+</style>
+</head>
+<body>
+<div class="topo"><header class="largura">
+  <div class="marca-ibnp">
+    <div class="marca-esq">
+      <img src="data:image/png;base64,__LOGO__" width="__LOGO_L__" height="__LOGO_A__" alt="Logo da IBNP: Esta igreja ama você">
+      <div><strong>IBNP</strong><span>Guapó-GO</span></div>
+    </div>
+    <nav class="nav-topo" aria-label="Outros painéis">
+      <a href="index.html">Painel de educação</a>
+      <a href="#secao-iniciativas">Cadastro de iniciativas</a>
+      <a href="#secao-sinergias">Sinergias e lacunas</a>
+    </nav>
+  </div>
+  <p class="rotulo">Monitor de cultura, lazer &amp; juventude</p>
+  <h1><em>Terceiro setor</em> e iniciativas culturais em Guapó</h1>
+  <p>Panorama das organizações com CNPJ ativo na Receita Federal (com bairros padronizados ao território de Guapó) e cadastro de projetos esportivos, grupos culturais, música, artesanato e ações comunitárias para orientar parcerias e oficinas da IBNP.</p>
+  <div class="aviso" role="note">
+    <strong>Aviso metodológico:</strong> CNPJ ativo na Receita Federal não prova que a organização esteja funcionando, e o bairro exibido é o do endereço de cadastro (não necessariamente o local de atuação). Público atendido e projetos ativos não constam na Receita e dependem do <a href="#secao-iniciativas">cadastro de iniciativas comunitárias</a> abaixo.
+  </div>
+</header></div>
+
+<div class="filtros"><form class="largura" aria-label="Filtros das organizações do terceiro setor" id="form-filtros-oscs">
+  <label>Natureza jurídica<select id="f-natureza"><option value="">Todas</option></select></label>
+  <label>Atividade principal<select id="f-atividade"><option value="">Todas</option></select></label>
+  <label>Bairro padronizado<select id="f-bairro"><option value="">Todos</option></select></label>
+  <label>Buscar organização<input type="search" id="f-busca" placeholder="Nome ou CNPJ..."></label>
+</form></div>
+
+<main class="largura">
+  <noscript><p>Este painel precisa de JavaScript para desenhar os gráficos, mapas e o cadastro de iniciativas.</p></noscript>
+
+  <section aria-labelledby="t-resumo">
+    <h2 id="t-resumo">Panorama do terceiro setor (CNPJ ativo)</h2>
+    <p id="resumo-recorte" aria-live="polite"></p>
+    <dl class="numeros" id="kpis-oscs"></dl>
+  </section>
+
+  <section aria-labelledby="t-distribuicao">
+    <h2 id="t-distribuicao">Distribuição por natureza, atividade e bairro</h2>
+    <p>Os bairros informados na Receita Federal foram padronizados com os mesmos nomes de <code>dados/educacao/bairros.geojson</code> para permitir cruzamento territorial com escolas e equipamentos públicos.</p>
+    <div class="grade">
+      <div class="cartao"><h3>Por natureza jurídica</h3><div id="g-natureza"></div></div>
+      <div class="cartao"><h3>Por eixo de atuação</h3><div id="g-eixo"></div></div>
+    </div>
+    <div class="grade" style="margin-top:16px">
+      <div class="cartao"><h3>Principais atividades (CNAE)</h3><div id="g-atividade"></div></div>
+      <div class="cartao"><h3>Organizações por bairro padronizado</h3><div id="g-bairro"></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-mapa">
+    <h2 id="t-mapa">Mapa de organizações por bairro</h2>
+    <p>Quantidade de organizações com CNPJ ativo por bairro nos dois núcleos urbanos de Guapó (contornos aproximados do IBGE CNEFE 2022). Passe o mouse ou foque em um bairro para ver os detalhes.</p>
+    <div class="cartao mapa">
+      <ul class="legenda" aria-label="Legenda do mapa">
+        <li><span class="amostra" style="background:#f3ebdd"></span>0 organizações</li>
+        <li><span class="amostra" style="background:#f1d6a7"></span>1 a 2</li>
+        <li><span class="amostra" style="background:#d99a4e"></span>3 a 5</li>
+        <li><span class="amostra" style="background:#b61800"></span>6 ou mais</li>
+      </ul>
+      <div class="grade" id="mapas-oscs"></div>
+      <p class="nota" id="nota-zona-rural"></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-lista-oscs">
+    <div class="barra-acoes">
+      <div>
+        <h2 id="t-lista-oscs">Lista de organizações (revisadas para LGPD)</h2>
+        <p class="nota" style="margin:0">Telefones, e-mails, endereços completos e dirigentes ficam de fora por conformidade com a LGPD.</p>
+      </div>
+      <div class="botoes sem-impressao">
+        <button type="button" id="btn-exportar-oscs-csv">Exportar lista (CSV)</button>
+      </div>
+    </div>
+    <div class="cartao">
+      <div class="rolagem" tabindex="0" role="region" aria-label="Tabela de organizações ativas em Guapó">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Organização</th>
+              <th scope="col">Natureza jurídica</th>
+              <th scope="col">Atividade principal</th>
+              <th scope="col">Bairro padronizado</th>
+              <th scope="col">CNPJ</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-oscs"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="secao-sinergias" aria-labelledby="t-sinergias">
+    <h2 id="t-sinergias">Sinergias, parcerias possíveis e lacunas</h2>
+    <p>Cruzamento entre o terceiro setor cadastrado, as iniciativas comunitárias registradas e os 25 bairros urbanos de Guapó para orientar parcerias e novas frentes da IBNP.</p>
+    <div class="grade">
+      <div class="cartao">
+        <h3>Potenciais parcerias por eixo</h3>
+        <p class="nota" style="margin-top:0">Organizações ativas na Receita agrupadas por afinidade temática (confirmar funcionamento em contato local).</p>
+        <div id="bloco-sinergias"></div>
+      </div>
+      <div class="cartao">
+        <h3>Lacunas territoriais e por público-alvo</h3>
+        <div id="bloco-lacunas"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="secao-iniciativas" aria-labelledby="t-iniciativas">
+    <h2 id="t-iniciativas">Cadastro de iniciativas culturais, esportivas e comunitárias</h2>
+    <p>Mapeamento vivo de escolinhas de futebol, grupos culturais, artesãos, corais/música e projetos sociais atuantes em Guapó. Filtre por público-alvo, visualize em cartões ou tabela e exporte o JSON atualizado para versionar em <code>dados/cultura/iniciativas.json</code>.</p>
+
+    <div class="cartao sem-impressao" style="margin-bottom:16px">
+      <h3>Filtrar iniciativas cadastradas</h3>
+      <div class="form-grid" style="margin-top:8px">
+        <label>Público-alvo
+          <select id="fi-publico"><option value="">Todos os públicos</option></select>
+        </label>
+        <label>Categoria
+          <select id="fi-categoria"><option value="">Todas as categorias</option></select>
+        </label>
+        <label>Bairro padronizado
+          <select id="fi-bairro"><option value="">Todos os bairros</option></select>
+        </label>
+      </div>
+      <div class="barra-acoes" style="margin-bottom:0">
+        <div class="botoes" role="group" aria-label="Modo de visualização">
+          <button type="button" id="btn-modo-cartoes" class="btn-ativo">Cartões</button>
+          <button type="button" id="btn-modo-tabela">Tabela</button>
+        </div>
+        <div class="botoes">
+          <button type="button" id="btn-exportar-ini-csv">Exportar iniciativas (CSV)</button>
+          <button type="button" id="btn-exportar-ini-json" class="btn-primario">Exportar iniciativas.json</button>
+          <button type="button" id="btn-limpar-rascunhos" class="btn-alerta" hidden>Limpar rascunhos locais</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="vis-iniciativas"></div>
+
+    <div class="cartao sem-impressao" style="margin-top:20px">
+      <h3>Registrar nova iniciativa comunitária</h3>
+      <p class="nota" style="margin-top:0">Por conformidade com a LGPD, <strong>não informe telefone, e-mail, CPF ou nome de pessoa física</strong>. Novos registros ficam salvos como rascunho neste navegador até serem exportados para <code>dados/cultura/iniciativas.json</code>.</p>
+      <form id="form-nova-iniciativa" style="margin-top:12px">
+        <div class="form-grid">
+          <label>Nome da iniciativa / grupo *
+            <input type="text" id="ni-nome" required placeholder="Ex.: Escolinha de Futebol de Posselândia">
+          </label>
+          <label>Categoria *
+            <select id="ni-categoria" required></select>
+          </label>
+          <label>Bairro padronizado *
+            <select id="ni-bairro" required></select>
+          </label>
+          <label>Periodicidade *
+            <input type="text" id="ni-periodicidade" required placeholder="Ex.: Semanal (terças e quintas)">
+          </label>
+          <label>Situação *
+            <select id="ni-status">
+              <option value="ativa">Ativa</option>
+              <option value="sazonal">Sazonal</option>
+              <option value="planejada">Planejada</option>
+              <option value="pausada">Pausada</option>
+            </select>
+          </label>
+          <label>Potencial de parceria com a IBNP *
+            <select id="ni-parceria">
+              <option value="alta">Alta</option>
+              <option value="media">Média</option>
+              <option value="baixa">Baixa</option>
+              <option value="nao_avaliado">Ainda não avaliado</option>
+            </select>
+          </label>
+          <label class="form-full">Público-alvo atendido * (selecione um ou mais)
+            <div class="checks-publico" id="ni-publicos"></div>
+          </label>
+          <label class="form-full">Organização / OSC vinculada (opcional)
+            <select id="ni-cnpj"><option value="">Coletivo informal / sem vínculo com CNPJ</option></select>
+          </label>
+          <label class="form-full">Descrição da iniciativa *
+            <textarea id="ni-descricao" required placeholder="Atividades realizadas, local comunitário aproximado e possíveis sinergias (sem dados pessoais)."></textarea>
+          </label>
+        </div>
+        <div class="barra-acoes" style="margin-bottom:0">
+          <p class="msg-form" id="msg-form" aria-live="polite"></p>
+          <button type="submit" class="btn-primario">Adicionar ao cadastro</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="largura">
+  <h2>Fontes, privacidade e limites</h2>
+  <ul>
+    <li>Receita Federal (CNPJ) via Minha Receita — consulta em <span id="consulta-receita"></span> (base <span id="base-receita"></span>). Contornos de bairros: IBGE, CNEFE 2022.</li>
+    <li>CNPJ ativo não garante funcionamento efetivo da entidade, e o bairro reflete o endereço cadastral na Receita.</li>
+    <li>LGPD: telefones, e-mails, endereços completos e nomes de dirigentes não são coletados nem publicados; todas as razões sociais passam por revisão explícita antes de entrar no painel.</li>
+    <li>Página estática e autossuficiente: nenhum dado digitado no formulário é enviado a servidores externos.</li>
+  </ul>
+  <p>Igreja Batista Nacional da Paz, Guapó-GO · <a href="https://ibnpguapo.org.br/">ibnpguapo.org.br</a></p>
+</footer>
+<div id="dica" role="status" hidden></div>
+
+<script type="application/json" id="dados">__DADOS__</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("dados").textContent);
+const $ = id => document.getElementById(id);
+const STORAGE_KEY = "ibnp_guapo_iniciativas_rascunho_v1";
+
+const ROTULO_PUB = Object.fromEntries(D.publicos.map(p => [p.id, p.rotulo]));
+const ROTULO_CAT = Object.fromEntries(D.categorias.map(c => [c.id, c.rotulo]));
+const ROTULO_STATUS = { ativa: "Ativa", sazonal: "Sazonal", planejada: "Planejada", pausada: "Pausada" };
+const ROTULO_PARC = { alta: "Parceria alta", media: "Parceria média", baixa: "Parceria baixa", nao_avaliado: "Parceria a avaliar" };
+
+const estado = {
+  natureza: "", atividade: "", bairro: "", busca: "",
+  iniPublico: "", iniCategoria: "", iniBairro: "", modoIni: "cartoes",
+  rascunhos: []
+};
+
+function el(tag, attrs = {}, ...filhos) {
+  const no = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v != null) no.setAttribute(k, v);
+  }
+  no.append(...filhos);
+  return no;
+}
+function svg(tag, attrs = {}, texto) {
+  const no = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [k, v] of Object.entries(attrs)) no.setAttribute(k, v);
+  if (texto != null) no.textContent = texto;
+  return no;
+}
+
+const dica = $("dica");
+function mostrarDica(x, y, titulo, linhas) {
+  dica.replaceChildren(el("strong", {}, titulo), ...linhas.map(l => el("div", {}, l)));
+  dica.hidden = false;
+  const r = dica.getBoundingClientRect();
+  dica.style.left = Math.max(8, Math.min(x + 12, innerWidth - r.width - 8)) + "px";
+  dica.style.top = (y - r.height - 12 < 8 ? y + 16 : y - r.height - 12) + "px";
+}
+const esconderDica = () => { dica.hidden = true; };
+function ligarDica(no, titulo, linhas) {
+  no.addEventListener("pointermove", e => mostrarDica(e.clientX, e.clientY, titulo, linhas));
+  no.addEventListener("pointerleave", esconderDica);
+  no.addEventListener("focus", () => { const r = no.getBoundingClientRect(); mostrarDica(r.left + r.width / 2, r.top, titulo, linhas); });
+  no.addEventListener("blur", esconderDica);
+}
+
+function carregarRascunhos() {
+  try {
+    const bruto = localStorage.getItem(STORAGE_KEY);
+    if (!bruto) return [];
+    const arr = JSON.parse(bruto);
+    return Array.isArray(arr) ? arr : [];
+  } catch { return []; }
+}
+function salvarRascunhos() {
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(estado.rascunhos)); } catch {}
+}
+
+function todasIniciativas() {
+  const mapa = new Map();
+  for (const i of D.iniciativas) mapa.set(i.id_iniciativa, { ...i, _local: false });
+  for (const i of estado.rascunhos) mapa.set(i.id_iniciativa, { ...i, _local: true });
+  return [...mapa.values()].sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR"));
+}
+
+function contarPor(lista, campo) {
+  const m = new Map();
+  for (const item of lista) m.set(item[campo], (m.get(item[campo]) || 0) + 1);
+  return [...m.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "pt-BR"));
+}
+
+function barrasHorizontais(alvo, itens, cor = "var(--tinta)", limite = 10) {
+  alvo.replaceChildren();
+  if (!itens.length) {
+    alvo.append(el("p", { class: "nota" }, "Nenhum registro no recorte atual."));
+    return;
+  }
+  const visiveis = itens.slice(0, limite);
+  const max = Math.max(1, visiveis[0][1]);
+  const L = Math.max(260, alvo.clientWidth || 380);
+  const passo = 38, A = visiveis.length * passo + 6;
+  const s = svg("svg", { viewBox: `0 0 ${L} ${A}`, role: "img", "aria-label": "Gráfico de contagem" });
+  visiveis.forEach(([rotulo, qtd], idx) => {
+    const y = idx * passo;
+    const textoCurto = rotulo.length > 52 ? rotulo.slice(0, 51) + "…" : rotulo;
+    s.append(svg("text", { x: 0, y: y + 12, class: "forte" }, textoCurto));
+    const larguraMax = Math.max(40, L - 52);
+    const w = Math.max(4, (qtd / max) * larguraMax);
+    const barra = svg("rect", { x: 0, y: y + 18, width: w.toFixed(1), height: 12, rx: 4, fill: cor });
+    s.append(barra);
+    s.append(svg("text", { x: (w + 6).toFixed(1), y: y + 28, class: "forte" }, String(qtd)));
+    ligarDica(barra, rotulo, [`${qtd} organização(ões)`]);
+  });
+  alvo.append(s);
+  if (itens.length > limite) {
+    alvo.append(el("p", { class: "nota" }, `Mostrando os ${limite} maiores de ${itens.length} grupos.`));
+  }
+}
+
+function corCoropletico(qtd) {
+  if (qtd >= 6) return "#b61800";
+  if (qtd >= 3) return "#d99a4e";
+  if (qtd >= 1) return "#f1d6a7";
+  return "#f3ebdd";
+}
+
+function desenharMapas(oscsFiltradas) {
+  const alvo = $("mapas-oscs");
+  alvo.replaceChildren();
+  const porBairro = new Map(contarPor(oscsFiltradas, "bairro"));
+  const iniPorBairro = new Map(contarPor(todasIniciativas(), "bairro"));
+
+  for (const nucleo of D.nucleos) {
+    const todosPts = nucleo.bairros.flatMap(b => b.aneis.flat());
+    if (!todosPts.length) continue;
+    const latRef = todosPts[0][1];
+    const fator = Math.cos(latRef * Math.PI / 180);
+    const xs = todosPts.map(p => p[0] * fator);
+    const ys = todosPts.map(p => -p[1]);
+    const minX = Math.min(...xs), maxX = Math.max(...xs);
+    const minY = Math.min(...ys), maxY = Math.max(...ys);
+    const L = 440, A = nucleo.nome.startsWith("Sede") ? 310 : 190;
+    const k = Math.min((L - 32) / Math.max(maxX - minX, 0.004), (A - 32) / Math.max(maxY - minY, 0.004));
+    const cx = (minX + maxX) / 2, cy = (minY + maxY) / 2;
+    const proj = ([lon, lat]) => [L / 2 + (lon * fator - cx) * k, A / 2 + (-lat - cy) * k];
+
+    const s = svg("svg", { viewBox: `0 0 ${L} ${A}`, role: "group", "aria-label": `Mapa de organizações: ${nucleo.nome}` });
+    for (const b of nucleo.bairros) {
+      const qtd = porBairro.get(b.nome) || 0;
+      const qIni = iniPorBairro.get(b.nome) || 0;
+      const d = b.aneis.map(a => "M" + a.map(p => proj(p).map(v => v.toFixed(1)).join(" ")).join("L") + "Z").join("");
+      const path = svg("path", {
+        d, fill: corCoropletico(qtd), stroke: "var(--superficie)", "stroke-width": 1.6,
+        tabindex: 0, role: "img",
+        "aria-label": `${b.nome}: ${qtd} organização(ões) e ${qIni} iniciativa(s)`
+      });
+      ligarDica(path, b.nome, [
+        `${qtd} organização(ões) com CNPJ ativo`,
+        `${qIni} iniciativa(s) comunitária(s) cadastrada(s)`
+      ]);
+      path.addEventListener("click", () => {
+        $("f-bairro").value = estado.bairro === b.nome ? "" : b.nome;
+        estado.bairro = $("f-bairro").value;
+        desenharOscs();
+      });
+      s.append(path);
+      if (qtd > 0) {
+        const ptsAnel = b.aneis[0].map(proj);
+        const mx = ptsAnel.reduce((acc, p) => acc + p[0], 0) / ptsAnel.length;
+        const my = ptsAnel.reduce((acc, p) => acc + p[1], 0) / ptsAnel.length;
+        s.append(svg("text", {
+          x: mx.toFixed(1), y: (my + 4).toFixed(1), "text-anchor": "middle",
+          style: `fill:${qtd >= 6 ? "#fff" : "#111c2d"};font-weight:800;pointer-events:none`
+        }, String(qtd)));
+      }
+    }
+    alvo.append(el("div", {}, el("h3", {}, nucleo.nome), s));
+  }
+  const rural = porBairro.get("Zona Rural") || 0;
+  $("nota-zona-rural").textContent =
+    `Organizações cadastradas na Zona Rural no recorte atual: ${rural}. Clique em um bairro no mapa para filtrar a lista.`;
+}
+
+function filtrarOscs() {
+  const b = estado.busca.trim().toLowerCase();
+  return D.oscs.filter(o => {
+    if (estado.natureza && o.natureza !== estado.natureza) return false;
+    if (estado.atividade && o.atividade !== estado.atividade) return false;
+    if (estado.bairro && o.bairro !== estado.bairro) return false;
+    if (b && !`${o.nome} ${o.cnpj} ${o.bairro} ${o.atividade}`.toLowerCase().includes(b)) return false;
+    return true;
+  });
+}
+
+function desenharOscs() {
+  const lista = filtrarOscs();
+  const assoc = lista.filter(o => o.natureza === "Associação privada").length;
+  const relig = lista.filter(o => o.natureza === "Organização religiosa").length;
+  const bairrosDistintos = new Set(lista.map(o => o.bairro)).size;
+  $("resumo-recorte").textContent =
+    `Exibindo ${lista.length} de ${D.oscs.length} organizações com CNPJ ativo em Guapó (consulta de ${D.consulta_receita.split("-").reverse().join("/")}).`;
+
+  const kpis = [
+    ["Organizações no recorte", String(lista.length), "CNPJ ativo na Receita"],
+    ["Associações privadas", String(assoc), "Conselhos, clubes e associações"],
+    ["Organizações religiosas", String(relig), "Igrejas e centros religiosos"],
+    ["Bairros com cadastro", String(bairrosDistintos), "Padrão bairros.geojson"],
+  ];
+  $("kpis-oscs").replaceChildren(...kpis.map(([titulo, valor, nota]) =>
+    el("div", { class: "cartao" }, el("dt", {}, titulo), el("dd", { class: "valor" }, valor), el("dd", { class: "nota" }, nota))
+  ));
+
+  barrasHorizontais($("g-natureza"), contarPor(lista, "natureza"), "var(--tinta)");
+  barrasHorizontais($("g-eixo"), contarPor(lista, "eixo"), "var(--ocre)");
+  barrasHorizontais($("g-atividade"), contarPor(lista, "atividade"), "var(--ferrugem)", 8);
+  barrasHorizontais($("g-bairro"), contarPor(lista, "bairro"), "var(--verde)", 10);
+  desenharMapas(lista);
+
+  const tbody = $("tbody-oscs");
+  if (!lista.length) {
+    tbody.replaceChildren(el("tr", {}, el("td", { colspan: 5 }, "Nenhuma organização encontrada para os filtros escolhidos.")));
+    return;
+  }
+  tbody.replaceChildren(...lista.map(o => el("tr", {},
+    el("td", {}, el("strong", {}, o.nome), el("div", { class: "nota", style: "margin:2px 0 0" }, o.eixo)),
+    el("td", {}, o.natureza),
+    el("td", {}, o.atividade),
+    el("td", {}, o.bairro, o.bairro_cadastro && o.bairro_cadastro.toUpperCase() !== o.bairro.toUpperCase()
+      ? el("div", { class: "nota", style: "margin:2px 0 0" }, `Cadastro: ${o.bairro_cadastro}`) : ""),
+    el("td", { class: "num" }, o.cnpj)
+  )));
+}
+
+function desenharSinergiasELacunas() {
+  const blocoSin = $("bloco-sinergias");
+  blocoSin.replaceChildren(...D.sinergias.map(s => el("div", { style: "margin-top:12px" },
+    el("div", { style: "display:flex;justify-content:space-between;align-items:center" },
+      el("strong", {}, s.eixo),
+      el("span", { class: "chip chip-ocre" }, `${s.total} OSC(s)`)),
+    el("ul", { class: "lista-simples" },
+      ...s.exemplos.map(ex => el("li", {}, `${ex.nome} `, el("span", { class: "nota" }, `(${ex.bairro})`))))
+  )));
+
+  const inis = todasIniciativas();
+  const bairrosCobertos = new Set([...D.oscs.map(o => o.bairro), ...inis.map(i => i.bairro)]);
+  const lacunasBairros = D.lacunas.bairros_sem_cobertura.filter(b => !bairrosCobertos.has(b.bairro));
+  const pubsCobertos = new Set(inis.flatMap(i => i.publico_alvo));
+  const lacunasPubs = D.publicos.filter(p => !pubsCobertos.has(p.id));
+
+  const blocoLac = $("bloco-lacunas");
+  blocoLac.replaceChildren(
+    el("p", { class: "nota", style: "margin-top:0" },
+      `Públicos-alvo sem iniciativa comunitária cadastrada (${lacunasPubs.length} de ${D.publicos.length}):`),
+    el("div", { class: "chips" },
+      ...(lacunasPubs.length
+        ? lacunasPubs.map(p => el("span", { class: "chip chip-vermelho" }, p.rotulo))
+        : [el("span", { class: "chip chip-verde" }, "Todos os públicos possuem ao menos 1 iniciativa")])),
+    el("p", { class: "nota", style: "margin-top:16px" },
+      `Bairros urbanos sem OSC nem iniciativa cadastrada (${lacunasBairros.length}):`),
+    el("ul", { class: "lista-simples" },
+      ...(lacunasBairros.length
+        ? lacunasBairros.map(b => el("li", {},
+            el("strong", {}, b.bairro), ` (${b.nucleo}) — ${b.enderecos} endereços no CNEFE 2022`))
+        : [el("li", {}, "Todos os bairros urbanos possuem ao menos uma referência cadastrada.")]))
+  );
+}
+
+function filtrarIniciativas() {
+  return todasIniciativas().filter(i => {
+    if (estado.iniPublico && !i.publico_alvo.includes(estado.iniPublico)) return false;
+    if (estado.iniCategoria && i.categoria !== estado.iniCategoria) return false;
+    if (estado.iniBairro && i.bairro !== estado.iniBairro) return false;
+    return true;
+  });
+}
+
+function desenharIniciativas() {
+  $("btn-limpar-rascunhos").hidden = estado.rascunhos.length === 0;
+  $("btn-modo-cartoes").classList.toggle("btn-ativo", estado.modoIni === "cartoes");
+  $("btn-modo-tabela").classList.toggle("btn-ativo", estado.modoIni === "tabela");
+
+  const lista = filtrarIniciativas();
+  const alvo = $("vis-iniciativas");
+  if (!lista.length) {
+    alvo.replaceChildren(el("div", { class: "cartao" },
+      el("h3", {}, "Nenhuma iniciativa comunitária neste recorte"),
+      el("p", { class: "nota", style: "margin-top:4px" },
+        "O cadastro oficial inicia vazio para não exibir projetos não verificados em campo. Use o formulário abaixo para registrar escolinhas, grupos musicais, artesãos e projetos sociais de Guapó.")
+    ));
+    return;
+  }
+
+  if (estado.modoIni === "cartoes") {
+    alvo.replaceChildren(el("div", { class: "grade-3" }, ...lista.map(i => el("article", { class: "cartao" },
+      el("h3", {}, i.nome),
+      el("p", { class: "nota", style: "margin:0 0 8px" }, `${i.bairro} · ${i.periodicidade}`),
+      el("p", { style: "margin:0 0 10px;font-size:.9rem" }, i.descricao),
+      el("div", { class: "chips" },
+        el("span", { class: "chip" }, ROTULO_CAT[i.categoria] || i.categoria),
+        el("span", { class: "chip chip-ocre" }, ROTULO_STATUS[i.status] || i.status),
+        el("span", { class: "chip chip-verde" }, ROTULO_PARC[i.potencial_parceria] || i.potencial_parceria),
+        ...i.publico_alvo.map(p => el("span", { class: "chip" }, ROTULO_PUB[p] || p)),
+        i._local ? el("span", { class: "chip chip-vermelho" }, "Rascunho local") : ""
+      )
+    ))));
+    return;
+  }
+
+  const tbody = el("tbody", {}, ...lista.map(i => el("tr", {},
+    el("td", {}, el("strong", {}, i.nome), i._local ? el("div", { class: "nota" }, "Rascunho local") : ""),
+    el("td", {}, ROTULO_CAT[i.categoria] || i.categoria),
+    el("td", {}, i.bairro),
+    el("td", {}, i.publico_alvo.map(p => ROTULO_PUB[p] || p).join(", ")),
+    el("td", {}, i.periodicidade),
+    el("td", {}, ROTULO_STATUS[i.status] || i.status),
+    el("td", {}, ROTULO_PARC[i.potencial_parceria] || i.potencial_parceria)
+  )));
+  alvo.replaceChildren(el("div", { class: "cartao" }, el("div", { class: "rolagem" }, el("table", {},
+    el("thead", {}, el("tr", {}, ...["Iniciativa", "Categoria", "Bairro", "Público-alvo", "Periodicidade", "Situação", "Parceria"].map(c => el("th", { scope: "col" }, c)))),
+    tbody
+  ))));
+}
+
+function escaparCsv(v) {
+  const s = String(v == null ? "" : v);
+  return /[",\n;]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+}
+function baixarArquivo(nome, conteudo, mime) {
+  const blob = new Blob([conteudo], { type: mime });
+  const a = el("a", { download: nome });
+  const url = URL.createObjectURL(blob);
+  a.href = url;
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+function slugify(texto) {
+  return texto.normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "iniciativa";
+}
+
+function iniciar() {
+  estado.rascunhos = carregarRascunhos();
+  $("consulta-receita").textContent = (D.consulta_receita || "").split("-").reverse().join("/");
+  $("base-receita").textContent = D.base_receita || "";
+
+  const popular = (id, valores) => {
+    const sel = $(id);
+    for (const v of valores) sel.append(el("option", { value: v }, v));
+  };
+  popular("f-natureza", [...new Set(D.oscs.map(o => o.natureza))].sort());
+  popular("f-atividade", [...new Set(D.oscs.map(o => o.atividade))].sort());
+  popular("f-bairro", D.bairros);
+  popular("fi-bairro", D.bairros);
+  popular("ni-bairro", D.bairros);
+
+  for (const p of D.publicos) {
+    $("fi-publico").append(el("option", { value: p.id }, p.rotulo));
+    const chk = el("input", { type: "checkbox", name: "publico", value: p.id });
+    $("ni-publicos").append(el("label", {}, chk, p.rotulo));
+  }
+  for (const c of D.categorias) {
+    $("fi-categoria").append(el("option", { value: c.id }, c.rotulo));
+    $("ni-categoria").append(el("option", { value: c.id }, c.rotulo));
+  }
+  for (const o of D.oscs) {
+    $("ni-cnpj").append(el("option", { value: o.cnpj }, `${o.nome} (${o.bairro})`));
+  }
+
+  $("f-natureza").onchange = e => { estado.natureza = e.target.value; desenharOscs(); };
+  $("f-atividade").onchange = e => { estado.atividade = e.target.value; desenharOscs(); };
+  $("f-bairro").onchange = e => { estado.bairro = e.target.value; desenharOscs(); };
+  $("f-busca").oninput = e => { estado.busca = e.target.value; desenharOscs(); };
+
+  $("fi-publico").onchange = e => { estado.iniPublico = e.target.value; desenharIniciativas(); };
+  $("fi-categoria").onchange = e => { estado.iniCategoria = e.target.value; desenharIniciativas(); };
+  $("fi-bairro").onchange = e => { estado.iniBairro = e.target.value; desenharIniciativas(); };
+  $("btn-modo-cartoes").onclick = () => { estado.modoIni = "cartoes"; desenharIniciativas(); };
+  $("btn-modo-tabela").onclick = () => { estado.modoIni = "tabela"; desenharIniciativas(); };
+
+  $("btn-exportar-oscs-csv").onclick = () => {
+    const cols = ["CNPJ", "Organização", "Natureza jurídica", "Atividade principal", "Eixo", "Bairro padronizado", "Bairro cadastro"];
+    const linhas = filtrarOscs().map(o => [o.cnpj, o.nome, o.natureza, o.atividade, o.eixo, o.bairro, o.bairro_cadastro]);
+    const csv = "\uFEFF" + [cols, ...linhas].map(l => l.map(escaparCsv).join(",")).join("\n") + "\n";
+    baixarArquivo("oscs-guapo-filtradas.csv", csv, "text/csv;charset=utf-8");
+  };
+
+  $("btn-exportar-ini-csv").onclick = () => {
+    const cols = ["id_iniciativa", "nome", "categoria", "descricao", "bairro", "publico_alvo", "periodicidade", "status", "potencial_parceria", "cnpj_osc", "data_registro"];
+    const linhas = filtrarIniciativas().map(i => [i.id_iniciativa, i.nome, i.categoria, i.descricao, i.bairro, i.publico_alvo.join(" | "), i.periodicidade, i.status, i.potencial_parceria, i.cnpj_osc, i.data_registro]);
+    const csv = "\uFEFF" + [cols, ...linhas].map(l => l.map(escaparCsv).join(",")).join("\n") + "\n";
+    baixarArquivo("iniciativas-culturais-guapo.csv", csv, "text/csv;charset=utf-8");
+  };
+
+  $("btn-exportar-ini-json").onclick = () => {
+    const limpas = todasIniciativas().map(({ _local, nucleo, ...resto }) => resto);
+    const doc = {
+      versao_schema: 1,
+      codigo_ibge: D.codigo_ibge,
+      instrucoes: "Salve em dados/cultura/iniciativas.json e rode: python scripts/gerar_painel_terceiro_setor.py",
+      iniciativas: limpas
+    };
+    baixarArquivo("iniciativas.json", JSON.stringify(doc, null, 2) + "\n", "application/json;charset=utf-8");
+  };
+
+  $("btn-limpar-rascunhos").onclick = () => {
+    estado.rascunhos = [];
+    salvarRascunhos();
+    desenharIniciativas();
+    desenharSinergiasELacunas();
+  };
+
+  $("form-nova-iniciativa").onsubmit = e => {
+    e.preventDefault();
+    const msg = $("msg-form");
+    const nome = $("ni-nome").value.trim();
+    const pubs = [...document.querySelectorAll('#ni-publicos input:checked')].map(c => c.value);
+    if (!pubs.length) {
+      msg.className = "msg-form msg-erro";
+      msg.textContent = "Selecione ao menos um público-alvo.";
+      return;
+    }
+    const baseSlug = slugify(nome);
+    const existentes = new Set(todasIniciativas().map(i => i.id_iniciativa));
+    let id = baseSlug, n = 2;
+    while (existentes.has(id)) { id = `${baseSlug}-${n++}`; }
+    const hoje = new Date().toISOString().slice(0, 10);
+    estado.rascunhos.push({
+      id_iniciativa: id,
+      nome,
+      categoria: $("ni-categoria").value,
+      descricao: $("ni-descricao").value.trim(),
+      bairro: $("ni-bairro").value,
+      publico_alvo: pubs,
+      periodicidade: $("ni-periodicidade").value.trim(),
+      status: $("ni-status").value,
+      potencial_parceria: $("ni-parceria").value,
+      cnpj_osc: $("ni-cnpj").value,
+      data_registro: hoje
+    });
+    salvarRascunhos();
+    e.target.reset();
+    msg.className = "msg-form msg-ok";
+    msg.textContent = `Iniciativa "${nome}" adicionada como rascunho local. Use "Exportar iniciativas.json" para publicar no repositório.`;
+    desenharIniciativas();
+    desenharSinergiasELacunas();
+  };
+
+  desenharOscs();
+  desenharSinergiasELacunas();
+  desenharIniciativas();
+  addEventListener("scroll", esconderDica, { passive: true });
+}
+
+iniciar();
+</script>
+</body>
+</html>
