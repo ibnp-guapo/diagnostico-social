@@ -99,6 +99,26 @@ Saídas em `dados/educacao/`:
 
 ---
 
+## 🎭 Equipamentos de cultura, lazer e esporte
+
+Catálogo georreferenciado de praças públicas, ginásios, estádios, quadras e campos comunitários, centros de convivência/CRAS, feiras e espaços culturais/eventos de Guapó, cruzado com os dados oficiais de entorno urbano (iluminação pública, pavimentação, calçada e arborização por setor censitário — IBGE Censo 2022) e um protocolo editável de vistorias de campo da IBNP:
+
+```bash
+python scripts/baixar_cultura.py                     # baixa CNEFE + IBGE Entorno 2022, valida e grava em dados/cultura/
+python scripts/baixar_cultura.py --aplicar-vistorias # aplica vistorias.json editado localmente e atualiza CSV/GeoJSON/mapa (sem rede)
+python scripts/baixar_cultura.py --apenas-mapa       # regenera mapa_cultura.html a partir dos GeoJSONs locais
+```
+
+Saídas em `dados/cultura/`:
+
+- `equipamentos.geojson` e `equipamentos.csv` — 17 equipamentos georreferenciados (`NV_GEO_COORD = 1`), com atributos de estrutura, percentuais oficiais do entorno IBGE 2022 e status da vistoria de campo (`nao_avaliado` até inspeção presencial).
+- `cobertura_bairros.geojson` — bairros de Guapó com quantidade de equipamentos, iluminação pública média do entorno e equipamento mais próximo por categoria.
+- `vistorias.json` — registro estruturado e validado para inspeções presenciais (estado de conservação, iluminação local e segurança do entorno).
+- `mapa_cultura.html` — mapa territorial interativo autocontido com filtros por categoria, núcleo, iluminação do entorno e conservação, além de camada opcional de referência das quadras/bibliotecas escolares.
+- `fontes_cultura.json` — fontes oficiais, data da consulta e pendências documentadas para coleta de GPS em campo (como Biblioteca Pública Municipal, Centro de Eventos Lázaro Rosa, CECO e pistas de skate/caminhada).
+
+---
+
 ## 🤝 OSCs ativas de Guapó
 
 Lista de associações, organizações religiosas e fundações com CNPJ ativo em Guapó, pela API [Minha Receita](https://minhareceita.org) (dados públicos da Receita Federal):
