@@ -45,10 +45,11 @@ Os CSVs vão para `dados/pnds_2023/`. O recorte padrão é Brasil, Centro-Oeste,
 
 ## 🎓 Indicadores educacionais (INEP)
 
-IDEB e Saeb (2005 a 2025) e, de 2012 a 2025, aprovação, reprovação, abandono e distorção idade-série de Guapó, por município e por escola:
+IDEB e Saeb (2005 a 2025) e, de 2012 a 2025, aprovação, reprovação, abandono e distorção idade-série de Guapó, por município e por escola. A evasão (2007 a 2021) sai só por município:
 
 ```bash
 python scripts/baixar_educacao.py                                # carga completa (cerca de 2 GB de download)
+python scripts/baixar_educacao.py --indicador transicao          # atualiza só um indicador e mantém os demais
 python scripts/baixar_educacao.py --anos 2025 --saida teste      # só um ano, em outra pasta
 python -m unittest discover -s tests                             # testes, sem acessar a rede
 ```
@@ -57,11 +58,25 @@ O resultado vai para `dados/educacao/indicadores.csv`, uma linha por valor, no f
 
 Cuidados ao usar os números:
 
-- **Valor vazio não é zero**: a coluna `simbolo` traz a marca original do INEP (`--`, `-`, `ND`).
+- **Valor vazio não é zero**: a coluna `simbolo` traz a marca original do INEP (`--`, `-`, `ND`, `***`).
 - **Não compare escolas por um único ano**: em turmas pequenas, um só aluno muda muito a taxa.
 - **2020 e 2021** refletem a pandemia, e muitas redes adotaram aprovação automática.
-- **Abandono não é evasão**: abandono é deixar a escola durante o ano; evasão é não se matricular no ano seguinte.
+- **Abandono não é evasão**: abandono é deixar a escola durante o ano; evasão é não se matricular no ano seguinte. Na evasão, `ano` é o de partida: 2021 é a passagem de 2021 para 2022.
 - As **metas do IDEB** vão só até 2021.
+
+---
+
+## 📊 Painel de evasão e defasagem escolar
+
+Página única com evasão por ano escolar, IDEB e metas, comparação entre escolas municipais e estaduais e áreas de atenção, com filtros de etapa, rede e ano:
+
+```bash
+python scripts/gerar_painel.py      # lê dados/educacao/ e grava painel/
+```
+
+Abra `painel/index.html` no navegador. A página funciona sem internet e não usa rastreadores; só o mapa completo (`painel/mapa.html`) carrega imagens e código de fora. Para publicar, basta servir a pasta `painel/`. **Gere o painel de novo sempre que os dados mudarem**: um teste avisa quando ele fica desatualizado.
+
+Uma escola entra em **atenção** quando sua distorção idade-série supera a da rede pública de Guapó na mesma etapa, no ano escolhido e em pelo menos 2 dos últimos 3. Com menos de 3 anos de dados, ela aparece como **observar**.
 
 ---
 

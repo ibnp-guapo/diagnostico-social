@@ -2,7 +2,9 @@
 
 import csv
 import io
+import json
 import sys
+import tempfile
 import unittest
 import zipfile
 from pathlib import Path
@@ -150,6 +152,45 @@ class Rendimento(unittest.TestCase):
         self.assertEqual(validar(registros), [])
 
 
+class Transicao(unittest.TestCase):
+    fonte = {"indicador": "transicao", "nivel": "município", "ano": 2021}
+    blocos = ["Taxa de Promoção", "Taxa de Repetência", "Taxa de Evasão", "Migração para EJA"]
+
+    def linhas(self, taxas, periodo="2021/2022", blocos=blocos):
+        titulos = ["Ano", "Região", "UF", "Código do Município", "Nome do Município",
+                   "Localização", "Dependência Administrativa"]
+        topo = [None] * 7
+        for bloco in blocos:
+            topo += [bloco] + [None] * 15
+        valores = [v for taxa in taxas for v in [taxa] * 16]
+        return [*TOPO, topo, titulos + ROTULOS[:-1] * 4,
+                [periodo, "Centro-Oeste", "GO", 5209200, "Guapó", "Total", "Pública", *valores]]
+
+    def test_quatro_blocos(self):
+        registros = ler(self.fonte, self.linhas([80.5, 5, 12.7, 1.8]))
+        self.assertEqual(len(registros), 64)
+        self.assertEqual(valor(registros, metrica="taxa_evasao", etapa="9º ano"), ("12.7", ""))
+        self.assertEqual(valor(registros, metrica="taxa_migracao_eja", etapa="3ª série"),
+                         ("1.8", ""))
+        self.assertNotIn("4ª série", {r["etapa"] for r in registros})
+        self.assertEqual({(r["ano"], r["fonte"]) for r in registros},
+                         {(2021, "INEP, Taxas de Transição 2021/2022")})
+        self.assertEqual(validar(registros), [])
+
+    def test_sem_dado_e_soma_errada(self):
+        registros = ler(self.fonte, self.linhas(["***"] * 4))
+        self.assertEqual({(r["valor"], r["simbolo"]) for r in registros}, {("", "***")})
+        self.assertEqual(validar(registros), [])
+        self.assertTrue(validar(ler(self.fonte, self.linhas([80, 5, 10, 1]))))
+
+    def test_interrompe_em_vez_de_adivinhar(self):
+        trocados = [self.blocos[0], self.blocos[2], self.blocos[1], self.blocos[3]]
+        for nome, linhas in {"blocos trocados": self.linhas([25] * 4, blocos=trocados),
+                             "outro período": self.linhas([25] * 4, "2020/2021")}.items():
+            with self.subTest(nome), self.assertRaises(RuntimeError):
+                ler(self.fonte, linhas)
+
+
 class Ideb(unittest.TestCase):
     def linhas(self, titulo_ideb="IDEB 20212 (N x P)"):
         return [
@@ -205,10 +246,29 @@ class Schema(unittest.TestCase):
         self.assertEqual(len(validar(taxas)), 1)
 
 
+class CargaParcial(unittest.TestCase):
+    def test_mantem_os_outros_indicadores(self):
+        urls = {i: next(f["url"] for f in edu.montar_fontes() if f["indicador"] == i)
+                for i in ("ideb", "transicao")}
+        with tempfile.TemporaryDirectory() as pasta:
+            pasta = Path(pasta)
+            vazio = dict.fromkeys(COLUNAS, "") | {"ano": 2021}
+            edu.gravar_csv(pasta / "indicadores.csv", COLUNAS,
+                           [list((vazio | {"metrica": m}).values())
+                            for m in ("ideb", "taxa_evasao", "taxa_promocao")])
+            (pasta / "fontes.json").write_text(json.dumps({
+                "data_da_consulta": "2026-01-02",
+                "arquivos": [{"url": u, "registros": 1} for u in urls.values()]}))
+            registros, arquivos = edu.ler_anteriores(pasta, "transicao")
+        self.assertEqual([r["metrica"] for r in registros], ["ideb"])
+        self.assertEqual(arquivos, [{"data_da_consulta": "2026-01-02", "url": urls["ideb"],
+                                     "registros": 1}])
+
+
 class Fontes(unittest.TestCase):
     def test_uma_url_por_fonte(self):
         fontes = edu.montar_fontes()
-        self.assertEqual(len({f["url"] for f in fontes}), 62)
+        self.assertEqual(len({f["url"] for f in fontes}), 77)
 
     def test_arquivo_publicado(self):
         caminho = RAIZ / "dados" / "educacao" / "indicadores.csv"

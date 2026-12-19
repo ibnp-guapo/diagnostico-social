@@ -2,7 +2,7 @@
 
 Serve a todos os monitores. Cada registro é um dicionário com as chaves de COLUNAS;
 "valor" e "símbolo" são textos. Sem dado: valor vazio e o símbolo original da fonte
-("--", "-", "ND"), que nunca equivale a zero.
+("--", "-", "ND", "***"), que nunca equivale a zero.
 """
 
 import re
@@ -25,12 +25,21 @@ METRICAS = {
     "taxa_reprovacao": ("%", 0, 100),
     "taxa_abandono": ("%", 0, 100),
     "distorcao_idade_serie": ("%", 0, 100),
+    # o ano é o de partida: 2021 é a passagem de 2021 para 2022
+    "taxa_promocao": ("%", 0, 100),
+    "taxa_repetencia": ("%", 0, 100),
+    "taxa_evasao": ("%", 0, 100),
+    "taxa_migracao_eja": ("%", 0, 100),
 }
 NIVEIS = {"município", "escola"}
 REDES = {"Total", "Pública", "Privada", "Federal", "Estadual", "Municipal"}
 LOCALIZACOES = {"Total", "Urbana", "Rural"}
-RENDIMENTO = ("taxa_aprovacao", "taxa_reprovacao", "taxa_abandono")
-TOLERANCIA = 0.2001  # três taxas arredondadas em uma casa decimal
+# grupos de taxas que, juntas, somam 100
+SOMAM_100 = {
+    "rendimento": ("taxa_aprovacao", "taxa_reprovacao", "taxa_abandono"),
+    "transição": ("taxa_promocao", "taxa_repetencia", "taxa_evasao", "taxa_migracao_eja"),
+}
+TOLERANCIA = 0.2001  # até quatro taxas arredondadas em uma casa decimal
 
 
 def validar(registros):
@@ -83,12 +92,14 @@ def validar(registros):
             continue
         if not minimo <= valor <= maximo:
             problema(f"valor {valor} fora de {minimo} a {maximo}")
-        if r["metrica"] in RENDIMENTO:
-            grupo = tuple(r[c] for c in CHAVE if c != "metrica")
-            somas.setdefault(grupo, {})[r["metrica"]] = valor
+        for nome, metricas in SOMAM_100.items():
+            if r["metrica"] in metricas:
+                grupo = (nome, *(r[c] for c in CHAVE if c != "metrica"))
+                somas.setdefault(grupo, {})[r["metrica"]] = valor
 
     for grupo, taxas in somas.items():
-        if len(taxas) == len(RENDIMENTO) and abs(sum(taxas.values()) - 100) > TOLERANCIA:
+        completo = len(taxas) == len(SOMAM_100[grupo[0]])
+        if completo and abs(sum(taxas.values()) - 100) > TOLERANCIA:
             onde = " / ".join(str(v) for v in grupo if v)
-            problemas.append(f"{onde}: rendimento soma {sum(taxas.values()):.1f}, não 100")
+            problemas.append(f"{onde}: soma {sum(taxas.values()):.1f}, não 100")
     return problemas
