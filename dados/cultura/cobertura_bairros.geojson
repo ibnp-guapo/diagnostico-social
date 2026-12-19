@@ -1,0 +1,2793 @@
+{
+  "type": "FeatureCollection",
+  "name": "cobertura_cultura_bairros_guapo",
+  "metadata": {
+    "codigo_ibge": "5209200",
+    "municipio": "Guapó",
+    "uf": "GO",
+    "crs": "EPSG:4326",
+    "fonte": "IBGE, CNEFE 2022 e Censo Demográfico 2022 (Entorno)",
+    "total_bairros": 28
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Posselândia:Jardim Bela Vista",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.661343,
+              -16.917995
+            ],
+            [
+              -49.659587,
+              -16.915404
+            ],
+            [
+              -49.659506,
+              -16.915277
+            ],
+            [
+              -49.65954,
+              -16.914987
+            ],
+            [
+              -49.661171,
+              -16.917397
+            ],
+            [
+              -49.661343,
+              -16.917995
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Jardim Bela Vista",
+        "nucleo": "Posselândia",
+        "total_enderecos_cnefe": 19,
+        "centroide_latitude": -16.916485,
+        "centroide_longitude": -49.660437,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "quadra-coberta-posselandia",
+        "equipamento_mais_proximo_nome": "Quadra Coberta de Posselândia",
+        "distancia_equipamento_mais_proximo_km": 0.666,
+        "iluminacao_publica_media_pct": 99.3,
+        "pavimentacao_media_pct": 82.4,
+        "arborizacao_media_pct": 72.5,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 16.22
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 22.875
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "quadra-coberta-posselandia",
+            "nome": "Quadra Coberta de Posselândia",
+            "distancia_km": 0.666
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 16.579
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 15.496
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Posselândia:Jardim dos Ipês",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.665748,
+              -16.915721
+            ],
+            [
+              -49.662789,
+              -16.919584
+            ],
+            [
+              -49.662145,
+              -16.917899
+            ],
+            [
+              -49.662493,
+              -16.9164
+            ],
+            [
+              -49.66405,
+              -16.913483
+            ],
+            [
+              -49.664313,
+              -16.913436
+            ],
+            [
+              -49.665432,
+              -16.914674
+            ],
+            [
+              -49.665748,
+              -16.915721
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Jardim dos Ipês",
+        "nucleo": "Posselândia",
+        "total_enderecos_cnefe": 36,
+        "centroide_latitude": -16.916072,
+        "centroide_longitude": -49.663393,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "quadra-coberta-posselandia",
+        "equipamento_mais_proximo_nome": "Quadra Coberta de Posselândia",
+        "distancia_equipamento_mais_proximo_km": 0.49,
+        "iluminacao_publica_media_pct": 99.3,
+        "pavimentacao_media_pct": 82.4,
+        "arborizacao_media_pct": 72.5,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 16.452
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 23.122
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "quadra-coberta-posselandia",
+            "nome": "Quadra Coberta de Posselândia",
+            "distancia_km": 0.49
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 16.808
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 15.735
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Posselândia:Posselândia",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.735347,
+              -16.950082
+            ],
+            [
+              -49.617669,
+              -17.040178
+            ],
+            [
+              -49.55106,
+              -17.033589
+            ],
+            [
+              -49.54591,
+              -17.03089
+            ],
+            [
+              -49.527008,
+              -17.018949
+            ],
+            [
+              -49.484368,
+              -16.948099
+            ],
+            [
+              -49.51493,
+              -16.937564
+            ],
+            [
+              -49.641659,
+              -16.898709
+            ],
+            [
+              -49.650746,
+              -16.898423
+            ],
+            [
+              -49.715613,
+              -16.89842
+            ],
+            [
+              -49.722877,
+              -16.898631
+            ],
+            [
+              -49.723114,
+              -16.899071
+            ],
+            [
+              -49.735347,
+              -16.950082
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Posselândia",
+        "nucleo": "Posselândia",
+        "total_enderecos_cnefe": 709,
+        "centroide_latitude": -16.916467,
+        "centroide_longitude": -49.665933,
+        "equipamentos_no_bairro": [
+          "estadio-posselandia",
+          "quadra-coberta-posselandia"
+        ],
+        "total_equipamentos_no_bairro": 2,
+        "equipamento_mais_proximo_id": "estadio-posselandia",
+        "equipamento_mais_proximo_nome": "Estádio de Posselândia",
+        "distancia_equipamento_mais_proximo_km": 0.396,
+        "iluminacao_publica_media_pct": 96.2,
+        "pavimentacao_media_pct": 86.1,
+        "arborizacao_media_pct": 72.2,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 16.701
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 23.378
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "estadio-posselandia",
+            "nome": "Estádio de Posselândia",
+            "distancia_km": 0.396
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 17.054
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 15.987
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Posselândia:Vale dos Sonhos",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.662682,
+              -16.908815
+            ],
+            [
+              -49.66268,
+              -16.908938
+            ],
+            [
+              -49.662563,
+              -16.91062
+            ],
+            [
+              -49.662532,
+              -16.910735
+            ],
+            [
+              -49.662465,
+              -16.91084
+            ],
+            [
+              -49.662102,
+              -16.910895
+            ],
+            [
+              -49.661272,
+              -16.910673
+            ],
+            [
+              -49.661073,
+              -16.910592
+            ],
+            [
+              -49.660963,
+              -16.910435
+            ],
+            [
+              -49.661097,
+              -16.90807
+            ],
+            [
+              -49.661123,
+              -16.907647
+            ],
+            [
+              -49.661298,
+              -16.907398
+            ],
+            [
+              -49.661492,
+              -16.90742
+            ],
+            [
+              -49.662617,
+              -16.907797
+            ],
+            [
+              -49.662682,
+              -16.908815
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Vale dos Sonhos",
+        "nucleo": "Posselândia",
+        "total_enderecos_cnefe": 151,
+        "centroide_latitude": -16.909311,
+        "centroide_longitude": -49.661862,
+        "equipamentos_no_bairro": [
+          "campo-futebol-vale-dos-sonhos"
+        ],
+        "total_equipamentos_no_bairro": 1,
+        "equipamento_mais_proximo_id": "campo-futebol-vale-dos-sonhos",
+        "equipamento_mais_proximo_nome": "Campo de Futebol Comunitário do Vale dos Sonhos",
+        "distancia_equipamento_mais_proximo_km": 0.124,
+        "iluminacao_publica_media_pct": 99.1,
+        "pavimentacao_media_pct": 96.5,
+        "arborizacao_media_pct": 25.4,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 15.903
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 22.61
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "campo-futebol-vale-dos-sonhos",
+            "nome": "Campo de Futebol Comunitário do Vale dos Sonhos",
+            "distancia_km": 0.124
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 16.249
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 15.204
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Posselândia:Vila Luciene",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.659922,
+              -16.917144
+            ],
+            [
+              -49.659675,
+              -16.917768
+            ],
+            [
+              -49.659321,
+              -16.918088
+            ],
+            [
+              -49.65919,
+              -16.918073
+            ],
+            [
+              -49.659131,
+              -16.918026
+            ],
+            [
+              -49.658749,
+              -16.917598
+            ],
+            [
+              -49.658696,
+              -16.917517
+            ],
+            [
+              -49.656748,
+              -16.914446
+            ],
+            [
+              -49.657827,
+              -16.913287
+            ],
+            [
+              -49.65804,
+              -16.913182
+            ],
+            [
+              -49.658216,
+              -16.913302
+            ],
+            [
+              -49.659176,
+              -16.914206
+            ],
+            [
+              -49.659922,
+              -16.917144
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Vila Luciene",
+        "nucleo": "Posselândia",
+        "total_enderecos_cnefe": 76,
+        "centroide_latitude": -16.915345,
+        "centroide_longitude": -49.65825,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "quadra-coberta-posselandia",
+        "equipamento_mais_proximo_nome": "Quadra Coberta de Posselândia",
+        "distancia_equipamento_mais_proximo_km": 0.755,
+        "iluminacao_publica_media_pct": 99.3,
+        "pavimentacao_media_pct": 82.4,
+        "arborizacao_media_pct": 72.5,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 15.956
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 22.61
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "quadra-coberta-posselandia",
+            "nome": "Quadra Coberta de Posselândia",
+            "distancia_km": 0.755
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 16.316
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 15.232
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Boa Vista",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.539112,
+              -16.834545
+            ],
+            [
+              -49.538501,
+              -16.834746
+            ],
+            [
+              -49.538636,
+              -16.834634
+            ],
+            [
+              -49.539112,
+              -16.834545
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Boa Vista",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 5,
+        "centroide_latitude": -16.834634,
+        "centroide_longitude": -49.53878,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "ginasio-esportes-municipal",
+        "equipamento_mais_proximo_nome": "Ginásio de Esportes Municipal",
+        "distancia_equipamento_mais_proximo_km": 0.135,
+        "iluminacao_publica_media_pct": 99.5,
+        "pavimentacao_media_pct": 98.1,
+        "arborizacao_media_pct": 77.7,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 0.396
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 7.198
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "ginasio-esportes-municipal",
+            "nome": "Ginásio de Esportes Municipal",
+            "distancia_km": 0.135
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 0.796
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-dona-alice-silva-santos",
+            "nome": "Praça Dona Alice Silva Santos (N. Sra. do Perpétuo Socorro)",
+            "distancia_km": 0.503
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Buritis",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.543218,
+              -16.824249
+            ],
+            [
+              -49.540981,
+              -16.82702
+            ],
+            [
+              -49.540757,
+              -16.827172
+            ],
+            [
+              -49.540693,
+              -16.827108
+            ],
+            [
+              -49.540107,
+              -16.825835
+            ],
+            [
+              -49.539961,
+              -16.825491
+            ],
+            [
+              -49.539928,
+              -16.82539
+            ],
+            [
+              -49.539961,
+              -16.825278
+            ],
+            [
+              -49.540399,
+              -16.824087
+            ],
+            [
+              -49.540514,
+              -16.824002
+            ],
+            [
+              -49.541988,
+              -16.823612
+            ],
+            [
+              -49.542347,
+              -16.823524
+            ],
+            [
+              -49.54251,
+              -16.823504
+            ],
+            [
+              -49.543167,
+              -16.823954
+            ],
+            [
+              -49.543218,
+              -16.824249
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Buritis",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 253,
+        "centroide_latitude": -16.825013,
+        "centroide_longitude": -49.541261,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "praca-dona-alice-silva-santos",
+        "equipamento_mais_proximo_nome": "Praça Dona Alice Silva Santos (N. Sra. do Perpétuo Socorro)",
+        "distancia_equipamento_mais_proximo_km": 0.672,
+        "iluminacao_publica_media_pct": 100.0,
+        "pavimentacao_media_pct": 99.6,
+        "arborizacao_media_pct": 83.8,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 1.045
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 7.143
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "ginasio-esportes-municipal",
+            "nome": "Ginásio de Esportes Municipal",
+            "distancia_km": 0.983
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 0.844
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-dona-alice-silva-santos",
+            "nome": "Praça Dona Alice Silva Santos (N. Sra. do Perpétuo Socorro)",
+            "distancia_km": 0.672
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Centro",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.540624,
+              -16.834996
+            ],
+            [
+              -49.540623,
+              -16.840668
+            ],
+            [
+              -49.540621,
+              -16.840747
+            ],
+            [
+              -49.538844,
+              -16.840743
+            ],
+            [
+              -49.53079,
+              -16.838784
+            ],
+            [
+              -49.52663,
+              -16.83314
+            ],
+            [
+              -49.530192,
+              -16.826017
+            ],
+            [
+              -49.532956,
+              -16.822492
+            ],
+            [
+              -49.533338,
+              -16.822464
+            ],
+            [
+              -49.539208,
+              -16.832222
+            ],
+            [
+              -49.539722,
+              -16.83316
+            ],
+            [
+              -49.540612,
+              -16.834926
+            ],
+            [
+              -49.540624,
+              -16.834996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Centro",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 2107,
+        "centroide_latitude": -16.832373,
+        "centroide_longitude": -49.533699,
+        "equipamentos_no_bairro": [
+          "centro-multiplo-uso-municipal",
+          "cras-guapo",
+          "feira-municipal-centro",
+          "ginasio-esportes-municipal",
+          "nucleo-esportivo-artes-marciais",
+          "praca-sao-sebastiao"
+        ],
+        "total_equipamentos_no_bairro": 6,
+        "equipamento_mais_proximo_id": "centro-multiplo-uso-municipal",
+        "equipamento_mais_proximo_nome": "Centro de Múltiplo Uso Municipal (Ação e Promoção Social)",
+        "distancia_equipamento_mais_proximo_km": 0.127,
+        "iluminacao_publica_media_pct": 99.9,
+        "pavimentacao_media_pct": 95.2,
+        "arborizacao_media_pct": 77.0,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "centro-multiplo-uso-municipal",
+            "nome": "Centro de Múltiplo Uso Municipal (Ação e Promoção Social)",
+            "distancia_km": 0.127
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 6.603
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "nucleo-esportivo-artes-marciais",
+            "nome": "Núcleo Esportivo — Escola de Artes Marciais",
+            "distancia_km": 0.215
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 0.401
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-sao-sebastiao",
+            "nome": "Praça São Sebastião (Praça da Matriz)",
+            "distancia_km": 0.49
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Cidade Nova",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.547411,
+              -16.844752
+            ],
+            [
+              -49.54707,
+              -16.846221
+            ],
+            [
+              -49.544037,
+              -16.847108
+            ],
+            [
+              -49.539166,
+              -16.846253
+            ],
+            [
+              -49.537195,
+              -16.845616
+            ],
+            [
+              -49.537015,
+              -16.845556
+            ],
+            [
+              -49.536964,
+              -16.845522
+            ],
+            [
+              -49.535757,
+              -16.843593
+            ],
+            [
+              -49.535749,
+              -16.843575
+            ],
+            [
+              -49.531583,
+              -16.827088
+            ],
+            [
+              -49.531586,
+              -16.82703
+            ],
+            [
+              -49.531656,
+              -16.825919
+            ],
+            [
+              -49.537512,
+              -16.823289
+            ],
+            [
+              -49.539029,
+              -16.82406
+            ],
+            [
+              -49.546515,
+              -16.841012
+            ],
+            [
+              -49.547411,
+              -16.844752
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Cidade Nova",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 1730,
+        "centroide_latitude": -16.840095,
+        "centroide_longitude": -49.54003,
+        "equipamentos_no_bairro": [
+          "praca-conjunto-cidade-nova"
+        ],
+        "total_equipamentos_no_bairro": 1,
+        "equipamento_mais_proximo_id": "praca-conjunto-cidade-nova",
+        "equipamento_mais_proximo_nome": "Praça do Conjunto Cidade Nova",
+        "distancia_equipamento_mais_proximo_km": 0.15,
+        "iluminacao_publica_media_pct": 99.9,
+        "pavimentacao_media_pct": 95.5,
+        "arborizacao_media_pct": 81.1,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 0.943
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 7.559
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "estadio-municipal-valdir-candido-queiroz",
+            "nome": "Estádio Municipal Valdir Cândido de Queiroz",
+            "distancia_km": 0.6
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 1.388
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 0.15
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Cidade de Guapó",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.547264,
+              -16.844704
+            ],
+            [
+              -49.546632,
+              -16.845618
+            ],
+            [
+              -49.545559,
+              -16.846495
+            ],
+            [
+              -49.545345,
+              -16.846647
+            ],
+            [
+              -49.545133,
+              -16.846786
+            ],
+            [
+              -49.544447,
+              -16.847215
+            ],
+            [
+              -49.544194,
+              -16.847307
+            ],
+            [
+              -49.540786,
+              -16.841477
+            ],
+            [
+              -49.540749,
+              -16.841406
+            ],
+            [
+              -49.540678,
+              -16.841214
+            ],
+            [
+              -49.542572,
+              -16.840317
+            ],
+            [
+              -49.544578,
+              -16.840708
+            ],
+            [
+              -49.545709,
+              -16.842023
+            ],
+            [
+              -49.547263,
+              -16.844417
+            ],
+            [
+              -49.547264,
+              -16.844704
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Cidade de Guapó",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 132,
+        "centroide_latitude": -16.843906,
+        "centroide_longitude": -49.544502,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "praca-conjunto-cidade-nova",
+        "equipamento_mais_proximo_nome": "Praça do Conjunto Cidade Nova",
+        "distancia_equipamento_mais_proximo_km": 0.754,
+        "iluminacao_publica_media_pct": 100.0,
+        "pavimentacao_media_pct": 85.4,
+        "arborizacao_media_pct": 79.1,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 1.561
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 8.171
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "estadio-municipal-valdir-candido-queiroz",
+            "nome": "Estádio Municipal Valdir Cândido de Queiroz",
+            "distancia_km": 1.234
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 1.991
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 0.754
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Jardim Imperial",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.537238,
+              -16.836072
+            ],
+            [
+              -49.537215,
+              -16.836369
+            ],
+            [
+              -49.536433,
+              -16.841733
+            ],
+            [
+              -49.535531,
+              -16.844469
+            ],
+            [
+              -49.535146,
+              -16.845146
+            ],
+            [
+              -49.535052,
+              -16.845043
+            ],
+            [
+              -49.533848,
+              -16.841837
+            ],
+            [
+              -49.533742,
+              -16.841552
+            ],
+            [
+              -49.533473,
+              -16.840747
+            ],
+            [
+              -49.533122,
+              -16.83942
+            ],
+            [
+              -49.533036,
+              -16.838368
+            ],
+            [
+              -49.532958,
+              -16.837322
+            ],
+            [
+              -49.533661,
+              -16.836319
+            ],
+            [
+              -49.5364,
+              -16.835963
+            ],
+            [
+              -49.536743,
+              -16.835947
+            ],
+            [
+              -49.537238,
+              -16.836072
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Jardim Imperial",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 634,
+        "centroide_latitude": -16.840362,
+        "centroide_longitude": -49.534798,
+        "equipamentos_no_bairro": [
+          "estadio-municipal-valdir-candido-queiroz"
+        ],
+        "total_equipamentos_no_bairro": 1,
+        "equipamento_mais_proximo_id": "campo-society-residencial-vale-do-sol",
+        "equipamento_mais_proximo_nome": "Campo de Futebol Society do Residencial Vale do Sol",
+        "distancia_equipamento_mais_proximo_km": 0.339,
+        "iluminacao_publica_media_pct": 99.9,
+        "pavimentacao_media_pct": 99.1,
+        "arborizacao_media_pct": 79.4,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 0.854
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 7.072
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "campo-society-residencial-vale-do-sol",
+            "nome": "Campo de Futebol Society do Residencial Vale do Sol",
+            "distancia_km": 0.339
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "parque-agropecuario-guapo",
+            "nome": "Parque Agropecuário de Guapó",
+            "distancia_km": 1.25
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 0.408
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Jardim Primavera",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.546609,
+              -16.843478
+            ],
+            [
+              -49.546542,
+              -16.84354
+            ],
+            [
+              -49.546042,
+              -16.843842
+            ],
+            [
+              -49.545543,
+              -16.844111
+            ],
+            [
+              -49.545436,
+              -16.844167
+            ],
+            [
+              -49.545216,
+              -16.84422
+            ],
+            [
+              -49.544873,
+              -16.843648
+            ],
+            [
+              -49.544663,
+              -16.843186
+            ],
+            [
+              -49.545758,
+              -16.842054
+            ],
+            [
+              -49.546038,
+              -16.842296
+            ],
+            [
+              -49.546435,
+              -16.842871
+            ],
+            [
+              -49.546609,
+              -16.843478
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Jardim Primavera",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 94,
+        "centroide_latitude": -16.843277,
+        "centroide_longitude": -49.545649,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "praca-conjunto-cidade-nova",
+        "equipamento_mais_proximo_nome": "Praça do Conjunto Cidade Nova",
+        "distancia_equipamento_mais_proximo_km": 0.826,
+        "iluminacao_publica_media_pct": 100.0,
+        "pavimentacao_media_pct": 83.5,
+        "arborizacao_media_pct": 92.1,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 1.585
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 8.251
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "estadio-municipal-valdir-candido-queiroz",
+            "nome": "Estádio Municipal Valdir Cândido de Queiroz",
+            "distancia_km": 1.277
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 2.003
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 0.826
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Residencial Bandeiras",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.524258,
+              -16.835508
+            ],
+            [
+              -49.522451,
+              -16.841953
+            ],
+            [
+              -49.522345,
+              -16.842322
+            ],
+            [
+              -49.519981,
+              -16.842961
+            ],
+            [
+              -49.519463,
+              -16.842782
+            ],
+            [
+              -49.519112,
+              -16.842648
+            ],
+            [
+              -49.519051,
+              -16.842504
+            ],
+            [
+              -49.518937,
+              -16.842031
+            ],
+            [
+              -49.519208,
+              -16.838403
+            ],
+            [
+              -49.519271,
+              -16.838178
+            ],
+            [
+              -49.519706,
+              -16.837248
+            ],
+            [
+              -49.519904,
+              -16.8371
+            ],
+            [
+              -49.524164,
+              -16.835004
+            ],
+            [
+              -49.524258,
+              -16.835508
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Residencial Bandeiras",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 576,
+        "centroide_latitude": -16.84014,
+        "centroide_longitude": -49.520889,
+        "equipamentos_no_bairro": [
+          "feira-municipal-ivan-jose-ramos",
+          "parque-agropecuario-guapo"
+        ],
+        "total_equipamentos_no_bairro": 2,
+        "equipamento_mais_proximo_id": "feira-municipal-ivan-jose-ramos",
+        "equipamento_mais_proximo_nome": "Feira Municipal Ivan José Ramos",
+        "distancia_equipamento_mais_proximo_km": 0.138,
+        "iluminacao_publica_media_pct": 100.0,
+        "pavimentacao_media_pct": 100.0,
+        "arborizacao_media_pct": 84.9,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "centro-multiplo-uso-municipal",
+            "nome": "Centro de Múltiplo Uso Municipal (Ação e Promoção Social)",
+            "distancia_km": 1.488
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 5.781
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "campo-society-residencial-vale-do-sol",
+            "nome": "Campo de Futebol Society do Residencial Vale do Sol",
+            "distancia_km": 1.15
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-ivan-jose-ramos",
+            "nome": "Feira Municipal Ivan José Ramos",
+            "distancia_km": 0.138
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-sao-sebastiao",
+            "nome": "Praça São Sebastião (Praça da Matriz)",
+            "distancia_km": 1.146
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Residencial Bom Jesus",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.547905,
+              -16.84447
+            ],
+            [
+              -49.547715,
+              -16.845104
+            ],
+            [
+              -49.547705,
+              -16.845133
+            ],
+            [
+              -49.547482,
+              -16.845441
+            ],
+            [
+              -49.545921,
+              -16.846328
+            ],
+            [
+              -49.545782,
+              -16.846367
+            ],
+            [
+              -49.543924,
+              -16.840141
+            ],
+            [
+              -49.545109,
+              -16.840999
+            ],
+            [
+              -49.545468,
+              -16.841295
+            ],
+            [
+              -49.545635,
+              -16.841435
+            ],
+            [
+              -49.545794,
+              -16.841573
+            ],
+            [
+              -49.546019,
+              -16.841824
+            ],
+            [
+              -49.547905,
+              -16.84447
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Residencial Bom Jesus",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 65,
+        "centroide_latitude": -16.843065,
+        "centroide_longitude": -49.546137,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "praca-conjunto-cidade-nova",
+        "equipamento_mais_proximo_nome": "Praça do Conjunto Cidade Nova",
+        "distancia_equipamento_mais_proximo_km": 0.864,
+        "iluminacao_publica_media_pct": 100.0,
+        "pavimentacao_media_pct": 89.0,
+        "arborizacao_media_pct": 55.2,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 1.603
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 8.287
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "estadio-municipal-valdir-candido-queiroz",
+            "nome": "Estádio Municipal Valdir Cândido de Queiroz",
+            "distancia_km": 1.303
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 2.016
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 0.864
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Residencial David Barbosa",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.544862,
+              -16.827716
+            ],
+            [
+              -49.544712,
+              -16.828097
+            ],
+            [
+              -49.544491,
+              -16.828245
+            ],
+            [
+              -49.543603,
+              -16.828492
+            ],
+            [
+              -49.543215,
+              -16.828472
+            ],
+            [
+              -49.542927,
+              -16.828034
+            ],
+            [
+              -49.541762,
+              -16.825943
+            ],
+            [
+              -49.54217,
+              -16.825256
+            ],
+            [
+              -49.542499,
+              -16.824965
+            ],
+            [
+              -49.542994,
+              -16.824589
+            ],
+            [
+              -49.543077,
+              -16.824623
+            ],
+            [
+              -49.543314,
+              -16.824799
+            ],
+            [
+              -49.543418,
+              -16.824903
+            ],
+            [
+              -49.544862,
+              -16.827716
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Residencial David Barbosa",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 226,
+        "centroide_latitude": -16.826555,
+        "centroide_longitude": -49.543241,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "praca-dona-alice-silva-santos",
+        "equipamento_mais_proximo_nome": "Praça Dona Alice Silva Santos (N. Sra. do Perpétuo Socorro)",
+        "distancia_equipamento_mais_proximo_km": 0.527,
+        "iluminacao_publica_media_pct": 3.1,
+        "pavimentacao_media_pct": 3.1,
+        "arborizacao_media_pct": 0.0,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 1.06
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 7.387
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "ginasio-esportes-municipal",
+            "nome": "Ginásio de Esportes Municipal",
+            "distancia_km": 0.918
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 0.974
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-dona-alice-silva-santos",
+            "nome": "Praça Dona Alice Silva Santos (N. Sra. do Perpétuo Socorro)",
+            "distancia_km": 0.527
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Residencial Dona Alice",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.543816,
+              -16.833647
+            ],
+            [
+              -49.543442,
+              -16.834162
+            ],
+            [
+              -49.541652,
+              -16.835079
+            ],
+            [
+              -49.541465,
+              -16.835102
+            ],
+            [
+              -49.540948,
+              -16.834451
+            ],
+            [
+              -49.540566,
+              -16.833648
+            ],
+            [
+              -49.540571,
+              -16.833559
+            ],
+            [
+              -49.540605,
+              -16.833385
+            ],
+            [
+              -49.540616,
+              -16.833375
+            ],
+            [
+              -49.540922,
+              -16.833148
+            ],
+            [
+              -49.542523,
+              -16.832155
+            ],
+            [
+              -49.542851,
+              -16.832159
+            ],
+            [
+              -49.543816,
+              -16.833647
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Residencial Dona Alice",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 232,
+        "centroide_latitude": -16.833669,
+        "centroide_longitude": -49.542028,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "praca-dona-alice-silva-santos",
+        "equipamento_mais_proximo_nome": "Praça Dona Alice Silva Santos (N. Sra. do Perpétuo Socorro)",
+        "distancia_equipamento_mais_proximo_km": 0.294,
+        "iluminacao_publica_media_pct": 100.0,
+        "pavimentacao_media_pct": 100.0,
+        "arborizacao_media_pct": 100.0,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 0.687
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 7.485
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "ginasio-esportes-municipal",
+            "nome": "Ginásio de Esportes Municipal",
+            "distancia_km": 0.377
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 0.974
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-dona-alice-silva-santos",
+            "nome": "Praça Dona Alice Silva Santos (N. Sra. do Perpétuo Socorro)",
+            "distancia_km": 0.294
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Residencial Morada do Sol",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.529945,
+              -16.836344
+            ],
+            [
+              -49.529932,
+              -16.836391
+            ],
+            [
+              -49.529623,
+              -16.835868
+            ],
+            [
+              -49.529556,
+              -16.835739
+            ],
+            [
+              -49.529499,
+              -16.835588
+            ],
+            [
+              -49.529677,
+              -16.835595
+            ],
+            [
+              -49.529796,
+              -16.835832
+            ],
+            [
+              -49.52983,
+              -16.835927
+            ],
+            [
+              -49.529945,
+              -16.836344
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Residencial Morada do Sol",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 11,
+        "centroide_latitude": -16.835902,
+        "centroide_longitude": -49.529727,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "praca-sao-sebastiao",
+        "equipamento_mais_proximo_nome": "Praça São Sebastião (Praça da Matriz)",
+        "distancia_equipamento_mais_proximo_km": 0.244,
+        "iluminacao_publica_media_pct": 100.0,
+        "pavimentacao_media_pct": 76.5,
+        "arborizacao_media_pct": 69.5,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "centro-multiplo-uso-municipal",
+            "nome": "Centro de Múltiplo Uso Municipal (Ação e Promoção Social)",
+            "distancia_km": 0.457
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 6.368
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "campo-society-residencial-vale-do-sol",
+            "nome": "Campo de Futebol Society do Residencial Vale do Sol",
+            "distancia_km": 0.593
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "parque-agropecuario-guapo",
+            "nome": "Parque Agropecuário de Guapó",
+            "distancia_km": 0.665
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-sao-sebastiao",
+            "nome": "Praça São Sebastião (Praça da Matriz)",
+            "distancia_km": 0.244
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Residencial Oliveira",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.547011,
+              -16.841865
+            ],
+            [
+              -49.546975,
+              -16.842491
+            ],
+            [
+              -49.546917,
+              -16.842537
+            ],
+            [
+              -49.546782,
+              -16.84263
+            ],
+            [
+              -49.54643,
+              -16.842711
+            ],
+            [
+              -49.546355,
+              -16.842538
+            ],
+            [
+              -49.54618,
+              -16.84212
+            ],
+            [
+              -49.546172,
+              -16.842068
+            ],
+            [
+              -49.546746,
+              -16.841177
+            ],
+            [
+              -49.547011,
+              -16.841865
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Residencial Oliveira",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 24,
+        "centroide_latitude": -16.842218,
+        "centroide_longitude": -49.546632,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "praca-conjunto-cidade-nova",
+        "equipamento_mais_proximo_nome": "Praça do Conjunto Cidade Nova",
+        "distancia_equipamento_mais_proximo_km": 0.884,
+        "iluminacao_publica_media_pct": 100.0,
+        "pavimentacao_media_pct": 89.0,
+        "arborizacao_media_pct": 55.2,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 1.576
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 8.296
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "estadio-municipal-valdir-candido-queiroz",
+            "nome": "Estádio Municipal Valdir Cândido de Queiroz",
+            "distancia_km": 1.292
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 1.977
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 0.884
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Residencial Vale do Sol",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.534595,
+              -16.844923
+            ],
+            [
+              -49.534477,
+              -16.845051
+            ],
+            [
+              -49.534204,
+              -16.845042
+            ],
+            [
+              -49.524031,
+              -16.842429
+            ],
+            [
+              -49.52841,
+              -16.835054
+            ],
+            [
+              -49.530688,
+              -16.835351
+            ],
+            [
+              -49.530709,
+              -16.835358
+            ],
+            [
+              -49.531636,
+              -16.836028
+            ],
+            [
+              -49.531706,
+              -16.83608
+            ],
+            [
+              -49.532852,
+              -16.838104
+            ],
+            [
+              -49.534554,
+              -16.844351
+            ],
+            [
+              -49.534595,
+              -16.844923
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Residencial Vale do Sol",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 841,
+        "centroide_latitude": -16.840418,
+        "centroide_longitude": -49.531623,
+        "equipamentos_no_bairro": [
+          "campo-society-residencial-vale-do-sol"
+        ],
+        "total_equipamentos_no_bairro": 1,
+        "equipamento_mais_proximo_id": "campo-society-residencial-vale-do-sol",
+        "equipamento_mais_proximo_nome": "Campo de Futebol Society do Residencial Vale do Sol",
+        "distancia_equipamento_mais_proximo_km": 0.054,
+        "iluminacao_publica_media_pct": 100.0,
+        "pavimentacao_media_pct": 94.1,
+        "arborizacao_media_pct": 81.8,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "centro-multiplo-uso-municipal",
+            "nome": "Centro de Múltiplo Uso Municipal (Ação e Promoção Social)",
+            "distancia_km": 0.844
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 6.776
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "campo-society-residencial-vale-do-sol",
+            "nome": "Campo de Futebol Society do Residencial Vale do Sol",
+            "distancia_km": 0.054
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "parque-agropecuario-guapo",
+            "nome": "Parque Agropecuário de Guapó",
+            "distancia_km": 0.935
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 0.746
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Santa Terezinha",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.53432,
+              -16.838172
+            ],
+            [
+              -49.534194,
+              -16.838204
+            ],
+            [
+              -49.533978,
+              -16.838183
+            ],
+            [
+              -49.53432,
+              -16.838172
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Santa Terezinha",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 5,
+        "centroide_latitude": -16.838187,
+        "centroide_longitude": -49.534162,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "estadio-municipal-valdir-candido-queiroz",
+        "equipamento_mais_proximo_nome": "Estádio Municipal Valdir Cândido de Queiroz",
+        "distancia_equipamento_mais_proximo_km": 0.343,
+        "iluminacao_publica_media_pct": 100.0,
+        "pavimentacao_media_pct": 100.0,
+        "arborizacao_media_pct": 71.4,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "centro-multiplo-uso-municipal",
+            "nome": "Centro de Múltiplo Uso Municipal (Ação e Promoção Social)",
+            "distancia_km": 0.611
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 6.903
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "estadio-municipal-valdir-candido-queiroz",
+            "nome": "Estádio Municipal Valdir Cândido de Queiroz",
+            "distancia_km": 0.343
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 1.041
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 0.521
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Vila Boa",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.543456,
+              -16.833842
+            ],
+            [
+              -49.543431,
+              -16.833865
+            ],
+            [
+              -49.541099,
+              -16.832378
+            ],
+            [
+              -49.53098,
+              -16.824609
+            ],
+            [
+              -49.530949,
+              -16.823441
+            ],
+            [
+              -49.535526,
+              -16.817622
+            ],
+            [
+              -49.542056,
+              -16.813635
+            ],
+            [
+              -49.542731,
+              -16.814685
+            ],
+            [
+              -49.543456,
+              -16.833842
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Vila Boa",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 502,
+        "centroide_latitude": -16.825332,
+        "centroide_longitude": -49.538103,
+        "equipamentos_no_bairro": [
+          "lagoa-park-show"
+        ],
+        "total_equipamentos_no_bairro": 1,
+        "equipamento_mais_proximo_id": "lagoa-park-show",
+        "equipamento_mais_proximo_nome": "Lagoa Park Show (Área de Eventos e Lazer)",
+        "distancia_equipamento_mais_proximo_km": 0.549,
+        "iluminacao_publica_media_pct": 99.8,
+        "pavimentacao_media_pct": 97.4,
+        "arborizacao_media_pct": 77.7,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 0.862
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 6.823
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "nucleo-esportivo-artes-marciais",
+            "nome": "Núcleo Esportivo — Escola de Artes Marciais",
+            "distancia_km": 0.759
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "lagoa-park-show",
+            "nome": "Lagoa Park Show (Área de Eventos e Lazer)",
+            "distancia_km": 0.549
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-dona-alice-silva-santos",
+            "nome": "Praça Dona Alice Silva Santos (N. Sra. do Perpétuo Socorro)",
+            "distancia_km": 0.74
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Vila Heitor",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.541013,
+              -16.83566
+            ],
+            [
+              -49.540947,
+              -16.83643
+            ],
+            [
+              -49.539181,
+              -16.835996
+            ],
+            [
+              -49.540498,
+              -16.835376
+            ],
+            [
+              -49.540675,
+              -16.835367
+            ],
+            [
+              -49.541013,
+              -16.83566
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Vila Heitor",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 21,
+        "centroide_latitude": -16.835808,
+        "centroide_longitude": -49.540524,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "ginasio-esportes-municipal",
+        "equipamento_mais_proximo_nome": "Ginásio de Esportes Municipal",
+        "distancia_equipamento_mais_proximo_km": 0.34,
+        "iluminacao_publica_media_pct": 99.5,
+        "pavimentacao_media_pct": 98.1,
+        "arborizacao_media_pct": 77.7,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 0.622
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 7.419
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "ginasio-esportes-municipal",
+            "nome": "Ginásio de Esportes Municipal",
+            "distancia_km": 0.34
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 1.013
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 0.52
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Vila João Pedro",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.546839,
+              -16.830583
+            ],
+            [
+              -49.546632,
+              -16.83299
+            ],
+            [
+              -49.546572,
+              -16.833317
+            ],
+            [
+              -49.54202,
+              -16.836284
+            ],
+            [
+              -49.538775,
+              -16.830873
+            ],
+            [
+              -49.538117,
+              -16.828974
+            ],
+            [
+              -49.537725,
+              -16.826999
+            ],
+            [
+              -49.537912,
+              -16.826892
+            ],
+            [
+              -49.538118,
+              -16.826853
+            ],
+            [
+              -49.541349,
+              -16.826455
+            ],
+            [
+              -49.544035,
+              -16.82842
+            ],
+            [
+              -49.546839,
+              -16.830583
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Vila João Pedro",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 575,
+        "centroide_latitude": -16.830395,
+        "centroide_longitude": -49.541206,
+        "equipamentos_no_bairro": [
+          "praca-dona-alice-silva-santos"
+        ],
+        "total_equipamentos_no_bairro": 1,
+        "equipamento_mais_proximo_id": "praca-dona-alice-silva-santos",
+        "equipamento_mais_proximo_nome": "Praça Dona Alice Silva Santos (N. Sra. do Perpétuo Socorro)",
+        "distancia_equipamento_mais_proximo_km": 0.087,
+        "iluminacao_publica_media_pct": 90.3,
+        "pavimentacao_media_pct": 86.8,
+        "arborizacao_media_pct": 66.0,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 0.646
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 7.289
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "ginasio-esportes-municipal",
+            "nome": "Ginásio de Esportes Municipal",
+            "distancia_km": 0.446
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 0.745
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-dona-alice-silva-santos",
+            "nome": "Praça Dona Alice Silva Santos (N. Sra. do Perpétuo Socorro)",
+            "distancia_km": 0.087
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Vila João Rassi",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.540068,
+              -16.834204
+            ],
+            [
+              -49.539978,
+              -16.834311
+            ],
+            [
+              -49.539627,
+              -16.834563
+            ],
+            [
+              -49.53839,
+              -16.835389
+            ],
+            [
+              -49.53817,
+              -16.835461
+            ],
+            [
+              -49.538148,
+              -16.835415
+            ],
+            [
+              -49.539364,
+              -16.834338
+            ],
+            [
+              -49.53966,
+              -16.834194
+            ],
+            [
+              -49.540068,
+              -16.834204
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Vila João Rassi",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 14,
+        "centroide_latitude": -16.834558,
+        "centroide_longitude": -49.53938,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "ginasio-esportes-municipal",
+        "equipamento_mais_proximo_nome": "Ginásio de Esportes Municipal",
+        "distancia_equipamento_mais_proximo_km": 0.155,
+        "iluminacao_publica_media_pct": 99.5,
+        "pavimentacao_media_pct": 98.1,
+        "arborizacao_media_pct": 77.7,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 0.447
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 7.255
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "ginasio-esportes-municipal",
+            "nome": "Ginásio de Esportes Municipal",
+            "distancia_km": 0.155
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 0.828
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-dona-alice-silva-santos",
+            "nome": "Praça Dona Alice Silva Santos (N. Sra. do Perpétuo Socorro)",
+            "distancia_km": 0.459
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Sede de Guapó:Vitória",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.531555,
+              -16.827352
+            ],
+            [
+              -49.531507,
+              -16.828076
+            ],
+            [
+              -49.531483,
+              -16.828247
+            ],
+            [
+              -49.530165,
+              -16.828802
+            ],
+            [
+              -49.529644,
+              -16.828882
+            ],
+            [
+              -49.52963,
+              -16.828763
+            ],
+            [
+              -49.530069,
+              -16.827019
+            ],
+            [
+              -49.530495,
+              -16.827095
+            ],
+            [
+              -49.531208,
+              -16.827242
+            ],
+            [
+              -49.531361,
+              -16.82729
+            ],
+            [
+              -49.531555,
+              -16.827352
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Vitória",
+        "nucleo": "Sede de Guapó",
+        "total_enderecos_cnefe": 104,
+        "centroide_latitude": -16.827756,
+        "centroide_longitude": -49.53066,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "feira-municipal-centro",
+        "equipamento_mais_proximo_nome": "Feira Municipal de Guapó",
+        "distancia_equipamento_mais_proximo_km": 0.416,
+        "iluminacao_publica_media_pct": 100.0,
+        "pavimentacao_media_pct": 86.1,
+        "arborizacao_media_pct": 81.8,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "centro-multiplo-uso-municipal",
+            "nome": "Centro de Múltiplo Uso Municipal (Ação e Promoção Social)",
+            "distancia_km": 0.608
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 6.13
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "nucleo-esportivo-artes-marciais",
+            "nome": "Núcleo Esportivo — Escola de Artes Marciais",
+            "distancia_km": 0.419
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 0.416
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-sao-sebastiao",
+            "nome": "Praça São Sebastião (Praça da Matriz)",
+            "distancia_km": 0.68
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Zona Rural:Condomínio Talismã",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.625934,
+              -16.894125
+            ],
+            [
+              -49.625138,
+              -16.897391
+            ],
+            [
+              -49.613745,
+              -16.891647
+            ],
+            [
+              -49.611325,
+              -16.889866
+            ],
+            [
+              -49.611369,
+              -16.888264
+            ],
+            [
+              -49.611572,
+              -16.884567
+            ],
+            [
+              -49.612867,
+              -16.88141
+            ],
+            [
+              -49.615133,
+              -16.880192
+            ],
+            [
+              -49.623958,
+              -16.887983
+            ],
+            [
+              -49.624304,
+              -16.888734
+            ],
+            [
+              -49.625934,
+              -16.894125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Condomínio Talismã",
+        "nucleo": "Zona Rural",
+        "total_enderecos_cnefe": 57,
+        "centroide_latitude": -16.88855,
+        "centroide_longitude": -49.618199,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "museu-artes-corrego-cortado",
+        "equipamento_mais_proximo_nome": "Museu de Artes (Córrego Cortado)",
+        "distancia_equipamento_mais_proximo_km": 17.429,
+        "iluminacao_publica_media_pct": null,
+        "pavimentacao_media_pct": null,
+        "arborizacao_media_pct": null,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 10.757
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 17.429
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "campo-futebol-vale-dos-sonhos",
+            "nome": "Campo de Futebol Comunitário do Vale dos Sonhos",
+            "distancia_km": 5.155
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-centro",
+            "nome": "Feira Municipal de Guapó",
+            "distancia_km": 11.118
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 10.036
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Zona Rural:Lagoinha",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.520899,
+              -16.895478
+            ],
+            [
+              -49.508153,
+              -16.987355
+            ],
+            [
+              -49.50099,
+              -16.986428
+            ],
+            [
+              -49.482545,
+              -16.963543
+            ],
+            [
+              -49.481708,
+              -16.957174
+            ],
+            [
+              -49.520899,
+              -16.895478
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Lagoinha",
+        "nucleo": "Zona Rural",
+        "total_enderecos_cnefe": 9,
+        "centroide_latitude": -16.963089,
+        "centroide_longitude": -49.495853,
+        "equipamentos_no_bairro": [],
+        "total_equipamentos_no_bairro": 0,
+        "equipamento_mais_proximo_id": "museu-artes-corrego-cortado",
+        "equipamento_mais_proximo_nome": "Museu de Artes (Córrego Cortado)",
+        "distancia_equipamento_mais_proximo_km": 17.012,
+        "iluminacao_publica_media_pct": null,
+        "pavimentacao_media_pct": null,
+        "arborizacao_media_pct": null,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "centro-multiplo-uso-municipal",
+            "nome": "Centro de Múltiplo Uso Municipal (Ação e Promoção Social)",
+            "distancia_km": 14.998
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 17.012
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "campo-society-residencial-vale-do-sol",
+            "nome": "Campo de Futebol Society do Residencial Vale do Sol",
+            "distancia_km": 14.111
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-ivan-jose-ramos",
+            "nome": "Feira Municipal Ivan José Ramos",
+            "distancia_km": 13.795
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 14.412
+          }
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Zona Rural:Zona Rural",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -49.735532,
+              -16.950465
+            ],
+            [
+              -49.608579,
+              -17.052117
+            ],
+            [
+              -49.585489,
+              -17.052432
+            ],
+            [
+              -49.585336,
+              -17.052402
+            ],
+            [
+              -49.544605,
+              -17.036059
+            ],
+            [
+              -49.542462,
+              -17.034455
+            ],
+            [
+              -49.530959,
+              -17.025696
+            ],
+            [
+              -49.4846,
+              -16.974743
+            ],
+            [
+              -49.481468,
+              -16.970575
+            ],
+            [
+              -49.438316,
+              -16.884538
+            ],
+            [
+              -49.441095,
+              -16.86846
+            ],
+            [
+              -49.464758,
+              -16.810425
+            ],
+            [
+              -49.475691,
+              -16.793121
+            ],
+            [
+              -49.576342,
+              -16.774855
+            ],
+            [
+              -49.580091,
+              -16.776364
+            ],
+            [
+              -49.587037,
+              -16.781777
+            ],
+            [
+              -49.713081,
+              -16.886513
+            ],
+            [
+              -49.735532,
+              -16.950465
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "bairro": "Zona Rural",
+        "nucleo": "Zona Rural",
+        "total_enderecos_cnefe": 1870,
+        "centroide_latitude": -16.894432,
+        "centroide_longitude": -49.543879,
+        "equipamentos_no_bairro": [
+          "museu-artes-corrego-cortado"
+        ],
+        "total_equipamentos_no_bairro": 1,
+        "equipamento_mais_proximo_id": "museu-artes-corrego-cortado",
+        "equipamento_mais_proximo_nome": "Museu de Artes (Córrego Cortado)",
+        "distancia_equipamento_mais_proximo_km": 11.751,
+        "iluminacao_publica_media_pct": 98.2,
+        "pavimentacao_media_pct": 72.0,
+        "arborizacao_media_pct": 60.9,
+        "atendimento_por_categoria": {
+          "centro_convivencia": {
+            "id_equipamento": "cras-guapo",
+            "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+            "distancia_km": 6.918
+          },
+          "cultura_biblioteca": {
+            "id_equipamento": "museu-artes-corrego-cortado",
+            "nome": "Museu de Artes (Córrego Cortado)",
+            "distancia_km": 11.751
+          },
+          "equipamento_esportivo": {
+            "id_equipamento": "campo-society-residencial-vale-do-sol",
+            "nome": "Campo de Futebol Society do Residencial Vale do Sol",
+            "distancia_km": 6.092
+          },
+          "espaco_eventos_feira": {
+            "id_equipamento": "feira-municipal-ivan-jose-ramos",
+            "nome": "Feira Municipal Ivan José Ramos",
+            "distancia_km": 6.422
+          },
+          "praca_publica": {
+            "id_equipamento": "praca-conjunto-cidade-nova",
+            "nome": "Praça do Conjunto Cidade Nova",
+            "distancia_km": 6.066
+          }
+        }
+      }
+    }
+  ]
+}

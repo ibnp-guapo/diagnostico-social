@@ -1,0 +1,44 @@
+{
+  "municipio": "Guapó - GO",
+  "codigo_ibge": "5209200",
+  "data_da_consulta": "2026-12-19",
+  "total_equipamentos": 17,
+  "total_bairros": 28,
+  "setores_com_entorno_ibge": 26,
+  "fontes": [
+    {
+      "nome": "IBGE - CNEFE 2022 (Guapó)",
+      "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5209200_GUAPO.zip"
+    },
+    {
+      "nome": "IBGE - Censo 2022 Características Urbanísticas do Entorno",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios_Caracteristicas_urbanisticas_do_entorno_dos_domicilios/Agregados_por_Setor_csv/Agregados_por_setores_entorno_domic%c3%adlios_BR.zip"
+    },
+    {
+      "nome": "IBGE - Malha Municipal de Guapó",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/5209200?formato=application/vnd.geo+json"
+    }
+  ],
+  "pendencias_georreferenciamento_campo": [
+    {
+      "nome": "Biblioteca Pública Municipal de Guapó",
+      "categoria": "cultura_biblioteca",
+      "motivo": "Não consta com endereço georreferenciado no SNBP, Mapa Cultural de Goiás nem no CNEFE 2022. Confirmar existência e horário junto à Secretaria Municipal de Educação/Cultura."
+    },
+    {
+      "nome": "Centro de Eventos Lázaro Rosa (Vila João Rassi)",
+      "categoria": "espaco_eventos_feira",
+      "motivo": "Citado em registros oficiais estaduais na Vila João Rassi, mas sem estabelecimento individualizado no CNEFE 2022. Coletar coordenada GPS em campo."
+    },
+    {
+      "nome": "Centro de Convivência (CECO — Av. Aurora Rassi)",
+      "categoria": "centro_convivencia",
+      "motivo": "Vinculado ao CNES/SUS na Av. Aurora Rassi (s/n), sem número exato no CNEFE 2022. Coletar coordenada GPS e confirmar abertura para oficinas comunitárias."
+    },
+    {
+      "nome": "Pistas de Skate e Pistas de Caminhada",
+      "categoria": "equipamento_esportivo",
+      "motivo": "Sem cadastro específico no CNEFE 2022 ou OpenStreetMap. Verificar durante vistoria presencial nas praças e no entorno do Lago/Parque."
+    }
+  ]
+}

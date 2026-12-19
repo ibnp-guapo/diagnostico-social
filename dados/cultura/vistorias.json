@@ -1,0 +1,126 @@
+{
+  "versao_schema": 1,
+  "codigo_ibge": "5209200",
+  "instrucoes": "Preencha após vistoria presencial da equipe IBNP e execute: python scripts/baixar_cultura.py --aplicar-vistorias",
+  "vistorias": {
+    "campo-futebol-vale-dos-sonhos": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "campo-society-residencial-vale-do-sol": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "centro-multiplo-uso-municipal": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "cras-guapo": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "estadio-municipal-valdir-candido-queiroz": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "estadio-posselandia": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "feira-municipal-centro": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "feira-municipal-ivan-jose-ramos": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "ginasio-esportes-municipal": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "lagoa-park-show": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "museu-artes-corrego-cortado": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "nucleo-esportivo-artes-marciais": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "parque-agropecuario-guapo": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "praca-conjunto-cidade-nova": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "praca-dona-alice-silva-santos": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "praca-sao-sebastiao": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    },
+    "quadra-coberta-posselandia": {
+      "estado_conservacao": "nao_avaliado",
+      "iluminacao_equipamento": "nao_avaliado",
+      "seguranca_entorno": "nao_avaliado",
+      "data_vistoria": "",
+      "observacoes": ""
+    }
+  }
+}

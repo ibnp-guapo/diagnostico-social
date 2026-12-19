@@ -1,0 +1,1076 @@
+{
+  "type": "FeatureCollection",
+  "name": "equipamentos_cultura_lazer_guapo",
+  "metadata": {
+    "codigo_ibge": "5209200",
+    "municipio": "Guapó",
+    "uf": "GO",
+    "crs": "EPSG:4326",
+    "data_geracao": "2026-12-19",
+    "total_equipamentos": 17
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "campo-futebol-vale-dos-sonhos",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.662078,
+          -16.908215
+        ]
+      },
+      "properties": {
+        "id_equipamento": "campo-futebol-vale-dos-sonhos",
+        "codigo_ibge": "5209200",
+        "nome": "Campo de Futebol Comunitário do Vale dos Sonhos",
+        "categoria": "equipamento_esportivo",
+        "subtipo": "Campo de futebol comunitário",
+        "gestao": "Pública Municipal",
+        "acesso_publico": true,
+        "endereco": "RUA ANTONIO L DA SILVA, S/N",
+        "cep": "75350-000",
+        "bairro": "Vale dos Sonhos",
+        "nucleo": "Posselândia",
+        "codigo_setor": "520920005000036",
+        "latitude": -16.908215,
+        "longitude": -49.662078,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "80338750",
+        "estrutura": {
+          "quadra_poliesportiva": null,
+          "campo_futebol": true,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": null,
+          "biblioteca_acervo": false
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": 114,
+          "iluminacao_publica_pct": 99.1,
+          "pavimentacao_pct": 96.5,
+          "calcada_pct": 0.0,
+          "arborizacao_pct": 25.4,
+          "rampa_acessibilidade_pct": null
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Vale dos Sonhos"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "campo-society-residencial-vale-do-sol",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.531664,
+          -16.840903
+        ]
+      },
+      "properties": {
+        "id_equipamento": "campo-society-residencial-vale-do-sol",
+        "codigo_ibge": "5209200",
+        "nome": "Campo de Futebol Society do Residencial Vale do Sol",
+        "categoria": "equipamento_esportivo",
+        "subtipo": "Campo society / futebol comunitário",
+        "gestao": "Comunitária / Parceria",
+        "acesso_publico": true,
+        "endereco": "AVENIDA GUIOMAR MOREIRA DO VALE, S/N",
+        "cep": "75350-000",
+        "bairro": "Residencial Vale do Sol",
+        "nucleo": "Sede de Guapó",
+        "codigo_setor": "520920005000023",
+        "latitude": -16.840903,
+        "longitude": -49.531664,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "219797873",
+        "estrutura": {
+          "quadra_poliesportiva": null,
+          "campo_futebol": true,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": null,
+          "biblioteca_acervo": false
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": 546,
+          "iluminacao_publica_pct": 100.0,
+          "pavimentacao_pct": 98.7,
+          "calcada_pct": 96.2,
+          "arborizacao_pct": 89.2,
+          "rampa_acessibilidade_pct": 27.8
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Jardim Imperial",
+          "Residencial Bandeiras",
+          "Residencial Morada do Sol",
+          "Residencial Vale do Sol"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "centro-multiplo-uso-municipal",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.532638,
+          -16.832886
+        ]
+      },
+      "properties": {
+        "id_equipamento": "centro-multiplo-uso-municipal",
+        "codigo_ibge": "5209200",
+        "nome": "Centro de Múltiplo Uso Municipal (Ação e Promoção Social)",
+        "categoria": "centro_convivencia",
+        "subtipo": "Centro de convivência / múltiplo uso",
+        "gestao": "Pública Municipal",
+        "acesso_publico": true,
+        "endereco": "RUA SAO SALVADOR, S/N",
+        "cep": "75350-000",
+        "bairro": "Centro",
+        "nucleo": "Sede de Guapó",
+        "codigo_setor": "520920005000004",
+        "latitude": -16.832886,
+        "longitude": -49.532638,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "80334172",
+        "estrutura": {
+          "quadra_poliesportiva": null,
+          "campo_futebol": null,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": true,
+          "biblioteca_acervo": null
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": 120,
+          "iluminacao_publica_pct": 100.0,
+          "pavimentacao_pct": 100.0,
+          "calcada_pct": 100.0,
+          "arborizacao_pct": 29.2,
+          "rampa_acessibilidade_pct": 0.0
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Centro",
+          "Residencial Bandeiras",
+          "Residencial Morada do Sol",
+          "Residencial Vale do Sol",
+          "Santa Terezinha",
+          "Vitória"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cras-guapo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.535646,
+          -16.832721
+        ]
+      },
+      "properties": {
+        "id_equipamento": "cras-guapo",
+        "codigo_ibge": "5209200",
+        "nome": "CRAS — Centro de Referência de Assistência Social (SCFV)",
+        "categoria": "centro_convivencia",
+        "subtipo": "CRAS / Serviço de Convivência e Fortalecimento de Vínculos",
+        "gestao": "Pública Municipal",
+        "acesso_publico": true,
+        "endereco": "RUA EDEIA, S/N",
+        "cep": "75350-000",
+        "bairro": "Centro",
+        "nucleo": "Sede de Guapó",
+        "codigo_setor": "520920005000001",
+        "latitude": -16.832721,
+        "longitude": -49.535646,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "80333182",
+        "estrutura": {
+          "quadra_poliesportiva": null,
+          "campo_futebol": null,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": true,
+          "biblioteca_acervo": null
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": 213,
+          "iluminacao_publica_pct": 100.0,
+          "pavimentacao_pct": 100.0,
+          "calcada_pct": 100.0,
+          "arborizacao_pct": 80.8,
+          "rampa_acessibilidade_pct": 0.0
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Boa Vista",
+          "Buritis",
+          "Centro",
+          "Cidade Nova",
+          "Cidade de Guapó",
+          "Jardim Imperial",
+          "Jardim Primavera",
+          "Residencial Bom Jesus",
+          "Residencial David Barbosa",
+          "Residencial Dona Alice",
+          "Residencial Oliveira",
+          "Vila Boa",
+          "Vila Heitor",
+          "Vila João Pedro",
+          "Vila João Rassi"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estadio-municipal-valdir-candido-queiroz",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.5364,
+          -16.835963
+        ]
+      },
+      "properties": {
+        "id_equipamento": "estadio-municipal-valdir-candido-queiroz",
+        "codigo_ibge": "5209200",
+        "nome": "Estádio Municipal Valdir Cândido de Queiroz",
+        "categoria": "equipamento_esportivo",
+        "subtipo": "Estádio / campo de futebol",
+        "gestao": "Pública Municipal",
+        "acesso_publico": true,
+        "endereco": "RUA OSWALDO CRUZ, S/N",
+        "cep": "75350-000",
+        "bairro": "Jardim Imperial",
+        "nucleo": "Sede de Guapó",
+        "codigo_setor": "520920005000009",
+        "latitude": -16.835963,
+        "longitude": -49.5364,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "80335627",
+        "estrutura": {
+          "quadra_poliesportiva": null,
+          "campo_futebol": true,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": true,
+          "biblioteca_acervo": false
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": 413,
+          "iluminacao_publica_pct": 99.5,
+          "pavimentacao_pct": 98.1,
+          "calcada_pct": 99.3,
+          "arborizacao_pct": 77.7,
+          "rampa_acessibilidade_pct": 0.0
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Cidade Nova",
+          "Cidade de Guapó",
+          "Jardim Imperial",
+          "Jardim Primavera",
+          "Residencial Bom Jesus",
+          "Residencial Oliveira",
+          "Santa Terezinha"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estadio-posselandia",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.668217,
+          -16.913656
+        ]
+      },
+      "properties": {
+        "id_equipamento": "estadio-posselandia",
+        "codigo_ibge": "5209200",
+        "nome": "Estádio de Posselândia",
+        "categoria": "equipamento_esportivo",
+        "subtipo": "Estádio / campo de futebol",
+        "gestao": "Pública Municipal",
+        "acesso_publico": true,
+        "endereco": "RIBEIRAO DA POSSE, S/N",
+        "cep": "75350-000",
+        "bairro": "Posselândia",
+        "nucleo": "Posselândia",
+        "codigo_setor": "520920005000018",
+        "latitude": -16.913656,
+        "longitude": -49.668217,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "212289343",
+        "estrutura": {
+          "quadra_poliesportiva": null,
+          "campo_futebol": true,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": null,
+          "biblioteca_acervo": false
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": null,
+          "iluminacao_publica_pct": null,
+          "pavimentacao_pct": null,
+          "calcada_pct": null,
+          "arborizacao_pct": null,
+          "rampa_acessibilidade_pct": null
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Posselândia"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "feira-municipal-centro",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.534404,
+          -16.82883
+        ]
+      },
+      "properties": {
+        "id_equipamento": "feira-municipal-centro",
+        "codigo_ibge": "5209200",
+        "nome": "Feira Municipal de Guapó",
+        "categoria": "espaco_eventos_feira",
+        "subtipo": "Feira coberta / espaço comunitário",
+        "gestao": "Pública Municipal",
+        "acesso_publico": true,
+        "endereco": "RUA BOA VISTA, S/N",
+        "cep": "75350-000",
+        "bairro": "Centro",
+        "nucleo": "Sede de Guapó",
+        "codigo_setor": "520920005000002",
+        "latitude": -16.82883,
+        "longitude": -49.534404,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "88870209",
+        "estrutura": {
+          "quadra_poliesportiva": null,
+          "campo_futebol": null,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": true,
+          "biblioteca_acervo": false
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": 293,
+          "iluminacao_publica_pct": 100.0,
+          "pavimentacao_pct": 94.2,
+          "calcada_pct": 95.6,
+          "arborizacao_pct": 87.7,
+          "rampa_acessibilidade_pct": 3.6
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Boa Vista",
+          "Buritis",
+          "Centro",
+          "Cidade Nova",
+          "Cidade de Guapó",
+          "Jardim Primavera",
+          "Residencial Bom Jesus",
+          "Residencial David Barbosa",
+          "Residencial Dona Alice",
+          "Residencial Oliveira",
+          "Santa Terezinha",
+          "Vila Heitor",
+          "Vila João Pedro",
+          "Vila João Rassi",
+          "Vitória"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "feira-municipal-ivan-jose-ramos",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.52033,
+          -16.841258
+        ]
+      },
+      "properties": {
+        "id_equipamento": "feira-municipal-ivan-jose-ramos",
+        "codigo_ibge": "5209200",
+        "nome": "Feira Municipal Ivan José Ramos",
+        "categoria": "espaco_eventos_feira",
+        "subtipo": "Feira comunitária / espaço público",
+        "gestao": "Pública Municipal",
+        "acesso_publico": true,
+        "endereco": "RUA 23, S/N",
+        "cep": "75350-000",
+        "bairro": "Residencial Bandeiras",
+        "nucleo": "Sede de Guapó",
+        "codigo_setor": "520920005000026",
+        "latitude": -16.841258,
+        "longitude": -49.52033,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "216912877",
+        "estrutura": {
+          "quadra_poliesportiva": null,
+          "campo_futebol": null,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": true,
+          "biblioteca_acervo": false
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": 404,
+          "iluminacao_publica_pct": 100.0,
+          "pavimentacao_pct": 100.0,
+          "calcada_pct": 99.3,
+          "arborizacao_pct": 84.9,
+          "rampa_acessibilidade_pct": 79.6
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Residencial Bandeiras"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ginasio-esportes-municipal",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.538491,
+          -16.833451
+        ]
+      },
+      "properties": {
+        "id_equipamento": "ginasio-esportes-municipal",
+        "codigo_ibge": "5209200",
+        "nome": "Ginásio de Esportes Municipal",
+        "categoria": "equipamento_esportivo",
+        "subtipo": "Ginásio poliesportivo coberto",
+        "gestao": "Pública Municipal",
+        "acesso_publico": true,
+        "endereco": "RUA MINEIROS, S/N",
+        "cep": "75350-000",
+        "bairro": "Centro",
+        "nucleo": "Sede de Guapó",
+        "codigo_setor": "520920005000009",
+        "latitude": -16.833451,
+        "longitude": -49.538491,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "80335457",
+        "estrutura": {
+          "quadra_poliesportiva": true,
+          "campo_futebol": false,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": true,
+          "biblioteca_acervo": false
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": 413,
+          "iluminacao_publica_pct": 99.5,
+          "pavimentacao_pct": 98.1,
+          "calcada_pct": 99.3,
+          "arborizacao_pct": 77.7,
+          "rampa_acessibilidade_pct": 0.0
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Boa Vista",
+          "Buritis",
+          "Centro",
+          "Residencial David Barbosa",
+          "Residencial Dona Alice",
+          "Vila Heitor",
+          "Vila João Pedro",
+          "Vila João Rassi"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lagoa-park-show",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.533486,
+          -16.823129
+        ]
+      },
+      "properties": {
+        "id_equipamento": "lagoa-park-show",
+        "codigo_ibge": "5209200",
+        "nome": "Lagoa Park Show (Área de Eventos e Lazer)",
+        "categoria": "espaco_eventos_feira",
+        "subtipo": "Parque / área de eventos e lazer",
+        "gestao": "Comunitária / Parceria",
+        "acesso_publico": true,
+        "endereco": "AVENIDA MINAS GERAIS, S/N",
+        "cep": "75350-000",
+        "bairro": "Vila Boa",
+        "nucleo": "Sede de Guapó",
+        "codigo_setor": "520920005000032",
+        "latitude": -16.823129,
+        "longitude": -49.533486,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "88870415",
+        "estrutura": {
+          "quadra_poliesportiva": null,
+          "campo_futebol": null,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": true,
+          "biblioteca_acervo": false
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": null,
+          "iluminacao_publica_pct": null,
+          "pavimentacao_pct": null,
+          "calcada_pct": null,
+          "arborizacao_pct": null,
+          "rampa_acessibilidade_pct": null
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Vila Boa"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "museu-artes-corrego-cortado",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.475692,
+          -16.811314
+        ]
+      },
+      "properties": {
+        "id_equipamento": "museu-artes-corrego-cortado",
+        "codigo_ibge": "5209200",
+        "nome": "Museu de Artes (Córrego Cortado)",
+        "categoria": "cultura_biblioteca",
+        "subtipo": "Museu / espaço cultural",
+        "gestao": "Comunitária / Parceria",
+        "acesso_publico": true,
+        "endereco": "CORREGO CORTADO, 5",
+        "cep": "75350-000",
+        "bairro": "Zona Rural",
+        "nucleo": "Zona Rural",
+        "codigo_setor": "520920005000037",
+        "latitude": -16.811314,
+        "longitude": -49.475692,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "80337034",
+        "estrutura": {
+          "quadra_poliesportiva": null,
+          "campo_futebol": null,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": true,
+          "biblioteca_acervo": null
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": null,
+          "iluminacao_publica_pct": null,
+          "pavimentacao_pct": null,
+          "calcada_pct": null,
+          "arborizacao_pct": null,
+          "rampa_acessibilidade_pct": null
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Condomínio Talismã",
+          "Lagoinha",
+          "Zona Rural"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nucleo-esportivo-artes-marciais",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.533399,
+          -16.830465
+        ]
+      },
+      "properties": {
+        "id_equipamento": "nucleo-esportivo-artes-marciais",
+        "codigo_ibge": "5209200",
+        "nome": "Núcleo Esportivo — Escola de Artes Marciais",
+        "categoria": "equipamento_esportivo",
+        "subtipo": "Núcleo esportivo / artes marciais",
+        "gestao": "Comunitária / Parceria",
+        "acesso_publico": true,
+        "endereco": "AVENIDA BOA VISTA DO RIBEIRAO, S/N",
+        "cep": "75350-000",
+        "bairro": "Centro",
+        "nucleo": "Sede de Guapó",
+        "codigo_setor": "520920005000003",
+        "latitude": -16.830465,
+        "longitude": -49.533399,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "80333716",
+        "estrutura": {
+          "quadra_poliesportiva": null,
+          "campo_futebol": null,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": null,
+          "biblioteca_acervo": false
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": 200,
+          "iluminacao_publica_pct": 100.0,
+          "pavimentacao_pct": 100.0,
+          "calcada_pct": 99.0,
+          "arborizacao_pct": 79.5,
+          "rampa_acessibilidade_pct": 9.1
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Centro",
+          "Vila Boa",
+          "Vitória"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "parque-agropecuario-guapo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.523586,
+          -16.837026
+        ]
+      },
+      "properties": {
+        "id_equipamento": "parque-agropecuario-guapo",
+        "codigo_ibge": "5209200",
+        "nome": "Parque Agropecuário de Guapó",
+        "categoria": "espaco_eventos_feira",
+        "subtipo": "Parque de exposições e eventos",
+        "gestao": "Pública Municipal",
+        "acesso_publico": true,
+        "endereco": "AVENIDA NORTE SUL, S/N",
+        "cep": "75350-000",
+        "bairro": "Residencial Bandeiras",
+        "nucleo": "Sede de Guapó",
+        "codigo_setor": "520920005000026",
+        "latitude": -16.837026,
+        "longitude": -49.523586,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "216913363",
+        "estrutura": {
+          "quadra_poliesportiva": null,
+          "campo_futebol": null,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": true,
+          "biblioteca_acervo": false
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": 404,
+          "iluminacao_publica_pct": 100.0,
+          "pavimentacao_pct": 100.0,
+          "calcada_pct": 99.3,
+          "arborizacao_pct": 84.9,
+          "rampa_acessibilidade_pct": 79.6
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Jardim Imperial",
+          "Residencial Bandeiras",
+          "Residencial Morada do Sol",
+          "Residencial Vale do Sol"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "praca-conjunto-cidade-nova",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.538624,
+          -16.840113
+        ]
+      },
+      "properties": {
+        "id_equipamento": "praca-conjunto-cidade-nova",
+        "codigo_ibge": "5209200",
+        "nome": "Praça do Conjunto Cidade Nova",
+        "categoria": "praca_publica",
+        "subtipo": "Praça comunitária / convivência",
+        "gestao": "Pública Municipal",
+        "acesso_publico": true,
+        "endereco": "RUA UM B ESQ. RUA SETE, S/N",
+        "cep": "75350-000",
+        "bairro": "Cidade Nova",
+        "nucleo": "Sede de Guapó",
+        "codigo_setor": "520920005000008",
+        "latitude": -16.840113,
+        "longitude": -49.538624,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "80335397",
+        "estrutura": {
+          "quadra_poliesportiva": null,
+          "campo_futebol": null,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": null,
+          "biblioteca_acervo": false
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": 264,
+          "iluminacao_publica_pct": 100.0,
+          "pavimentacao_pct": 100.0,
+          "calcada_pct": 100.0,
+          "arborizacao_pct": 84.5,
+          "rampa_acessibilidade_pct": 0.0
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Cidade Nova",
+          "Cidade de Guapó",
+          "Jardim Imperial",
+          "Jardim Primavera",
+          "Residencial Bom Jesus",
+          "Residencial Oliveira",
+          "Residencial Vale do Sol",
+          "Santa Terezinha",
+          "Vila Heitor"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "praca-dona-alice-silva-santos",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.541655,
+          -16.831049
+        ]
+      },
+      "properties": {
+        "id_equipamento": "praca-dona-alice-silva-santos",
+        "codigo_ibge": "5209200",
+        "nome": "Praça Dona Alice Silva Santos (N. Sra. do Perpétuo Socorro)",
+        "categoria": "praca_publica",
+        "subtipo": "Praça comunitária / convivência",
+        "gestao": "Pública Municipal",
+        "acesso_publico": true,
+        "endereco": "RUA 5 ESQ. AVENIDA CRISTALINA, S/N",
+        "cep": "75350-000",
+        "bairro": "Vila João Pedro",
+        "nucleo": "Sede de Guapó",
+        "codigo_setor": "520920005000010",
+        "latitude": -16.831049,
+        "longitude": -49.541655,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "88871664",
+        "estrutura": {
+          "quadra_poliesportiva": null,
+          "campo_futebol": null,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": null,
+          "biblioteca_acervo": false
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": 393,
+          "iluminacao_publica_pct": 99.5,
+          "pavimentacao_pct": 93.6,
+          "calcada_pct": 94.4,
+          "arborizacao_pct": 70.2,
+          "rampa_acessibilidade_pct": 3.0
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Boa Vista",
+          "Buritis",
+          "Residencial David Barbosa",
+          "Residencial Dona Alice",
+          "Vila Boa",
+          "Vila João Pedro",
+          "Vila João Rassi"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "praca-sao-sebastiao",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.529324,
+          -16.83374
+        ]
+      },
+      "properties": {
+        "id_equipamento": "praca-sao-sebastiao",
+        "codigo_ibge": "5209200",
+        "nome": "Praça São Sebastião (Praça da Matriz)",
+        "categoria": "praca_publica",
+        "subtipo": "Praça comunitária / convivência",
+        "gestao": "Pública Municipal",
+        "acesso_publico": true,
+        "endereco": "PRAÇA SÃO SEBASTIÃO, S/N",
+        "cep": "75350-000",
+        "bairro": "Centro",
+        "nucleo": "Sede de Guapó",
+        "codigo_setor": "520920005000022",
+        "latitude": -16.83374,
+        "longitude": -49.529324,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "80338358",
+        "estrutura": {
+          "quadra_poliesportiva": null,
+          "campo_futebol": null,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": true,
+          "biblioteca_acervo": false
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": 226,
+          "iluminacao_publica_pct": 100.0,
+          "pavimentacao_pct": 76.5,
+          "calcada_pct": 92.5,
+          "arborizacao_pct": 69.5,
+          "rampa_acessibilidade_pct": 12.0
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Centro",
+          "Residencial Bandeiras",
+          "Residencial Morada do Sol",
+          "Vitória"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "quadra-coberta-posselandia",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.664263,
+          -16.911747
+        ]
+      },
+      "properties": {
+        "id_equipamento": "quadra-coberta-posselandia",
+        "codigo_ibge": "5209200",
+        "nome": "Quadra Coberta de Posselândia",
+        "categoria": "equipamento_esportivo",
+        "subtipo": "Quadra poliesportiva coberta",
+        "gestao": "Pública Municipal",
+        "acesso_publico": true,
+        "endereco": "RUA SAO JOAQUIM, S/N",
+        "cep": "75350-000",
+        "bairro": "Posselândia",
+        "nucleo": "Posselândia",
+        "codigo_setor": "520920005000019",
+        "latitude": -16.911747,
+        "longitude": -49.664263,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "226171167",
+        "estrutura": {
+          "quadra_poliesportiva": true,
+          "campo_futebol": false,
+          "pista_caminhada": null,
+          "pista_skate": null,
+          "parquinho_infantil": null,
+          "academia_ar_livre": null,
+          "espaco_eventos": true,
+          "biblioteca_acervo": false
+        },
+        "entorno_ibge_2022": {
+          "domicilios_setor": 273,
+          "iluminacao_publica_pct": 99.3,
+          "pavimentacao_pct": 82.4,
+          "calcada_pct": 75.8,
+          "arborizacao_pct": 72.5,
+          "rampa_acessibilidade_pct": 0.0
+        },
+        "avaliacao_campo": {
+          "estado_conservacao": "nao_avaliado",
+          "iluminacao_equipamento": "nao_avaliado",
+          "seguranca_entorno": "nao_avaliado",
+          "data_vistoria": "",
+          "observacoes": ""
+        },
+        "bairros_atendidos": [
+          "Jardim Bela Vista",
+          "Jardim dos Ipês",
+          "Posselândia",
+          "Vila Luciene"
+        ],
+        "fonte": "IBGE, CNEFE 2022; IBGE, Censo Demográfico 2022 (Entorno)"
+      }
+    }
+  ]
+}
