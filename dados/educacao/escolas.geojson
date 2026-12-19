@@ -1,0 +1,838 @@
+{
+  "type": "FeatureCollection",
+  "name": "escolas_publicas_guapo",
+  "metadata": {
+    "codigo_ibge": "5209200",
+    "municipio": "Guapó",
+    "uf": "GO",
+    "ano_censo": 2025,
+    "crs": "EPSG:4326",
+    "data_geracao": "2026-12-19",
+    "total_escolas": 14
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "52038483",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.53321,
+          -16.83643
+        ]
+      },
+      "properties": {
+        "codigo_escola": "52038483",
+        "codigo_ibge": "5209200",
+        "escola": "CENTRO DE ENSINO EM PERIODO INTEGRAL PROFESSORA LIODOSIA SERRA RAMOS",
+        "tipo_unidade": "Escola Estadual",
+        "dependencia": "Estadual",
+        "localizacao": "Urbana",
+        "situacao": "Em atividade",
+        "endereco": "RUA PADRE VICENTE",
+        "cep": "75350-000",
+        "bairro": "Centro",
+        "bairro_censo": "CENTRO",
+        "nucleo": "Sede de Guapó",
+        "latitude": -16.83643,
+        "longitude": -49.53321,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "88870795",
+        "etapas_ensino": [
+          "Ensino Fundamental - Anos Finais",
+          "Ensino Médio",
+          "Educação Especial"
+        ],
+        "oferece_creche": false,
+        "infraestrutura": {
+          "biblioteca": true,
+          "sala_leitura": false,
+          "biblioteca_ou_sala_leitura": true,
+          "sala_informatica": false,
+          "quadra_esportes": true,
+          "quadra_esportes_coberta": true,
+          "quadra_esportes_descoberta": false,
+          "alimentacao_escolar": true,
+          "internet": true,
+          "internet_alunos": true,
+          "refeitorio": true,
+          "parque_infantil": false,
+          "acessibilidade_pcd": true
+        },
+        "bairros_atendidos": [
+          "Centro",
+          "Cidade Nova",
+          "Cidade de Guapó",
+          "Jardim Imperial",
+          "Jardim Primavera",
+          "Residencial Bandeiras",
+          "Residencial Bom Jesus",
+          "Residencial Morada do Sol",
+          "Residencial Vale do Sol",
+          "Santa Terezinha"
+        ],
+        "ano_censo": 2025,
+        "fonte": "INEP, Censo Escolar 2025; IBGE, CNEFE 2022"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "52038491",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.661143,
+          -16.915214
+        ]
+      },
+      "properties": {
+        "codigo_escola": "52038491",
+        "codigo_ibge": "5209200",
+        "escola": "ESCOLA MUNICIPAL MANOEL RIBEIRO ROSA",
+        "tipo_unidade": "Escola Municipal",
+        "dependencia": "Municipal",
+        "localizacao": "Urbana",
+        "situacao": "Em atividade",
+        "endereco": "RUA SAO JOSE, SN - QUADRA 08 LOTE 01",
+        "cep": "75354-000",
+        "bairro": "Posselândia",
+        "bairro_censo": "CENTRO",
+        "nucleo": "Posselândia",
+        "latitude": -16.915214,
+        "longitude": -49.661143,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "80337928",
+        "etapas_ensino": [
+          "Creche",
+          "Pré-escola",
+          "Ensino Fundamental - Anos Iniciais"
+        ],
+        "oferece_creche": true,
+        "infraestrutura": {
+          "biblioteca": false,
+          "sala_leitura": true,
+          "biblioteca_ou_sala_leitura": true,
+          "sala_informatica": false,
+          "quadra_esportes": false,
+          "quadra_esportes_coberta": false,
+          "quadra_esportes_descoberta": false,
+          "alimentacao_escolar": true,
+          "internet": true,
+          "internet_alunos": false,
+          "refeitorio": true,
+          "parque_infantil": true,
+          "acessibilidade_pcd": true
+        },
+        "bairros_atendidos": [
+          "Jardim Bela Vista",
+          "Jardim dos Ipês",
+          "Posselândia",
+          "Vale dos Sonhos",
+          "Vila Luciene"
+        ],
+        "ano_censo": 2025,
+        "fonte": "INEP, Censo Escolar 2025; IBGE, CNEFE 2022"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "52038521",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.659176,
+          -16.914206
+        ]
+      },
+      "properties": {
+        "codigo_escola": "52038521",
+        "codigo_ibge": "5209200",
+        "escola": "COLEGIO ESTADUAL DE POSSELANDIA",
+        "tipo_unidade": "Escola Estadual",
+        "dependencia": "Estadual",
+        "localizacao": "Urbana",
+        "situacao": "Em atividade",
+        "endereco": "R PADRE JOAO BOSCO PEREIRA, SN",
+        "cep": "75350-000",
+        "bairro": "Vila Luciene",
+        "bairro_censo": "LUCIENE",
+        "nucleo": "Posselândia",
+        "latitude": -16.914206,
+        "longitude": -49.659176,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "80337901",
+        "etapas_ensino": [
+          "Ensino Fundamental - Anos Finais",
+          "Ensino Médio",
+          "Educação Profissional"
+        ],
+        "oferece_creche": false,
+        "infraestrutura": {
+          "biblioteca": true,
+          "sala_leitura": false,
+          "biblioteca_ou_sala_leitura": true,
+          "sala_informatica": true,
+          "quadra_esportes": true,
+          "quadra_esportes_coberta": false,
+          "quadra_esportes_descoberta": true,
+          "alimentacao_escolar": true,
+          "internet": true,
+          "internet_alunos": true,
+          "refeitorio": false,
+          "parque_infantil": false,
+          "acessibilidade_pcd": true
+        },
+        "bairros_atendidos": [
+          "Condomínio Talismã",
+          "Jardim Bela Vista",
+          "Jardim dos Ipês",
+          "Posselândia",
+          "Vale dos Sonhos",
+          "Vila Luciene"
+        ],
+        "ano_censo": 2025,
+        "fonte": "INEP, Censo Escolar 2025; IBGE, CNEFE 2022"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "52038530",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.540033,
+          -16.83014
+        ]
+      },
+      "properties": {
+        "codigo_escola": "52038530",
+        "codigo_ibge": "5209200",
+        "escola": "COLEGIO ESTADUAL DEPUTADO JOSE DE ASSIS",
+        "tipo_unidade": "Escola Estadual",
+        "dependencia": "Estadual",
+        "localizacao": "Urbana",
+        "situacao": "Em atividade",
+        "endereco": "RUA 6 ESQ C RUA SAO JOAO, SN",
+        "cep": "75350-000",
+        "bairro": "Vila João Pedro",
+        "bairro_censo": "VILA JOAO PEDRO",
+        "nucleo": "Sede de Guapó",
+        "latitude": -16.83014,
+        "longitude": -49.540033,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "88871395",
+        "etapas_ensino": [
+          "Ensino Fundamental - Anos Finais",
+          "Ensino Médio",
+          "Educação Profissional"
+        ],
+        "oferece_creche": false,
+        "infraestrutura": {
+          "biblioteca": true,
+          "sala_leitura": false,
+          "biblioteca_ou_sala_leitura": true,
+          "sala_informatica": false,
+          "quadra_esportes": true,
+          "quadra_esportes_coberta": true,
+          "quadra_esportes_descoberta": false,
+          "alimentacao_escolar": true,
+          "internet": true,
+          "internet_alunos": true,
+          "refeitorio": false,
+          "parque_infantil": false,
+          "acessibilidade_pcd": true
+        },
+        "bairros_atendidos": [
+          "Boa Vista",
+          "Buritis",
+          "Residencial David Barbosa",
+          "Residencial Dona Alice",
+          "Residencial Oliveira",
+          "Vila Heitor",
+          "Vila João Pedro",
+          "Vila João Rassi"
+        ],
+        "ano_censo": 2025,
+        "fonte": "INEP, Censo Escolar 2025; IBGE, CNEFE 2022"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "52038548",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.538904,
+          -16.839566
+        ]
+      },
+      "properties": {
+        "codigo_escola": "52038548",
+        "codigo_ibge": "5209200",
+        "escola": "ESCOLA MUNICIPAL DONA SANITA",
+        "tipo_unidade": "Escola Municipal",
+        "dependencia": "Municipal",
+        "localizacao": "Urbana",
+        "situacao": "Em atividade",
+        "endereco": "RUA 07, SN - QUADRA 17 LOTE 12",
+        "cep": "75350-000",
+        "bairro": "Cidade Nova",
+        "bairro_censo": "CONJUNTO CIDADE NOVA",
+        "nucleo": "Sede de Guapó",
+        "latitude": -16.839566,
+        "longitude": -49.538904,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "80335399",
+        "etapas_ensino": [
+          "Ensino Fundamental - Anos Iniciais",
+          "Educação Especial"
+        ],
+        "oferece_creche": false,
+        "infraestrutura": {
+          "biblioteca": false,
+          "sala_leitura": true,
+          "biblioteca_ou_sala_leitura": true,
+          "sala_informatica": false,
+          "quadra_esportes": true,
+          "quadra_esportes_coberta": true,
+          "quadra_esportes_descoberta": true,
+          "alimentacao_escolar": true,
+          "internet": true,
+          "internet_alunos": true,
+          "refeitorio": true,
+          "parque_infantil": true,
+          "acessibilidade_pcd": true
+        },
+        "bairros_atendidos": [
+          "Cidade Nova",
+          "Cidade de Guapó",
+          "Jardim Imperial",
+          "Jardim Primavera",
+          "Residencial Bom Jesus",
+          "Residencial Oliveira",
+          "Residencial Vale do Sol",
+          "Santa Terezinha"
+        ],
+        "ano_censo": 2025,
+        "fonte": "INEP, Censo Escolar 2025; IBGE, CNEFE 2022"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "52038556",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.535342,
+          -16.829607
+        ]
+      },
+      "properties": {
+        "codigo_escola": "52038556",
+        "codigo_ibge": "5209200",
+        "escola": "COLEGIO ESTADUAL DA POLICIA MILITAR DE GOIAS DOUTOR JOSE FELICIANO FERREIRA",
+        "tipo_unidade": "Escola Estadual",
+        "dependencia": "Estadual",
+        "localizacao": "Urbana",
+        "situacao": "Em atividade",
+        "endereco": "AV PALMEIRAS, 341",
+        "cep": "75350-000",
+        "bairro": "Centro",
+        "bairro_censo": "CENTRO",
+        "nucleo": "Sede de Guapó",
+        "latitude": -16.829607,
+        "longitude": -49.535342,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "88870182",
+        "etapas_ensino": [
+          "Ensino Fundamental - Anos Finais",
+          "Ensino Médio",
+          "Educação Profissional"
+        ],
+        "oferece_creche": false,
+        "infraestrutura": {
+          "biblioteca": true,
+          "sala_leitura": false,
+          "biblioteca_ou_sala_leitura": true,
+          "sala_informatica": false,
+          "quadra_esportes": true,
+          "quadra_esportes_coberta": false,
+          "quadra_esportes_descoberta": true,
+          "alimentacao_escolar": true,
+          "internet": true,
+          "internet_alunos": true,
+          "refeitorio": false,
+          "parque_infantil": false,
+          "acessibilidade_pcd": true
+        },
+        "bairros_atendidos": [
+          "Centro",
+          "Vila Boa",
+          "Vitória"
+        ],
+        "ano_censo": 2025,
+        "fonte": "INEP, Censo Escolar 2025; IBGE, CNEFE 2022"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "52038564",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.531833,
+          -16.831777
+        ]
+      },
+      "properties": {
+        "codigo_escola": "52038564",
+        "codigo_ibge": "5209200",
+        "escola": "ESCOLA MUNICIPAL PADRE CONRADO",
+        "tipo_unidade": "Escola Municipal",
+        "dependencia": "Municipal",
+        "localizacao": "Urbana",
+        "situacao": "Em atividade",
+        "endereco": "AVENIDA ABEL DE OLIVEIRA, 416",
+        "cep": "75350-000",
+        "bairro": "Centro",
+        "bairro_censo": "CENTRO",
+        "nucleo": "Sede de Guapó",
+        "latitude": -16.831777,
+        "longitude": -49.531833,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "80333865",
+        "etapas_ensino": [
+          "Pré-escola",
+          "Ensino Fundamental - Anos Iniciais",
+          "Ensino Fundamental - Anos Finais",
+          "Educação Especial"
+        ],
+        "oferece_creche": false,
+        "infraestrutura": {
+          "biblioteca": true,
+          "sala_leitura": true,
+          "biblioteca_ou_sala_leitura": true,
+          "sala_informatica": false,
+          "quadra_esportes": true,
+          "quadra_esportes_coberta": true,
+          "quadra_esportes_descoberta": true,
+          "alimentacao_escolar": true,
+          "internet": true,
+          "internet_alunos": true,
+          "refeitorio": true,
+          "parque_infantil": true,
+          "acessibilidade_pcd": true
+        },
+        "bairros_atendidos": [
+          "Centro",
+          "Residencial Morada do Sol",
+          "Vitória"
+        ],
+        "ano_censo": 2025,
+        "fonte": "INEP, Censo Escolar 2025; IBGE, CNEFE 2022"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "52038572",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.538643,
+          -16.82653
+        ]
+      },
+      "properties": {
+        "codigo_escola": "52038572",
+        "codigo_ibge": "5209200",
+        "escola": "CENTRO DE ENSINO EM PERIODO INTEGRAL VALDIVINO SERAFIM",
+        "tipo_unidade": "Escola Estadual",
+        "dependencia": "Estadual",
+        "localizacao": "Urbana",
+        "situacao": "Em atividade",
+        "endereco": "AV BRASILIA QD57 - LT 121314",
+        "cep": "75350-000",
+        "bairro": "Vila Boa",
+        "bairro_censo": "CIDADE NOVA",
+        "nucleo": "Sede de Guapó",
+        "latitude": -16.82653,
+        "longitude": -49.538643,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "80336476",
+        "etapas_ensino": [
+          "Ensino Fundamental - Anos Finais",
+          "Educação Especial"
+        ],
+        "oferece_creche": false,
+        "infraestrutura": {
+          "biblioteca": false,
+          "sala_leitura": false,
+          "biblioteca_ou_sala_leitura": false,
+          "sala_informatica": true,
+          "quadra_esportes": true,
+          "quadra_esportes_coberta": true,
+          "quadra_esportes_descoberta": false,
+          "alimentacao_escolar": true,
+          "internet": true,
+          "internet_alunos": true,
+          "refeitorio": false,
+          "parque_infantil": false,
+          "acessibilidade_pcd": true
+        },
+        "bairros_atendidos": [
+          "Buritis",
+          "Residencial David Barbosa",
+          "Vila Boa"
+        ],
+        "ano_censo": 2025,
+        "fonte": "INEP, Censo Escolar 2025; IBGE, CNEFE 2022"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "52098281",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.54089,
+          -16.825373
+        ]
+      },
+      "properties": {
+        "codigo_escola": "52098281",
+        "codigo_ibge": "5209200",
+        "escola": "ESCOLA MUNICIPAL DE TEMPO INTEGRAL VERONICA MOREIRA DE SOUZA",
+        "tipo_unidade": "Escola Municipal",
+        "dependencia": "Municipal",
+        "localizacao": "Urbana",
+        "situacao": "Em atividade",
+        "endereco": "RUA RB2 QUADRA 5, SN",
+        "cep": "75350-000",
+        "bairro": "Buritis",
+        "bairro_censo": "CENTRO",
+        "nucleo": "Sede de Guapó",
+        "latitude": -16.825373,
+        "longitude": -49.54089,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "219894233",
+        "etapas_ensino": [
+          "Pré-escola",
+          "Ensino Fundamental - Anos Iniciais"
+        ],
+        "oferece_creche": false,
+        "infraestrutura": {
+          "biblioteca": false,
+          "sala_leitura": true,
+          "biblioteca_ou_sala_leitura": true,
+          "sala_informatica": false,
+          "quadra_esportes": true,
+          "quadra_esportes_coberta": true,
+          "quadra_esportes_descoberta": false,
+          "alimentacao_escolar": true,
+          "internet": true,
+          "internet_alunos": true,
+          "refeitorio": true,
+          "parque_infantil": false,
+          "acessibilidade_pcd": true
+        },
+        "bairros_atendidos": [
+          "Buritis",
+          "Residencial David Barbosa",
+          "Vila Boa"
+        ],
+        "ano_censo": 2025,
+        "fonte": "INEP, Censo Escolar 2025; IBGE, CNEFE 2022"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "52098460",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.54549,
+          -16.842422
+        ]
+      },
+      "properties": {
+        "codigo_escola": "52098460",
+        "codigo_ibge": "5209200",
+        "escola": "CENTRO MUNICIPAL DE ENSINO INFANTIL FLORIPES MARIA DE JESUS",
+        "tipo_unidade": "Creche / CMEI",
+        "dependencia": "Municipal",
+        "localizacao": "Urbana",
+        "situacao": "Em atividade",
+        "endereco": "RUA ODILIO AVILA, SN - QUADRA 64 LOTE 09",
+        "cep": "75350-000",
+        "bairro": "Cidade Nova",
+        "bairro_censo": "CENTRO",
+        "nucleo": "Sede de Guapó",
+        "latitude": -16.842422,
+        "longitude": -49.54549,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "103923130",
+        "etapas_ensino": [
+          "Creche",
+          "Pré-escola"
+        ],
+        "oferece_creche": true,
+        "infraestrutura": {
+          "biblioteca": false,
+          "sala_leitura": false,
+          "biblioteca_ou_sala_leitura": false,
+          "sala_informatica": false,
+          "quadra_esportes": false,
+          "quadra_esportes_coberta": false,
+          "quadra_esportes_descoberta": false,
+          "alimentacao_escolar": true,
+          "internet": true,
+          "internet_alunos": false,
+          "refeitorio": true,
+          "parque_infantil": true,
+          "acessibilidade_pcd": true
+        },
+        "bairros_atendidos": [
+          "Cidade Nova",
+          "Cidade de Guapó",
+          "Jardim Primavera",
+          "Residencial Bom Jesus",
+          "Residencial Oliveira",
+          "Zona Rural"
+        ],
+        "ano_censo": 2025,
+        "fonte": "INEP, Censo Escolar 2025; IBGE, CNEFE 2022"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "52105032",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.542302,
+          -16.834668
+        ]
+      },
+      "properties": {
+        "codigo_escola": "52105032",
+        "codigo_ibge": "5209200",
+        "escola": "ESCOLA MUNICIPAL PROFESSORA JULIANA MARIA DE SOUSA",
+        "tipo_unidade": "Escola Municipal",
+        "dependencia": "Municipal",
+        "localizacao": "Urbana",
+        "situacao": "Em atividade",
+        "endereco": "RUA FILOMENA FRANCISCA DA SILVA, SN - QD 01 LT 07A10",
+        "cep": "75350-000",
+        "bairro": "Residencial Dona Alice",
+        "bairro_censo": "CENTRO",
+        "nucleo": "Sede de Guapó",
+        "latitude": -16.834668,
+        "longitude": -49.542302,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "211996845",
+        "etapas_ensino": [
+          "Creche",
+          "Pré-escola",
+          "Ensino Fundamental - Anos Iniciais"
+        ],
+        "oferece_creche": true,
+        "infraestrutura": {
+          "biblioteca": false,
+          "sala_leitura": true,
+          "biblioteca_ou_sala_leitura": true,
+          "sala_informatica": false,
+          "quadra_esportes": true,
+          "quadra_esportes_coberta": true,
+          "quadra_esportes_descoberta": false,
+          "alimentacao_escolar": true,
+          "internet": true,
+          "internet_alunos": false,
+          "refeitorio": true,
+          "parque_infantil": true,
+          "acessibilidade_pcd": false
+        },
+        "bairros_atendidos": [
+          "Boa Vista",
+          "Buritis",
+          "Residencial David Barbosa",
+          "Residencial Dona Alice",
+          "Vila Boa",
+          "Vila Heitor",
+          "Vila João Pedro",
+          "Vila João Rassi"
+        ],
+        "ano_censo": 2025,
+        "fonte": "INEP, Censo Escolar 2025; IBGE, CNEFE 2022"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "52107205",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.536438,
+          -16.838343
+        ]
+      },
+      "properties": {
+        "codigo_escola": "52107205",
+        "codigo_ibge": "5209200",
+        "escola": "CENTRO MUNICIPAL DE EDUCACAO INFANTIL GERALDA RODRIGUES NOVANTINO",
+        "tipo_unidade": "Creche / CMEI",
+        "dependencia": "Municipal",
+        "localizacao": "Urbana",
+        "situacao": "Em atividade",
+        "endereco": "RUA ALFA, 06 - QUADRA 06",
+        "cep": "75350-000",
+        "bairro": "Jardim Imperial",
+        "bairro_censo": "CENTRO",
+        "nucleo": "Sede de Guapó",
+        "latitude": -16.838343,
+        "longitude": -49.536438,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "88870859",
+        "etapas_ensino": [
+          "Creche",
+          "Pré-escola"
+        ],
+        "oferece_creche": true,
+        "infraestrutura": {
+          "biblioteca": false,
+          "sala_leitura": true,
+          "biblioteca_ou_sala_leitura": true,
+          "sala_informatica": false,
+          "quadra_esportes": true,
+          "quadra_esportes_coberta": true,
+          "quadra_esportes_descoberta": false,
+          "alimentacao_escolar": true,
+          "internet": true,
+          "internet_alunos": false,
+          "refeitorio": false,
+          "parque_infantil": true,
+          "acessibilidade_pcd": true
+        },
+        "bairros_atendidos": [
+          "Centro",
+          "Cidade Nova",
+          "Jardim Imperial",
+          "Santa Terezinha",
+          "Vitória"
+        ],
+        "ano_censo": 2025,
+        "fonte": "INEP, Censo Escolar 2025; IBGE, CNEFE 2022"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "52107647",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.528868,
+          -16.83964
+        ]
+      },
+      "properties": {
+        "codigo_escola": "52107647",
+        "codigo_ibge": "5209200",
+        "escola": "CENTRO MUNICIPAL DE EDUCACAO INFANTIL MARINETE BENTA DE PAULA RIBEIRO TIA DODO",
+        "tipo_unidade": "Creche / CMEI",
+        "dependencia": "Municipal",
+        "localizacao": "Urbana",
+        "situacao": "Em atividade",
+        "endereco": "RUA C 4, SN",
+        "cep": "75350-000",
+        "bairro": "Residencial Vale do Sol",
+        "bairro_censo": "CENTRO",
+        "nucleo": "Sede de Guapó",
+        "latitude": -16.83964,
+        "longitude": -49.528868,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "211328653",
+        "etapas_ensino": [
+          "Creche",
+          "Pré-escola"
+        ],
+        "oferece_creche": true,
+        "infraestrutura": {
+          "biblioteca": false,
+          "sala_leitura": true,
+          "biblioteca_ou_sala_leitura": true,
+          "sala_informatica": true,
+          "quadra_esportes": false,
+          "quadra_esportes_coberta": false,
+          "quadra_esportes_descoberta": false,
+          "alimentacao_escolar": true,
+          "internet": true,
+          "internet_alunos": false,
+          "refeitorio": true,
+          "parque_infantil": true,
+          "acessibilidade_pcd": true
+        },
+        "bairros_atendidos": [
+          "Residencial Morada do Sol",
+          "Residencial Vale do Sol"
+        ],
+        "ano_censo": 2025,
+        "fonte": "INEP, Censo Escolar 2025; IBGE, CNEFE 2022"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "52109925",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.520609,
+          -16.838157
+        ]
+      },
+      "properties": {
+        "codigo_escola": "52109925",
+        "codigo_ibge": "5209200",
+        "escola": "ESCOLA MUNICIPAL VICENTINA FORTUNATA DE OLIVEIRA",
+        "tipo_unidade": "Escola Municipal",
+        "dependencia": "Municipal",
+        "localizacao": "Urbana",
+        "situacao": "Em atividade",
+        "endereco": "RUA 11 ESQ C/ RUA 06, QUADRA 08, S/N",
+        "cep": "75354-000",
+        "bairro": "Residencial Bandeiras",
+        "bairro_censo": "",
+        "nucleo": "Sede de Guapó",
+        "latitude": -16.838157,
+        "longitude": -49.520609,
+        "origem_coordenada": "IBGE CNEFE 2022",
+        "cod_unico_endereco_cnefe": "212291624",
+        "etapas_ensino": [
+          "Creche",
+          "Pré-escola",
+          "Ensino Fundamental - Anos Iniciais"
+        ],
+        "oferece_creche": true,
+        "infraestrutura": {
+          "biblioteca": true,
+          "sala_leitura": false,
+          "biblioteca_ou_sala_leitura": true,
+          "sala_informatica": false,
+          "quadra_esportes": false,
+          "quadra_esportes_coberta": false,
+          "quadra_esportes_descoberta": false,
+          "alimentacao_escolar": true,
+          "internet": true,
+          "internet_alunos": true,
+          "refeitorio": true,
+          "parque_infantil": false,
+          "acessibilidade_pcd": true
+        },
+        "bairros_atendidos": [
+          "Lagoinha",
+          "Residencial Bandeiras"
+        ],
+        "ano_censo": 2025,
+        "fonte": "INEP, Censo Escolar 2025; IBGE, CNEFE 2022"
+      }
+    }
+  ]
+}

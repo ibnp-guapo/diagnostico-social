@@ -1,0 +1,26 @@
+{
+  "municipio": "Guapó - GO",
+  "codigo_ibge": "5209200",
+  "data_da_consulta": "2026-12-19",
+  "ano_censo": 2025,
+  "total_escolas": 14,
+  "total_bairros": 28,
+  "fontes": [
+    {
+      "nome": "INEP - Microdados do Censo Escolar 2025",
+      "url": "https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2025_.zip"
+    },
+    {
+      "nome": "INEP - Microdados do Censo Escolar 2024 (endereços)",
+      "url": "https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2024.zip"
+    },
+    {
+      "nome": "IBGE - CNEFE 2022 (Guapó)",
+      "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5209200_GUAPO.zip"
+    },
+    {
+      "nome": "IBGE - Malha Municipal de Guapó",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/5209200?formato=application/vnd.geo+json"
+    }
+  ]
+}

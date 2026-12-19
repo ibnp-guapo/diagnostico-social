@@ -65,6 +65,25 @@ Cuidados ao usar os números:
 
 ---
 
+## 🗺️ Mapeamento georreferenciado das escolas públicas
+
+Catálogo georreferenciado das escolas públicas (municipais e estaduais) e creches/CMEIs em atividade em Guapó, com etapas de ensino, infraestrutura básica e relação com os bairros atendidos (INEP Censo Escolar 2025/2024 + IBGE CNEFE 2022 e malha municipal):
+
+```bash
+python scripts/baixar_escolas.py                  # baixa fontes oficiais, valida e grava em dados/educacao/
+python scripts/baixar_escolas.py --apenas-mapa    # regenera o mapa HTML a partir dos GeoJSONs locais
+python -m unittest discover -s tests -v           # valida schema, geolocalização e formato GeoJSON sem rede
+```
+
+Saídas em `dados/educacao/`:
+
+- `escolas.geojson` e `escolas.csv` — unidades públicas ativas com endereço, bairro territorial normalizado, coordenadas WGS84 (`NV_GEO_COORD = 1`), etapas e infraestrutura (biblioteca, sala de leitura, sala de informática, quadra de esportes, alimentação escolar e campos complementares).
+- `bairros.geojson` e `municipio_guapo.geojson` — bairros/localidades normalizados a partir do CNEFE 2022 (com escola mais próxima por etapa) e limite oficial de Guapó.
+- `mapa_escolas.html` — mapa territorial interativo autocontido (pode ser aberto diretamente no navegador) com filtros por rede, núcleo, etapa e infraestrutura, além do destaque de bairros sem escola própria.
+- `fontes_escolas.json` — links oficiais e data da consulta.
+
+---
+
 ## 🤝 OSCs ativas de Guapó
 
 Lista de associações, organizações religiosas e fundações com CNPJ ativo em Guapó, pela API [Minha Receita](https://minhareceita.org) (dados públicos da Receita Federal):
