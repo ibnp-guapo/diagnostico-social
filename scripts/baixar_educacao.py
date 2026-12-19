@@ -3,10 +3,11 @@
 Uso:
     python scripts/baixar_educacao.py                                # carga completa
     python scripts/baixar_educacao.py --anos 2025 --saida teste      # só um ano
-    python scripts/baixar_educacao.py --indicador ideb --saida teste
+    python scripts/baixar_educacao.py --indicador transicao          # atualiza só a evasão
 
 Traz IDEB e Saeb (2005 a 2025) e, de 2012 a 2025, aprovação, reprovação, abandono e
-distorção idade-série, por município e por escola. O INEP não tem API para isso: cada
+distorção idade-série, por município e por escola. Traz ainda a evasão e as outras taxas
+de transição (2007 a 2021), que o INEP só publica por município. O INEP não tem API para isso: cada
 fonte é uma planilha nacional em zip, lida em memória. A carga completa baixa cerca de
 2 GB. Grava indicadores.csv (schema em schema_indicadores.py) e fontes.json em
 dados/educacao/, e só se todas as fontes forem lidas e validadas. Usa só a biblioteca
@@ -14,6 +15,7 @@ padrão do Python.
 """
 
 import argparse
+import csv
 import json
 import re
 import sys
@@ -30,6 +32,7 @@ DOWNLOAD = "https://download.inep.gov.br"
 INDICADORES = f"{DOWNLOAD}/informacoes_estatisticas/indicadores_educacionais"
 SAIDA = Path(__file__).resolve().parent.parent / "dados" / "educacao"
 ANOS = range(2012, 2026)
+ANOS_TRANSICAO = range(2007, 2022)  # ano de partida: 2021 é a passagem 2021/2022
 IDEB_EDICAO = 2025
 IDEB_ETAPAS = {
     "anos_iniciais": "Anos iniciais",
@@ -47,7 +50,18 @@ ETAPAS = (
     + [f"{n}ª série" for n in range(1, 5)]
 )
 NAO_SERIADO = "Ensino médio não seriado"
-SEM_DADO = {"--", "-", "ND"}
+SEM_DADO = {"--", "-", "ND", "***"}
+# indicador -> (fonte, etapas de cada bloco, [(métrica, trecho do título do bloco)])
+TAXAS = {
+    "distorcao": ("INEP, Taxas de Distorção Idade-Série", ETAPAS,
+                  [("distorcao_idade_serie", "")]),
+    "rendimento": ("INEP, Taxas de Rendimento Escolar", ETAPAS + [NAO_SERIADO],
+                   [("taxa_aprovacao", "taxa de aprov"), ("taxa_reprovacao", "reprov"),
+                    ("taxa_abandono", "abandono")]),
+    "transicao": ("INEP, Taxas de Transição", ETAPAS[:-1],  # médio só até a 3ª série
+                  [("taxa_promocao", "promocao"), ("taxa_repetencia", "repetencia"),
+                   ("taxa_evasao", "evasao"), ("taxa_migracao_eja", "eja")]),
+}
 REDES = {
     "total": "Total", "publica": "Pública", "publico": "Pública", "privada": "Privada",
     "particular": "Privada", "federal": "Federal", "estadual": "Estadual",
@@ -78,6 +92,10 @@ def montar_fontes():
             for indicador, arquivo in (("distorcao", tdi), ("rendimento", rendimento)):
                 fontes.append({"indicador": indicador, "nivel": NIVEIS[recorte], "ano": ano,
                                "url": f"{pasta}/{arquivo}.zip"})
+    for ano in ANOS_TRANSICAO:
+        arquivo = f"tx_transicao_municipios_{ano}_{ano + 1}"
+        fontes.append({"indicador": "transicao", "nivel": "município", "ano": ano,
+                       "url": f"{INDICADORES}/taxa_transicao/{arquivo}.zip"})
     for arquivo, etapa in IDEB_ETAPAS.items():
         for recorte, nivel in NIVEIS.items():
             url = f"{DOWNLOAD}/ideb/resultados/divulgacao_{arquivo}_{recorte}_{IDEB_EDICAO}.zip"
@@ -180,37 +198,31 @@ def montar_registro(nivel, metrica, texto, **campos):
 
 
 def interpretar_taxas(fonte, cabecalho, linhas):
-    """Distorção idade-série (um bloco) e rendimento (três blocos de etapas)."""
-    rendimento = fonte["indicador"] == "rendimento"
-    etapas = ETAPAS + [NAO_SERIADO] if rendimento else ETAPAS
-    indice, inicios = achar_etapas(cabecalho, 3 if rendimento else 1, etapas)
-    if rendimento:
-        metricas = []
-        for coluna in inicios:
-            titulo = simplificar(" ".join(l.get(coluna, "") for l in cabecalho[: indice + 1]))
-            metricas.append("taxa_reprovacao" if "reprov" in titulo
-                            else "taxa_aprovacao" if "aprov" in titulo
-                            else "taxa_abandono" if "abandono" in titulo else None)
-        if metricas != ["taxa_aprovacao", "taxa_reprovacao", "taxa_abandono"]:
-            raise RuntimeError(f"blocos de rendimento fora do esperado: {metricas}")
-        nome = "INEP, Taxas de Rendimento Escolar"
-    else:
-        metricas, nome = ["distorcao_idade_serie"], "INEP, Taxas de Distorção Idade-Série"
+    """Distorção (um bloco de etapas), rendimento (três) e transição (quatro)."""
+    nome, etapas, blocos = TAXAS[fonte["indicador"]]
+    indice, inicios = achar_etapas(cabecalho, len(blocos), etapas)
+    for (metrica, trecho), coluna in zip(blocos, inicios):
+        titulo = simplificar(" ".join(l.get(coluna, "") for l in cabecalho[: indice + 1]))
+        if trecho not in titulo:
+            raise RuntimeError(f"bloco de {metrica} fora do esperado: {titulo!r}")
+    periodo = str(fonte["ano"])
+    if fonte["indicador"] == "transicao":
+        periodo += f"/{fonte['ano'] + 1}"
 
     onde = achar_identificacao(cabecalho, indice, inicios[0], fonte["nivel"])
     registros = []
     for linha in linhas:
-        if str(fonte["ano"]) not in [v for c, v in linha.items() if c < inicios[0]]:
-            raise RuntimeError(f"a planilha não é do ano {fonte['ano']}")
+        if periodo not in [v for c, v in linha.items() if c < inicios[0]]:
+            raise RuntimeError(f"a planilha não é do período {periodo}")
         campos = {
-            "ano": fonte["ano"], "fonte": f"{nome} {fonte['ano']}",
+            "ano": fonte["ano"], "fonte": f"{nome} {periodo}",
             "rede": traduzir(linha.get(onde["rede"], ""), REDES, "rede"),
             "localizacao": traduzir(linha.get(onde["localizacao"], ""), LOCALIZACOES,
                                     "localização"),
         }
         if fonte["nivel"] == "escola":
             campos |= {c: linha.get(onde[c], "") for c in ("codigo_escola", "escola")}
-        for metrica, inicio in zip(metricas, inicios):
+        for (metrica, _), inicio in zip(blocos, inicios):
             for deslocamento, etapa in enumerate(etapas):
                 texto = linha.get(inicio + deslocamento, "")
                 registros.append(
@@ -280,17 +292,34 @@ def processar(fonte):
     return interpretar(fonte, *ler_municipio(arquivo, MUNICIPIO))
 
 
+def ler_anteriores(saida, indicador):
+    """Registros e fontes já gravados dos outros indicadores."""
+    if not (saida / "indicadores.csv").exists():
+        return [], []
+    trocadas = ({m for m, _ in IDEB_COLUNAS.values()} if indicador == "ideb"
+                else {m for m, _ in TAXAS[indicador][2]})
+    with (saida / "indicadores.csv").open(encoding="utf-8-sig", newline="") as arquivo:
+        registros = [r | {"ano": int(r["ano"])} for r in csv.DictReader(arquivo)
+                     if r["metrica"] not in trocadas]
+    resumo = json.loads((saida / "fontes.json").read_text(encoding="utf-8"))
+    urls = {f["url"] for f in montar_fontes() if f["indicador"] == indicador}
+    arquivos = [{"data_da_consulta": resumo["data_da_consulta"], **a}
+                for a in resumo["arquivos"] if a["url"] not in urls]
+    return registros, arquivos
+
+
 def main():
     for fluxo in (sys.stdout, sys.stderr):
         fluxo.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description="Baixa indicadores educacionais de Guapó (INEP).")
     parser.add_argument("--anos", nargs="+", type=int, choices=ANOS, metavar="ANO",
                         help="só estes anos de rendimento e distorção (2012 a 2025)")
-    parser.add_argument("--indicador", choices=["ideb", "rendimento", "distorcao"])
+    parser.add_argument("--indicador", choices=["ideb", *TAXAS],
+                        help="atualiza só este indicador e mantém os demais")
     parser.add_argument("--saida", type=Path, default=SAIDA, help="pasta de destino")
     args = parser.parse_args()
-    if (args.anos or args.indicador) and args.saida.resolve() == SAIDA:
-        parser.error("carga parcial apagaria a série completa; escolha outra pasta com --saida")
+    if args.anos and args.saida.resolve() == SAIDA:
+        parser.error("carga de alguns anos apagaria a série completa; escolha outra pasta com --saida")
 
     fontes = [
         f for f in montar_fontes()
@@ -314,7 +343,14 @@ def main():
         print(f"{falhas} de {len(fontes)} fontes falharam; nada foi gravado.", file=sys.stderr)
         return 1
 
+    hoje = date.today().isoformat()
     registros = [r for f in fontes for r in resultados[f["url"]]]
+    arquivos = [{"data_da_consulta": hoje, "url": f["url"],
+                 "registros": len(resultados[f["url"]])} for f in fontes]
+    if args.indicador and not args.anos:
+        anteriores, arquivos_anteriores = ler_anteriores(args.saida, args.indicador)
+        registros += anteriores
+        arquivos += arquivos_anteriores
     problemas = validar(registros)
     if problemas:
         print("\n".join(problemas[:30]), file=sys.stderr)
@@ -328,9 +364,9 @@ def main():
                [[r[c] for c in COLUNAS] for r in registros])
     resumo = {
         "fonte": "INEP",
-        "data_da_consulta": date.today().isoformat(),
+        "data_da_consulta": hoje,
         "registros": len(registros),
-        "arquivos": [{"url": f["url"], "registros": len(resultados[f["url"]])} for f in fontes],
+        "arquivos": sorted(arquivos, key=lambda a: a["url"]),
     }
     (args.saida / "fontes.json").write_text(
         json.dumps(resumo, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

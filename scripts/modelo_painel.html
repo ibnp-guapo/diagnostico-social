@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<meta name="description" content="Evasão, defasagem e IDEB das escolas públicas de Guapó, Goiás, com dados do INEP.">
+<title>Evasão e defasagem escolar em Guapó</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --plano: #f9f9f9; --superficie: #fff; --tinta: #191919; --tinta2: #5f5f5f;
+  --grade: #e7e7e7; --eixo: #c2c2c2; --bairro: #ececec;
+  --azul: #257de0; --laranja: #f47230; --neutro: #a3a3a3; --critico: #dc3c3d; --link: #1b64be;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --plano: #0b0b0b; --superficie: #191919; --tinta: #efefef; --tinta2: #a6a6a6;
+    --grade: #303030; --eixo: #474747; --bairro: #2a2a2a;
+    --azul: #338ced; --laranja: #e76624; --neutro: #7a7a7a; --critico: #eb6263; --link: #84b9f3;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--plano); color: var(--tinta);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.largura { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+header { padding: 32px 0 20px; }
+header p { margin: 8px 0 0; max-width: 68ch; color: var(--tinta2); }
+h1 { margin: 0; font-size: clamp(1.6rem, 5vw, 2.2rem); line-height: 1.2; text-wrap: balance; }
+h2 { margin: 0 0 4px; font-size: 1.3rem; line-height: 1.3; text-wrap: balance; }
+h3 { margin: 0 0 8px; font-size: 1rem; line-height: 1.4; }
+section { margin: 40px 0; }
+section > p { margin: 0 0 16px; max-width: 72ch; color: var(--tinta2); }
+a { color: var(--link); }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.filtros { position: sticky; top: 0; z-index: 5; background: var(--plano);
+  border-bottom: 1px solid var(--grade); }
+.filtros form { display: flex; flex-wrap: wrap; gap: 12px; padding: 12px 16px; }
+.filtros label { font-size: .8rem; color: var(--tinta2); flex: 1 1 90px; max-width: 220px; }
+select { display: block; width: 100%; min-height: 44px; margin-top: 2px; padding: 0 8px;
+  font: inherit; color: var(--tinta); background: var(--superficie);
+  border: 1px solid var(--eixo); border-radius: 8px; }
+.grade { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.numeros { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.cartao { background: var(--superficie); border: 1px solid var(--grade); border-radius: 12px;
+  padding: 16px; min-width: 0; }
+.numeros dt { font-size: .9rem; }
+.numeros dd { margin: 0; }
+.numeros .valor { font-size: 2rem; font-weight: 600; line-height: 1.3; }
+.nota { font-size: .875rem; color: var(--tinta2); margin: 8px 0 0; }
+.legenda { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 8px; padding: 0;
+  list-style: none; font-size: .875rem; color: var(--tinta2); }
+.legenda li { display: flex; align-items: center; gap: 6px; }
+svg { display: block; width: 100%; overflow: visible; }
+svg text { font-size: 12px; fill: var(--tinta2); }
+svg .forte { fill: var(--tinta); font-weight: 600; }
+svg .nome { fill: var(--tinta); font-size: 13px; }
+svg .nome, svg .forte { paint-order: stroke; stroke: var(--superficie); stroke-width: 4px; stroke-linejoin: round; }
+svg [tabindex]:focus-visible { outline-offset: 0; }
+.mapa svg { overflow: hidden; border-radius: 8px; }
+details { margin-top: 12px; }
+summary { cursor: pointer; font-size: .875rem; color: var(--link); padding: 8px 0; }
+.rolagem { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .875rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 6px 10px; border-bottom: 1px solid var(--grade); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; white-space: normal; min-width: 9em; }
+.lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.lista li { display: flex; gap: 12px; }
+.lista p { margin: 0; }
+.selo { font-weight: 600; }
+.marca { flex: none; width: 24px; height: 24px; display: grid; place-items: center; font-size: 12px;
+  font-weight: 700; color: #0b0b0b; border-radius: 50%; }
+.marca.Estadual { border-radius: 4px; }
+#dica { position: fixed; z-index: 10; pointer-events: none; max-width: 260px; padding: 8px 10px;
+  background: var(--superficie); border: 1px solid var(--eixo); border-radius: 8px;
+  box-shadow: 0 4px 16px rgb(0 0 0 / .18); font-size: .85rem; }
+#dica[hidden] { display: none; }
+#dica div { display: flex; align-items: center; gap: 6px; }
+#dica span { color: var(--tinta2); }
+footer { border-top: 1px solid var(--grade); padding: 24px 0 48px; font-size: .9rem; color: var(--tinta2); }
+footer li { margin-bottom: 6px; max-width: 80ch; }
+@media (max-width: 520px) { .filtros form { gap: 8px; } select { padding: 0 4px; } }
+@media print { .filtros { position: static; } }
+</style>
+</head>
+<body>
+<header class="largura">
+  <h1>Evasão e defasagem escolar em Guapó</h1>
+  <p>Onde os estudantes das escolas públicas deixam de estudar ou ficam para trás. Dados oficiais do INEP, reunidos pela Igreja Batista Nacional da Paz de Guapó para orientar ações de apoio escolar.</p>
+</header>
+
+<div class="filtros"><form class="largura" aria-label="Filtros do painel">
+  <label>Etapa<select id="f-etapa"></select></label>
+  <label>Rede<select id="f-rede"><option>Todas</option><option>Municipal</option><option>Estadual</option></select></label>
+  <label>Ano<select id="f-ano"></select></label>
+</form></div>
+
+<main class="largura">
+  <noscript><p>Este painel precisa de JavaScript para desenhar os gráficos.</p></noscript>
+
+  <section aria-labelledby="t-resumo">
+    <h2 id="t-resumo">Resumo</h2>
+    <p id="resumo-recorte" aria-live="polite"></p>
+    <dl class="numeros" id="numeros"></dl>
+  </section>
+
+  <section aria-labelledby="t-evasao">
+    <h2 id="t-evasao">Quem não volta no ano seguinte</h2>
+    <p><strong>Abandono</strong> é deixar a escola durante o ano. <strong>Evasão</strong> é não se matricular em nenhuma escola no ano seguinte. O abandono pode ser quase zero e a evasão continuar alta.</p>
+    <div class="grade">
+      <div class="cartao"><h3 id="h-barras"></h3><div id="g-barras"></div></div>
+      <div class="cartao"><h3 id="h-evasao"></h3><div id="g-evasao"></div>
+        <p class="nota">O INEP publica a evasão só para o município, sem separar escolas nem redes municipal e estadual. O filtro de rede não muda estes dois gráficos. A última passagem publicada é de 2021 para 2022.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-ideb">
+    <h2 id="t-ideb">IDEB, metas e defasagem</h2>
+    <p>O IDEB vai de 0 a 10 e combina aprovação com notas de português e matemática. A distorção idade-série é a parcela de estudantes com dois anos ou mais de atraso.</p>
+    <div class="grade">
+      <div class="cartao"><h3 id="h-ideb"></h3><div id="g-ideb"></div>
+        <p class="nota">As metas por município foram definidas só até 2021.</p></div>
+      <div class="cartao"><h3 id="h-distorcao"></h3><div id="g-distorcao"></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-escolas">
+    <h2 id="t-escolas">Escolas municipais e estaduais</h2>
+    <p id="escolas-texto"></p>
+    <ul class="legenda" id="escolas-legenda"></ul>
+    <div class="grade" id="g-escolas"></div>
+    <div id="tab-escolas"></div>
+  </section>
+
+  <section aria-labelledby="t-atencao">
+    <h2 id="t-atencao">Áreas de atenção</h2>
+    <p>Escolas com mais estudantes em atraso do que a rede pública de Guapó na mesma etapa. <strong>Atenção</strong>: acima no ano escolhido e em pelo menos 2 dos últimos 3 anos. <strong>Observar</strong>: acima no ano, mas ainda sem 3 anos de dados. O bairro é o da escola, não o da casa dos estudantes.</p>
+    <div class="grade">
+      <div class="cartao"><h3 id="h-lista"></h3><ul class="lista" id="lista"></ul></div>
+      <div class="cartao mapa"><ul class="legenda" id="mapa-legenda"></ul><div id="mapas"></div>
+        <p class="nota">Bairros em contorno aproximado (IBGE, 2022). <a href="mapa.html">Abrir o mapa completo das escolas</a></p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="largura">
+  <h2>Fontes e limites</h2>
+  <ul>
+    <li>INEP: IDEB 2025, Taxas de Rendimento Escolar, Taxas de Distorção Idade-Série e Taxas de Transição. Localização das escolas: Censo Escolar 2025 e IBGE, CNEFE 2022. Dados consultados em <span id="consulta"></span>.</li>
+    <li>Em turmas pequenas, um só estudante muda muito a taxa. Não compare escolas por um único ano.</li>
+    <li>Os resultados de 2020 e 2021 refletem a pandemia.</li>
+    <li>O INEP publica a evasão por ano escolar, não por idade.</li>
+    <li>“Sem dado” não significa zero: o INEP não publicou o número.</li>
+    <li>O painel mostra só escolas públicas em atividade.</li>
+  </ul>
+</footer>
+<div id="dica" role="status" hidden></div>
+
+<script type="application/json" id="dados">__DADOS__</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("dados").textContent);
+const $ = id => document.getElementById(id);
+const COR = { Municipal: "var(--azul)", Estadual: "var(--laranja)", "Pública": "var(--azul)" };
+const METRICAS = [
+  { id: "ideb", nome: "IDEB", unidade: "", max: 10 },
+  { id: "distorcao_idade_serie", nome: "Distorção idade-série", unidade: "%" },
+  { id: "taxa_abandono", nome: "Abandono", unidade: "%" },
+  { id: "taxa_aprovacao", nome: "Aprovação", unidade: "%", max: 100 },
+];
+const estado = { etapa: "Anos finais", rede: "Todas", ano: D.anos[D.anos.length - 1] };
+
+const numero = (v, unidade = "") => v == null ? "sem dado"
+  : v.toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + unidade;
+const anosDe = serie => Object.keys(serie).map(Number).sort((a, b) => a - b);
+const ultimoAte = (serie, ano) => anosDe(serie).filter(a => a <= ano).pop();
+const passagem = ano => `${ano} para ${ano + 1}`;
+const minuscula = t => t.charAt(0).toLowerCase() + t.slice(1);
+
+function el(tag, atributos = {}, ...filhos) {
+  const no = document.createElement(tag);
+  for (const [k, v] of Object.entries(atributos)) no.setAttribute(k, v);
+  no.append(...filhos);
+  return no;
+}
+function svg(tag, atributos = {}, texto) {
+  const no = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [k, v] of Object.entries(atributos)) no.setAttribute(k, v);
+  if (texto != null) no.textContent = texto;
+  return no;
+}
+function amostra(tipo, cor) {
+  const s = svg("svg", { width: 16, height: 12, "aria-hidden": "true", style: "width:16px;flex:none" });
+  if (tipo === "linha" || tipo === "meta") s.append(svg("line", { x1: 0, x2: 16, y1: 6, y2: 6, stroke: cor,
+    "stroke-width": 2, "stroke-dasharray": tipo === "meta" ? "6 4" : "none" }));
+  else if (tipo === "circulo") s.append(svg("circle", { cx: 8, cy: 6, r: 6, fill: cor }));
+  else if (tipo === "anel") s.append(svg("circle", { cx: 8, cy: 6, r: 4.5, fill: "none", stroke: cor, "stroke-width": 2.5 }));
+  else s.append(svg("rect", { x: 2, y: 0, width: 12, height: 12, rx: 2, fill: cor }));
+  return s;
+}
+function legenda(itens) {
+  return el("ul", { class: "legenda" }, ...itens.map(([tipo, cor, nome]) => el("li", {}, amostra(tipo, cor), nome)));
+}
+function tabela(titulo, colunas, linhas) {
+  const t = el("table", {}, el("caption", { class: "nota", style: "text-align:left" }, titulo),
+    el("thead", {}, el("tr", {}, ...colunas.map(c => el("th", { scope: "col" }, c)))),
+    el("tbody", {}, ...linhas.map(l => el("tr", {}, ...l.map(v => el("td", {}, v))))));
+  return el("details", {}, el("summary", {}, "Ver em tabela"),
+    el("div", { class: "rolagem", tabindex: "0", role: "region", "aria-label": titulo }, t));
+}
+
+const dica = $("dica");
+function mostrarDica(x, y, titulo, linhas) {
+  dica.replaceChildren(el("strong", {}, titulo), ...linhas.map(([cor, valor, nome, tipo]) => {
+    const linha = el("div");
+    if (cor) linha.append(amostra(tipo || "linha", cor));
+    linha.append(el("strong", {}, valor), el("span", {}, nome));
+    return linha;
+  }));
+  dica.hidden = false;
+  const r = dica.getBoundingClientRect();
+  dica.style.left = Math.max(8, Math.min(x + 12, innerWidth - r.width - 8)) + "px";
+  dica.style.top = (y - r.height - 12 < 8 ? y + 16 : y - r.height - 12) + "px";
+}
+const esconderDica = () => { dica.hidden = true; };
+function ligarDica(no, titulo, linhas) {
+  no.addEventListener("pointermove", e => mostrarDica(e.clientX, e.clientY, titulo, linhas));
+  no.addEventListener("pointerleave", esconderDica);
+  no.addEventListener("focus", () => { const r = no.getBoundingClientRect(); mostrarDica(r.left + r.width / 2, r.top, titulo, linhas); });
+  no.addEventListener("blur", esconderDica);
+}
+
+function escala(maximo) {
+  const passo = [0.5, 1, 2, 5, 10, 20, 25, 50].find(p => maximo / p <= 5) || 100;
+  return { passo, max: Math.max(passo, Math.ceil(maximo / passo - 1e-9) * passo) };
+}
+
+/* Barras horizontais. linhas: [{ nome, barras: [{ nome, valor, cor }] }] */
+function barras(alvo, { linhas, unidade, max, acima, referencia, rotulo }) {
+  const L = Math.max(240, alvo.clientWidth), esq = acima ? 0 : 58, dir = 46, topo = referencia ? 24 : 4;
+  const maior = Math.max(0, referencia ? referencia.valor : 0, ...linhas.flatMap(l => l.barras.map(b => b.valor || 0)));
+  const teto = max || escala(maior).max, x = v => v / teto * (L - esq - dir);
+  const grossura = linhas[0] && linhas[0].barras.length > 1 ? 9 : 14;
+  let y = topo;
+  const s = svg("svg", { role: "group", "aria-label": rotulo }), textos = svg("g", { "pointer-events": "none", "aria-hidden": "true" });
+  for (const l of linhas) {
+    const alturaBarras = l.barras.length * (grossura + 2), altura = alturaBarras + (acima ? 28 : 10);
+    const g = svg("g", { tabindex: 0, role: "img",
+      "aria-label": `${l.nome}: ` + l.barras.map(b => `${b.nome} ${numero(b.valor, unidade)}`).join(", ") });
+    g.append(svg("rect", { x: 0, y, width: L, height: altura, fill: "transparent" }));
+    textos.append(svg("text", { x: 0, y: acima ? y + 14 : y + alturaBarras / 2 + 4, class: "nome" }, l.nome));
+    l.barras.forEach((b, i) => {
+      const yb = y + (acima ? 20 : 0) + i * (grossura + 2), w = b.valor == null ? 0 : x(b.valor), r = Math.min(4, w);
+      if (w > 0) g.append(svg("path", { fill: b.cor,
+        d: `M${esq} ${yb}h${w - r}q${r} 0 ${r} ${r}v${grossura - 2 * r}q0 ${r} ${-r} ${r}h${-(w - r)}z` }));
+      if (i === 0) textos.append(svg("text", { x: esq + w + 6, y: yb + grossura / 2 + 4, class: b.valor == null ? "" : "forte" }, numero(b.valor, unidade)));
+    });
+    ligarDica(g, l.nome, l.barras.map(b => [b.cor, numero(b.valor, unidade), b.nome, "barra"]));
+    s.append(g);
+    y += altura;
+  }
+  s.append(svg("line", { x1: esq, x2: esq, y1: topo, y2: y, stroke: "var(--eixo)" }));
+  if (referencia && referencia.valor != null) {
+    const xr = esq + x(referencia.valor), texto = `${referencia.nome}: ${numero(referencia.valor, unidade)}`;
+    s.append(svg("line", { x1: xr, x2: xr, y1: 18, y2: y, stroke: "var(--tinta2)", "stroke-width": 1.5, "stroke-dasharray": "6 4", "pointer-events": "none" }));
+    s.append(svg("text", { x: xr, y: 12, "text-anchor": xr < 70 ? "start" : xr > L - 70 ? "end" : "middle" }, texto));
+  }
+  s.append(textos);
+  s.setAttribute("viewBox", `0 0 ${L} ${y}`);
+  alvo.append(s);
+}
+
+/* Linhas no tempo. series: [{ nome, cor, meta, dados: {ano: valor} }] */
+function linhas(alvo, { series, unidade, max, rotulo, rotuloAno = String, marcado }) {
+  const anos = [...new Set(series.flatMap(s => anosDe(s.dados)))].sort((a, b) => a - b);
+  if (!anos.length) { alvo.append(el("p", { class: "nota" }, "Sem dados publicados para este recorte.")); return; }
+  const L = Math.max(240, alvo.clientWidth), A = 240, m = { e: 34, d: 40, t: 14, b: 26 };
+  const maior = Math.max(...series.flatMap(s => Object.values(s.dados)));
+  const esc = max ? { max, passo: 2 } : escala(maior);
+  const [a0, a1] = [anos[0], anos[anos.length - 1]];
+  const x = a => a1 === a0 ? (L + m.e - m.d) / 2 : m.e + (a - a0) / (a1 - a0) * (L - m.e - m.d);
+  const y = v => A - m.b - v / esc.max * (A - m.t - m.b);
+  const s = svg("svg", { viewBox: `0 0 ${L} ${A}`, tabindex: 0, role: "img",
+    "aria-label": `${rotulo}. Use as setas para percorrer os anos.` });
+  for (let v = 0; v <= esc.max + 1e-9; v += esc.passo) {
+    s.append(svg("line", { x1: m.e, x2: L - m.d, y1: y(v), y2: y(v), stroke: v ? "var(--grade)" : "var(--eixo)" }));
+    s.append(svg("text", { x: m.e - 6, y: y(v) + 4, "text-anchor": "end" }, v.toLocaleString("pt-BR") + unidade));
+  }
+  const salto = Math.ceil(anos.length / Math.max(2, Math.floor((L - m.e - m.d) / 44)));
+  anos.forEach((a, i) => { if ((anos.length - 1 - i) % salto === 0) s.append(svg("text", { x: x(a), y: A - 8, "text-anchor": "middle" }, a)); });
+  for (const serie of [...series].sort((a, b) => !!b.meta - !!a.meta)) {
+    let d = "", aberto = false;
+    for (const a of anos) {
+      const v = serie.dados[a];
+      if (v == null) { aberto = false; continue; }
+      d += `${aberto ? "L" : "M"}${x(a)} ${y(v)}`; aberto = true;
+    }
+    s.append(svg("path", { d, fill: "none", stroke: serie.cor, "stroke-width": serie.meta ? 1.5 : 2,
+      "stroke-linejoin": "round", "stroke-linecap": "round", "stroke-dasharray": serie.meta ? "6 4" : "none" }));
+    if (serie.meta) continue;
+    const fim = anosDe(serie.dados).pop(), pontos = new Set([fim, marcado]);
+    for (const a of pontos) if (serie.dados[a] != null)
+      s.append(svg("circle", { cx: x(a), cy: y(serie.dados[a]), r: 4.5, fill: serie.cor, stroke: "var(--superficie)", "stroke-width": 2 }));
+    if (fim != null) s.append(svg("text", { x: x(fim) + 8, y: y(serie.dados[fim]) + 4, class: "forte" }, numero(serie.dados[fim])));
+  }
+  const guia = svg("line", { y1: m.t, y2: A - m.b, stroke: "var(--tinta2)", visibility: "hidden" });
+  s.append(guia, svg("rect", { x: 0, y: 0, width: L, height: A, fill: "transparent" }));
+  let atual = anos.length - 1;
+  const apontar = (i, cx, cy) => {
+    atual = i;
+    const a = anos[i], r = s.getBoundingClientRect();
+    guia.setAttribute("x1", x(a)); guia.setAttribute("x2", x(a)); guia.setAttribute("visibility", "visible");
+    mostrarDica(cx ?? r.left + x(a) * r.width / L, cy ?? r.top + 40, rotuloAno(a),
+      series.map(q => [q.cor, numero(q.dados[a], unidade), q.nome, q.meta ? "meta" : "linha"]));
+  };
+  const sair = () => { guia.setAttribute("visibility", "hidden"); esconderDica(); };
+  s.addEventListener("pointermove", e => {
+    const r = s.getBoundingClientRect(), px = (e.clientX - r.left) * L / r.width;
+    apontar(anos.reduce((p, a, i) => Math.abs(x(a) - px) < Math.abs(x(anos[p]) - px) ? i : p, 0), e.clientX, e.clientY);
+  });
+  s.addEventListener("pointerleave", sair);
+  s.addEventListener("focus", () => { if (s.matches(":focus-visible")) apontar(atual); });
+  s.addEventListener("blur", sair);
+  s.addEventListener("keydown", e => {
+    const passo = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
+    if (!passo) return;
+    e.preventDefault();
+    apontar(Math.max(0, Math.min(anos.length - 1, atual + passo)));
+  });
+  alvo.append(s);
+}
+
+const escolasDaEtapa = () => D.escolas.filter(e => e.etapas[estado.etapa]
+  && (estado.rede === "Todas" || e.rede === estado.rede)
+  && e.etapas[estado.etapa].valores.distorcao_idade_serie[estado.ano] != null);
+
+function desenharResumo(escolas) {
+  const { etapa, rede, ano } = estado;
+  const redeTaxa = rede === "Todas" ? "Pública" : rede;
+  $("resumo-recorte").textContent = `${etapa}, ${rede === "Todas" ? "rede pública" : "rede " + rede.toLowerCase()}, até ${ano}. Cada número traz o ano a que se refere.`;
+  const blocos = [];
+  const anoEv = ultimoAte(D.evasao["Ensino médio"], ano);
+  const maior = D.anosEscolares.reduce((p, e) => (D.evasao[e][anoEv] ?? -1) > (D.evasao[p][anoEv] ?? -1) ? e : p);
+  blocos.push([`Maior evasão: ${maior}${maior.includes("série") ? " do médio" : ""}`, numero(D.evasao[maior][anoEv], "%"),
+    `não se matricularam de ${passagem(anoEv)} (todas as etapas)`]);
+  const ideb = D.ideb[etapa][redeTaxa], anoId = ultimoAte(ideb, ano), meta = D.meta[etapa][redeTaxa][anoId];
+  blocos.push(["IDEB", anoId ? numero(ideb[anoId]) : "sem dado",
+    !anoId ? "nenhuma edição publicada neste recorte" : meta != null ? `em ${anoId}; a meta era ${numero(meta)}` : `em ${anoId}; sem meta definida para o ano`]);
+  const tdi = D.distorcao[etapa][redeTaxa];
+  blocos.push(["Distorção idade-série", tdi[ano] == null ? "sem dado" : numero(tdi[ano], "%"), `com dois anos ou mais de atraso em ${ano}`]);
+  const conta = t => escolas.filter(e => e.etapas[etapa].situacao[ano] === t).length;
+  blocos.push(["Escolas em atenção", `${conta("atenção")} de ${escolas.length}`,
+    conta("observar") ? `e ${conta("observar")} para observar, em ${ano}` : `por distorção idade-série em ${ano}`]);
+  $("numeros").replaceChildren(...blocos.map(([t, v, n]) => el("div", { class: "cartao" },
+    el("dt", {}, t), el("dd", { class: "valor" }, v), el("dd", { class: "nota", style: "margin:0" }, n))));
+}
+
+function desenharEvasao() {
+  const ano = ultimoAte(D.evasao["Ensino médio"], estado.ano), alvo = $("g-barras");
+  $("h-barras").textContent = `Evasão e abandono por ano escolar, rede pública, ${ano}`;
+  const cores = [["Evasão", "var(--azul)"], ["Abandono", "var(--neutro)"]];
+  alvo.replaceChildren(legenda(cores.map(([n, c]) => ["barra", c, n === "Evasão" ? `Evasão (de ${passagem(ano)})` : `Abandono (durante ${ano})`])));
+  barras(alvo, { unidade: "%", rotulo: $("h-barras").textContent, linhas: D.anosEscolares.map(e => ({ nome: e, barras: [
+    { nome: "evasão", valor: D.evasao[e][ano], cor: cores[0][1] }, { nome: "abandono", valor: D.abandono[e][ano], cor: cores[1][1] }] })) });
+  alvo.append(tabela($("h-barras").textContent, ["Ano escolar", "Evasão", "Abandono"],
+    D.anosEscolares.map(e => [e, numero(D.evasao[e][ano], "%"), numero(D.abandono[e][ano], "%")])));
+
+  const serie = D.evasao[estado.etapa], anos = anosDe(serie), alvo2 = $("g-evasao");
+  $("h-evasao").textContent = `Evasão: ${minuscula(estado.etapa)}, rede pública, ${anos[0]} a ${anos[anos.length - 1]}`;
+  alvo2.replaceChildren();
+  linhas(alvo2, { unidade: "%", rotulo: $("h-evasao").textContent, rotuloAno: a => `De ${passagem(a)}`, marcado: ano,
+    series: [{ nome: "evasão", cor: "var(--azul)", dados: serie }] });
+  alvo2.append(tabela($("h-evasao").textContent, ["Passagem", "Evasão"], anos.map(a => [passagem(a), numero(serie[a], "%")])));
+}
+
+function desenharIdeb() {
+  const { etapa, rede, ano } = estado, r = rede === "Todas" ? "Pública" : rede;
+  const ideb = D.ideb[etapa][r], meta = D.meta[etapa][r], alvo = $("g-ideb");
+  $("h-ideb").textContent = `IDEB e metas: ${minuscula(etapa)}, rede ${r.toLowerCase()}`;
+  alvo.replaceChildren();
+  if (anosDe(ideb).length) {
+    alvo.append(legenda([["linha", COR[r], "IDEB alcançado"], ["meta", "var(--tinta2)", "Meta"]]));
+    linhas(alvo, { unidade: "", max: 10, rotulo: $("h-ideb").textContent, marcado: ultimoAte(ideb, ano), series: [
+      { nome: "IDEB", cor: COR[r], dados: ideb }, { nome: "meta", cor: "var(--tinta2)", meta: true, dados: meta }] });
+    alvo.append(tabela($("h-ideb").textContent, ["Ano", "IDEB", "Meta"], anosDe(ideb).map(a => [String(a), numero(ideb[a]), meta[a] == null ? "não há" : numero(meta[a])])));
+  } else linhas(alvo, { series: [] });
+
+  const alvo2 = $("g-distorcao");
+  const redes = ["Municipal", "Estadual"].filter(q => (rede === "Todas" || q === rede) && anosDe(D.distorcao[etapa][q]).length);
+  $("h-distorcao").textContent = `Distorção idade-série: ${minuscula(etapa)}`;
+  alvo2.replaceChildren();
+  if (redes.length) alvo2.append(legenda(redes.map(q => ["linha", COR[q], `Rede ${q.toLowerCase()}`])));
+  linhas(alvo2, { unidade: "%", rotulo: $("h-distorcao").textContent, marcado: ano,
+    series: redes.map(q => ({ nome: `rede ${q.toLowerCase()}`, cor: COR[q], dados: D.distorcao[etapa][q] })) });
+  if (redes.length) alvo2.append(tabela($("h-distorcao").textContent, ["Ano", ...redes],
+    D.anos.map(a => [String(a), ...redes.map(q => numero(D.distorcao[etapa][q][a], "%"))])));
+}
+
+function desenharEscolas(escolas) {
+  const { etapa, ano } = estado, alvo = $("g-escolas");
+  const presentes = ["Municipal", "Estadual"].filter(r => escolas.some(e => e.rede === r));
+  $("escolas-texto").textContent = !escolas.length ? `Nenhuma escola com dados de ${minuscula(etapa)} em ${ano} neste recorte.`
+    : `Comparação dentro da mesma etapa (${minuscula(etapa)}), em ordem alfabética. ` + (presentes.length === 1 && estado.rede === "Todas"
+      ? `Em ${ano}, só a rede ${presentes[0].toLowerCase()} tem dados desta etapa em Guapó. ` : "") + "A linha tracejada é o resultado da rede pública de Guapó.";
+  $("escolas-legenda").replaceChildren(...legenda(presentes.map(r => ["barra", COR[r], `Rede ${r.toLowerCase()}`])).children);
+  alvo.replaceChildren(); $("tab-escolas").replaceChildren();
+  if (!escolas.length) return;
+  const colunas = METRICAS.map(m => ({ ...m, anoDado: m.id === "ideb" ? ultimoAte(D.ideb[etapa]["Pública"], ano) : ano }));
+  const valor = (e, m) => e.etapas[etapa].valores[m.id][m.anoDado];
+  for (const m of colunas) {  // todos entram na grade antes de medir a largura
+    m.titulo = m.anoDado ? `${m.nome}, ${m.anoDado}` : m.nome;
+    m.caixa = el("div");
+    alvo.append(el("div", { class: "cartao" }, el("h3", {}, m.titulo), m.caixa));
+  }
+  for (const m of colunas) {
+    const ref = D.taxaPublica[m.id][etapa][m.anoDado];
+    barras(m.caixa, { unidade: m.unidade, max: m.max, acima: true, rotulo: `${m.titulo}, por escola`,
+      referencia: ref == null ? null : { nome: "Guapó", valor: ref },
+      linhas: escolas.map(e => ({ nome: e.nome, barras: [{ nome: `rede ${e.rede.toLowerCase()}`, valor: valor(e, m), cor: COR[e.rede] }] })) });
+  }
+  $("tab-escolas").append(tabela(`Escolas: ${minuscula(etapa)}`, ["Escola", "Rede", ...colunas.map(m => `${m.nome} ${m.anoDado || ""}`)],
+    escolas.map(e => [e.nome, e.rede, ...colunas.map(m => numero(valor(e, m), m.unidade))])));
+}
+
+function desenharAtencao(escolas) {
+  const { etapa, ano } = estado, situacao = e => e.etapas[etapa].situacao[ano];
+  const marcadas = escolas.filter(situacao), ref = D.taxaPublica.distorcao_idade_serie[etapa][ano];
+  $("h-lista").textContent = `${etapa}, ${ano}` + (ref == null ? "" : ` (rede pública de Guapó: ${numero(ref, "%")})`);
+  const marca = e => { const n = el("span", { class: `marca ${e.rede}`, "aria-hidden": "true" }, String(escolas.indexOf(e) + 1)); n.style.background = COR[e.rede]; return n; };
+  $("lista").replaceChildren(...(marcadas.length ? marcadas.map(e => {
+    const serie = e.etapas[etapa].valores.distorcao_idade_serie;
+    const historico = [ano - 2, ano - 1, ano].filter(a => serie[a] != null).map(a => `${a}: ${numero(serie[a], "%")}`).join(" · ");
+    return el("li", {}, marca(e), el("div", {}, el("p", {}, el("span", { class: "selo" }, situacao(e) === "atenção" ? "▲ Atenção: " : "○ Observar: "), e.nome),
+      el("p", { class: "nota", style: "margin:0" }, `${e.bairro}, rede ${e.rede.toLowerCase()}. Em atraso: ${historico}`)));
+  }) : [el("li", {}, "Nenhuma escola deste recorte entra na regra.")]));
+  $("mapa-legenda").replaceChildren(...legenda([["circulo", COR.Municipal, "Municipal"], ["barra", COR.Estadual, "Estadual"],
+    ["anel", "var(--critico)", "Atenção ou observar"]]).children);
+
+  const alvo = $("mapas");
+  alvo.replaceChildren();
+  for (const nucleo of D.nucleos) {
+    const aqui = escolas.filter(e => e.nucleo === nucleo.nome);
+    if (!aqui.length) continue;
+    const todas = D.escolas.filter(e => e.nucleo === nucleo.nome), L = Math.max(240, alvo.clientWidth);
+    const A = nucleo.nome.startsWith("Sede") ? 320 : 150, fator = Math.cos(todas[0].ponto[1] * Math.PI / 180);
+    const xs = todas.map(e => e.ponto[0] * fator), ys = todas.map(e => -e.ponto[1]);
+    const [cx, cy] = [xs, ys].map(v => (Math.min(...v) + Math.max(...v)) / 2);
+    const vao = v => Math.max(Math.max(...v) - Math.min(...v), 0.004);
+    const k = Math.min((L - 70) / vao(xs), (A - 70) / vao(ys));
+    const proj = ([lon, lat]) => [L / 2 + (lon * fator - cx) * k, A / 2 + (-lat - cy) * k];
+    const s = svg("svg", { viewBox: `0 0 ${L} ${A}`, role: "group", "aria-label": `Mapa das escolas: ${nucleo.nome}` });
+    for (const b of nucleo.bairros) s.append(svg("path", { fill: "var(--bairro)", stroke: "var(--superficie)", "stroke-width": 2, "fill-rule": "evenodd",
+      d: b.aneis.map(a => "M" + a.map(p => proj(p).map(v => v.toFixed(1)).join(" ")).join("L") + "Z").join("") }));
+    const pontos = aqui.map(e => ({ e, p: proj(e.ponto) }));
+    for (let volta = 0; volta < 60; volta++) for (const a of pontos) for (const b of pontos) {  // afasta marcas sobrepostas
+      if (a === b) continue;
+      const dx = b.p[0] - a.p[0] || 0.1, dy = b.p[1] - a.p[1], d = Math.hypot(dx, dy);
+      if (d < 34) { const f = (34 - d) / d / 4; a.p[0] -= dx * f; a.p[1] -= dy * f; b.p[0] += dx * f; b.p[1] += dy * f; }
+    }
+    for (const { e, p: [px, py] } of pontos) {
+      const valor = e.etapas[etapa].valores.distorcao_idade_serie[ano], t = situacao(e);
+      const g = svg("g", { tabindex: 0, role: "img", "aria-label": `${e.nome}, ${e.bairro}: ${numero(valor, "%")} em atraso${t ? ", " + t : ""}` });
+      const quadrado = e.rede === "Estadual", forma = (r, extra) => quadrado
+        ? svg("rect", { x: px - r, y: py - r, width: 2 * r, height: 2 * r, rx: 4, ...extra }) : svg("circle", { cx: px, cy: py, r, ...extra });
+      if (t) g.append(forma(15, { fill: "var(--superficie)", stroke: "var(--critico)", "stroke-width": 2.5 }));
+      g.append(forma(11, { fill: COR[e.rede], stroke: "var(--superficie)", "stroke-width": 2 }));
+      g.append(svg("text", { x: px, y: py + 4, "text-anchor": "middle", style: "fill:#0b0b0b;font-weight:700" }, escolas.indexOf(e) + 1));
+      ligarDica(g, e.nome, [[null, numero(valor, "%"), `em atraso (${e.bairro})`]]);
+      s.append(g);
+    }
+    alvo.append(el("h3", { style: "margin-top:12px" }, nucleo.nome), s);
+  }
+  alvo.append(el("details", {}, el("summary", {}, "Ver nomes dos números"), el("ol", { class: "nota" }, ...escolas.map(e => el("li", {}, `${e.nome} (${e.bairro})`)))));
+}
+
+function desenhar() {
+  esconderDica();
+  const abertos = [...document.querySelectorAll("details")].map(d => d.open);
+  const escolas = escolasDaEtapa();
+  desenharResumo(escolas); desenharEvasao(); desenharIdeb(); desenharEscolas(escolas); desenharAtencao(escolas);
+  const novos = [...document.querySelectorAll("details")];
+  if (novos.length === abertos.length) novos.forEach((d, i) => { d.open = abertos[i]; });
+}
+
+$("f-etapa").append(...D.etapas.map(e => el("option", {}, e)));
+$("f-ano").append(...[...D.anos].reverse().map(a => el("option", {}, String(a))));
+$("consulta").textContent = D.consulta.split("-").reverse().join("/");
+for (const campo of ["etapa", "rede", "ano"]) {
+  const s = $("f-" + campo);
+  s.value = String(estado[campo]);
+  s.addEventListener("change", () => { estado[campo] = campo === "ano" ? Number(s.value) : s.value; desenhar(); });
+}
+addEventListener("scroll", esconderDica, { passive: true });
+let largura = 0;
+new ResizeObserver(([e]) => {
+  if (Math.abs(e.contentRect.width - largura) > 1) { largura = e.contentRect.width; desenhar(); }
+}).observe(document.querySelector("main"));
+</script>
+</body>
+</html>

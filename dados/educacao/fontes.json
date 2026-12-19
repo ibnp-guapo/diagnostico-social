@@ -1,255 +1,392 @@
 {
   "fonte": "INEP",
   "data_da_consulta": "2026-12-19",
-  "registros": 20816,
+  "registros": 24464,
   "arquivos": [
     {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2012/distorcao_idade_serie/tdi_municipios_2012.zip",
-      "registros": 170
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2012/taxas_rendimento/tx_rendimento_municipios_2012.zip",
-      "registros": 540
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2012/distorcao_idade_serie/tdi_escolas_2012.zip",
-      "registros": 187
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2012/taxas_rendimento/tx_rendimento_escolas_2012.zip",
-      "registros": 540
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2013/distorcao_idade_serie/tdi_municipios_2013.zip",
-      "registros": 170
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2013/taxa_rendimento/tx_rendimento_municipios_2013.zip",
-      "registros": 540
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2013/distorcao_idade_serie/tdi_escolas_2013.zip",
-      "registros": 204
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2013/taxa_rendimento/tx_rendimento_escolas_2013.zip",
-      "registros": 540
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2014/distorcao_idade_serie/tdi_municipios_2014.zip",
-      "registros": 170
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2014/taxa_rendimento/tx_rendimento_municipios_2014.zip",
-      "registros": 540
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2014/distorcao_idade_serie/tdi_escolas_2014.zip",
-      "registros": 204
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2014/taxa_rendimento/tx_rendimento_escolas_2014.zip",
-      "registros": 540
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2015/distorcao_idade_serie/tdi_municipios_2015.zip",
-      "registros": 136
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2015/taxa_rendimento/tx_rendimento_municipios_2015.zip",
-      "registros": 432
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2015/distorcao_idade_serie/tdi_escolas_2015.zip",
-      "registros": 187
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2015/taxa_rendimento/tx_rendimento_escolas_2015.zip",
-      "registros": 486
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2016/TDI_2016_MUNICIPIOS.zip",
-      "registros": 136
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2016/TAXA_REND_2016_MUNICIPIOS.zip",
-      "registros": 432
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2016/TDI_2016_ESCOLAS.zip",
-      "registros": 153
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2016/TAXA_REND_2016_ESCOLAS.zip",
-      "registros": 486
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2017/TDI_2017_MUNICIPIOS.zip",
-      "registros": 136
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2017/TAXA_REND_2017_MUNICIPIOS.zip",
-      "registros": 432
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2017/TDI_2017_ESCOLAS.zip",
-      "registros": 153
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2017/TAXA_REND_2017_ESCOLAS.zip",
-      "registros": 486
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2018/TDI_2018_MUNICIPIOS.zip",
-      "registros": 170
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2018/TX_REND_MUNICIPIOS_2018.zip",
-      "registros": 540
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2018/TDI_2018_ESCOLAS.zip",
-      "registros": 170
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2018/TX_REND_ESCOLAS_2018.zip",
-      "registros": 540
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2019/TDI_2019_MUNICIPIOS.zip",
-      "registros": 170
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2019/tx_rend_municipios_2019.zip",
-      "registros": 540
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2019/TDI_2019_ESCOLAS.zip",
-      "registros": 170
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2019/tx_rend_escolas_2019.zip",
-      "registros": 540
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2020/TDI_2020_MUNICIPIOS.zip",
-      "registros": 170
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2020/tx_rend_municipios_2020.zip",
-      "registros": 540
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2020/TDI_2020_ESCOLAS.zip",
-      "registros": 187
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2020/tx_rend_escolas_2020.zip",
-      "registros": 594
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2021/TDI_2021_MUNICIPIOS.zip",
-      "registros": 170
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2021/tx_rend_municipios_2021.zip",
-      "registros": 540
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2021/TDI_2021_ESCOLAS.zip",
-      "registros": 187
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2021/tx_rend_escolas_2021.zip",
-      "registros": 594
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2022/TDI_2022_MUNICIPIOS.zip",
-      "registros": 170
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2022/tx_rend_municipios_2022.zip",
-      "registros": 540
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2022/TDI_2022_ESCOLAS.zip",
-      "registros": 187
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2022/tx_rend_escolas_2022.zip",
-      "registros": 594
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2023/TDI_2023_MUNICIPIOS.zip",
-      "registros": 170
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2023/tx_rend_municipios_2023.zip",
-      "registros": 540
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2023/TDI_2023_ESCOLAS.zip",
-      "registros": 187
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2023/tx_rend_escolas_2023.zip",
-      "registros": 594
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2024/TDI_2024_MUNICIPIOS.zip",
-      "registros": 170
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2024/tx_rend_municipios_2024.zip",
-      "registros": 540
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2024/TDI_2024_ESCOLAS.zip",
-      "registros": 187
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2024/tx_rend_escolas_2024.zip",
-      "registros": 594
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2025/TDI_2025_MUNICIPIOS.zip",
-      "registros": 136
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2025/tx_rend_municipios_2025.zip",
-      "registros": 432
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2025/TDI_2025_ESCOLAS.zip",
-      "registros": 187
-    },
-    {
-      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2025/tx_rend_escolas_2025.zip",
-      "registros": 594
-    },
-    {
-      "url": "https://download.inep.gov.br/ideb/resultados/divulgacao_anos_iniciais_municipios_2025.zip",
-      "registros": 156
-    },
-    {
-      "url": "https://download.inep.gov.br/ideb/resultados/divulgacao_anos_iniciais_escolas_2025.zip",
-      "registros": 520
-    },
-    {
-      "url": "https://download.inep.gov.br/ideb/resultados/divulgacao_anos_finais_municipios_2025.zip",
-      "registros": 104
-    },
-    {
+      "data_da_consulta": "2026-12-19",
       "url": "https://download.inep.gov.br/ideb/resultados/divulgacao_anos_finais_escolas_2025.zip",
       "registros": 260
     },
     {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/ideb/resultados/divulgacao_anos_finais_municipios_2025.zip",
+      "registros": 104
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/ideb/resultados/divulgacao_anos_iniciais_escolas_2025.zip",
+      "registros": 520
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/ideb/resultados/divulgacao_anos_iniciais_municipios_2025.zip",
+      "registros": 156
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/ideb/resultados/divulgacao_ensino_medio_escolas_2025.zip",
+      "registros": 88
+    },
+    {
+      "data_da_consulta": "2026-12-19",
       "url": "https://download.inep.gov.br/ideb/resultados/divulgacao_ensino_medio_municipios_2025.zip",
       "registros": 44
     },
     {
-      "url": "https://download.inep.gov.br/ideb/resultados/divulgacao_ensino_medio_escolas_2025.zip",
-      "registros": 88
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2012/distorcao_idade_serie/tdi_escolas_2012.zip",
+      "registros": 187
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2012/distorcao_idade_serie/tdi_municipios_2012.zip",
+      "registros": 170
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2012/taxas_rendimento/tx_rendimento_escolas_2012.zip",
+      "registros": 540
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2012/taxas_rendimento/tx_rendimento_municipios_2012.zip",
+      "registros": 540
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2013/distorcao_idade_serie/tdi_escolas_2013.zip",
+      "registros": 204
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2013/distorcao_idade_serie/tdi_municipios_2013.zip",
+      "registros": 170
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2013/taxa_rendimento/tx_rendimento_escolas_2013.zip",
+      "registros": 540
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2013/taxa_rendimento/tx_rendimento_municipios_2013.zip",
+      "registros": 540
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2014/distorcao_idade_serie/tdi_escolas_2014.zip",
+      "registros": 204
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2014/distorcao_idade_serie/tdi_municipios_2014.zip",
+      "registros": 170
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2014/taxa_rendimento/tx_rendimento_escolas_2014.zip",
+      "registros": 540
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2014/taxa_rendimento/tx_rendimento_municipios_2014.zip",
+      "registros": 540
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2015/distorcao_idade_serie/tdi_escolas_2015.zip",
+      "registros": 187
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2015/distorcao_idade_serie/tdi_municipios_2015.zip",
+      "registros": 136
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2015/taxa_rendimento/tx_rendimento_escolas_2015.zip",
+      "registros": 486
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2015/taxa_rendimento/tx_rendimento_municipios_2015.zip",
+      "registros": 432
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2016/TAXA_REND_2016_ESCOLAS.zip",
+      "registros": 486
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2016/TAXA_REND_2016_MUNICIPIOS.zip",
+      "registros": 432
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2016/TDI_2016_ESCOLAS.zip",
+      "registros": 153
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2016/TDI_2016_MUNICIPIOS.zip",
+      "registros": 136
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2017/TAXA_REND_2017_ESCOLAS.zip",
+      "registros": 486
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2017/TAXA_REND_2017_MUNICIPIOS.zip",
+      "registros": 432
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2017/TDI_2017_ESCOLAS.zip",
+      "registros": 153
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2017/TDI_2017_MUNICIPIOS.zip",
+      "registros": 136
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2018/TDI_2018_ESCOLAS.zip",
+      "registros": 170
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2018/TDI_2018_MUNICIPIOS.zip",
+      "registros": 170
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2018/TX_REND_ESCOLAS_2018.zip",
+      "registros": 540
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2018/TX_REND_MUNICIPIOS_2018.zip",
+      "registros": 540
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2019/TDI_2019_ESCOLAS.zip",
+      "registros": 170
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2019/TDI_2019_MUNICIPIOS.zip",
+      "registros": 170
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2019/tx_rend_escolas_2019.zip",
+      "registros": 540
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2019/tx_rend_municipios_2019.zip",
+      "registros": 540
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2020/TDI_2020_ESCOLAS.zip",
+      "registros": 187
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2020/TDI_2020_MUNICIPIOS.zip",
+      "registros": 170
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2020/tx_rend_escolas_2020.zip",
+      "registros": 594
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2020/tx_rend_municipios_2020.zip",
+      "registros": 540
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2021/TDI_2021_ESCOLAS.zip",
+      "registros": 187
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2021/TDI_2021_MUNICIPIOS.zip",
+      "registros": 170
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2021/tx_rend_escolas_2021.zip",
+      "registros": 594
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2021/tx_rend_municipios_2021.zip",
+      "registros": 540
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2022/TDI_2022_ESCOLAS.zip",
+      "registros": 187
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2022/TDI_2022_MUNICIPIOS.zip",
+      "registros": 170
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2022/tx_rend_escolas_2022.zip",
+      "registros": 594
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2022/tx_rend_municipios_2022.zip",
+      "registros": 540
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2023/TDI_2023_ESCOLAS.zip",
+      "registros": 187
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2023/TDI_2023_MUNICIPIOS.zip",
+      "registros": 170
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2023/tx_rend_escolas_2023.zip",
+      "registros": 594
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2023/tx_rend_municipios_2023.zip",
+      "registros": 540
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2024/TDI_2024_ESCOLAS.zip",
+      "registros": 187
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2024/TDI_2024_MUNICIPIOS.zip",
+      "registros": 170
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2024/tx_rend_escolas_2024.zip",
+      "registros": 594
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2024/tx_rend_municipios_2024.zip",
+      "registros": 540
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2025/TDI_2025_ESCOLAS.zip",
+      "registros": 187
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2025/TDI_2025_MUNICIPIOS.zip",
+      "registros": 136
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2025/tx_rend_escolas_2025.zip",
+      "registros": 594
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/2025/tx_rend_municipios_2025.zip",
+      "registros": 432
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/taxa_transicao/tx_transicao_municipios_2007_2008.zip",
+      "registros": 256
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/taxa_transicao/tx_transicao_municipios_2008_2009.zip",
+      "registros": 256
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/taxa_transicao/tx_transicao_municipios_2009_2010.zip",
+      "registros": 256
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/taxa_transicao/tx_transicao_municipios_2010_2011.zip",
+      "registros": 256
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/taxa_transicao/tx_transicao_municipios_2011_2012.zip",
+      "registros": 256
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/taxa_transicao/tx_transicao_municipios_2012_2013.zip",
+      "registros": 256
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/taxa_transicao/tx_transicao_municipios_2013_2014.zip",
+      "registros": 256
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/taxa_transicao/tx_transicao_municipios_2014_2015.zip",
+      "registros": 256
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/taxa_transicao/tx_transicao_municipios_2015_2016.zip",
+      "registros": 192
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/taxa_transicao/tx_transicao_municipios_2016_2017.zip",
+      "registros": 192
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/taxa_transicao/tx_transicao_municipios_2017_2018.zip",
+      "registros": 192
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/taxa_transicao/tx_transicao_municipios_2018_2019.zip",
+      "registros": 256
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/taxa_transicao/tx_transicao_municipios_2019_2020.zip",
+      "registros": 256
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/taxa_transicao/tx_transicao_municipios_2020_2021.zip",
+      "registros": 256
+    },
+    {
+      "data_da_consulta": "2026-12-19",
+      "url": "https://download.inep.gov.br/informacoes_estatisticas/indicadores_educacionais/taxa_transicao/tx_transicao_municipios_2021_2022.zip",
+      "registros": 256
     }
   ]
 }
