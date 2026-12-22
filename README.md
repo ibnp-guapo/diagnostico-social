@@ -43,6 +43,20 @@ O GitHub Actions, em `.github/workflows/testes.yml`, roda o linter e os testes c
 
 ---
 
+## 🗄️ Schema de métricas territoriais e banco de dados (SQLite / PostgreSQL)
+
+Modelagem relacional padronizada (`banco/SCHEMA.md`) que unifica as quatro dimensões (**Demografia**, **Educação**, **Cultura** e **Profissão**) em uma tabela fato com chave única de série histórica (`codigo_ibge`, `bairro`, `ano`, `mes`, `dimensao`, `metrica`, `segmento`), integridade referencial (`territorios` e `fontes_dados`) e migrations versionadas para **SQLite** e **PostgreSQL** (`banco/migrations/{sqlite,postgres}/001_schema_inicial.sql`):
+
+```bash
+python scripts/consolidar_metricas.py                                        # gera dados/metricas_territoriais.csv + dados/diagnostico_social.sqlite
+python scripts/consolidar_metricas.py --sem-sqlite                           # gera apenas o CSV consolidado
+python -m unittest tests/test_metricas_territoriais.py -v                    # valida schema, migrations, UNIQUE/FK/CHECK e consolidação
+```
+
+O arquivo textual consolidado fica versionado em `dados/metricas_territoriais.csv`; o banco binário `dados/diagnostico_social.sqlite` é ignorado no git e recriado de forma determinística e idempotente em menos de 1 segundo com as views analíticas `vw_metricas_bairro_recente` e `vw_series_municipais`.
+
+---
+
 ## 🏘️ Dados demográficos e socioeconômicos (APIs do IBGE)
 
 Conector de ingestão oficial das APIs do IBGE (Localidades + SIDRA Censo Demográfico 2022) para Guapó - GO (`5209200`), consolidando população, densidade demográfica, pirâmide etária (`0-14`, `15-29`, `30-59`, `60+` e 21 faixas quinquenais por sexo), renda domiciliar per capita média/mediana e indicadores de vulnerabilidade de renda e saneamento domiciliar:
