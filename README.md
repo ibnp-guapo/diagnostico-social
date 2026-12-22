@@ -163,6 +163,25 @@ Abra `painel/terceiro_setor.html` no navegador. Qualquer novo CNPJ vindo da Rece
 
 ---
 
+## 💼 Empregos formais (Novo CAGED e RAIS)
+
+Séries mensais de admissões, desligamentos e saldo formal do **Novo CAGED** (Série com Ajustes `MOV + FOR - EXC`, de 2024-01 a 2026-10) e estoque anual de vínculos ativos em 31/12 da **RAIS Vínculos** (2024 e 2025) para Guapó - GO (`5209200` / código MTE `520920`), extraídos diretamente do FTP oficial do MTE (`ftp.mtps.gov.br`):
+
+```bash
+python scripts/baixar_profissao.py                                    # carga padrão: Novo CAGED 2024–2026 + RAIS 2024–2025
+python scripts/baixar_profissao.py --anos 2025 2026 --sem-rais --saida teste
+python -m unittest discover -s tests -v                               # validação de schema e consistência temporal sem rede
+```
+
+Saídas agregadas em `dados/profissao/` (sem registros individuais de trabalhadores):
+
+- `caged_mensal_setor.csv` — admissões, desligamentos, saldo e salários médios por mês e grande setor (Agropecuária, Indústria, Construção, Comércio e Serviços).
+- `caged_detalhamento.csv` — detalhamento anual por grande setor nas dimensões `cbo`, `faixa_salarial` (em salários mínimos do ano), `grau_instrucao` e `faixa_etaria`.
+- `rais_estoque.csv` — estoque de vínculos ativos em 31/12 e remuneração média nominal/em salários mínimos por grande setor e pelas mesmas quatro dimensões.
+- `dicionario_cbo.csv` e `fontes_profissao.json` — títulos oficiais da CBO 2002 que ocorrem em Guapó e metadados da consulta.
+
+---
+
 ## 📌 Épicos no GitHub
 
 - [#1 - [Epic] Monitor de Educação & Infância](https://github.com/ibnp-guapo/diagnostico-social/issues/1)

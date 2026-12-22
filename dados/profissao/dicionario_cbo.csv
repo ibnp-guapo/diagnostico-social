@@ -1,0 +1,319 @@
+﻿codigo_cbo,titulo_cbo
+111220,Secretario - Executivo
+123105,Diretor Administrativo
+123115,Diretor Financeiro
+123205,Diretor de Recursos Humanos
+141115,Gerente de Producao e Operacoes Agropecuarias
+141205,Gerente de Producao e Operacoes
+141305,Gerente de Producao e Operacoes da Construcao Civil e Obras Publicas
+141405,Comerciante Atacadista
+141410,Comerciante Varejista
+141415,Gerente de Loja e Supermercado
+141605,Gerente de Operacoes de Transportes
+141615,Gerente de Logistica (Armazenagem e Distribuicao)
+141710,Gerente de Agencia
+142105,Gerente Administrativo
+142115,Gerente Financeiro
+142210,Gerente de Departamento Pessoal
+142305,Gerente Comercial
+142310,Gerente de Comunicacao
+142320,Gerente de Vendas
+142330,Analista de Negocios (A)
+142355,Analista De E-Commerce
+142405,Gerente de Compras
+142415,Gerente de Almoxarifado
+142505,Gerente de Rede
+212305,Administrador de Banco de Dados
+214010,Tecnólogo em Meio Ambiente
+214715,Engenheiro de Minas (Lavra a Ceu Aberto)
+221205,Biomédico
+223208,Cirurgiao Dentista - Clinico Geral
+223310,Zootecnista
+223405,Farmaceutico
+223505,Enfermeiro
+223810,Fonoaudiologo
+224105,Avaliador Fisico
+224120,Preparador Fisico
+224125,Tecnico de Desporto Individual e Coletivo (Exceto Futebol)
+224135,Treinador Profissional de Futebol
+224140,Profissional De Educação Física Na Saúde
+225125,Médico Clínico
+231110,Professor de Nivel Superior na Educacao Infantil (Zero a Tres Anos)
+231205,Professor da Educacao de Jovens e Adultos do Ensino Fundamental (Primeira a Quarta Serie)
+231315,Professor de Educacao Fisica do Ensino Fundamental
+233225,Professor Instrutor de Ensino e Aprendizagem em Servicos
+234616,Professor de Lingua Inglesa
+239220,Professor de Alunos com Deficiencia Multipla
+239405,Coordenador Pedagogico
+239430,Supervisor de Ensino
+241005,Advogado
+241225,Procurador do Municipio
+241310,Oficial do Registro Civil de Pessoas Juridicas
+251215,Economista Financeiro
+251510,Psicologo Clinico
+251530,Psicologo Social
+251605,Assistente Social
+252105,Administrador
+252210,Contador
+252305,Secretaria Executiva
+252320,Tecnólogo em Secretariado Escolar
+252405,Analista de Recursos Humanos
+252545,Analista Financeiro (Instituicoes Financeiras)
+253115,Agente Publicitario
+253215,Gerente de Contas - Pessoa Fisica e Juridica
+253405,Analista De Mídias Sociais
+254405,Fiscal de Tributos Estadual
+254410,Fiscal de Tributos Municipal
+262410,Desenhista Industrial Grafico (Designer Grafico)
+262425,Desenhista Industrial de Produto de Moda (Designer de Moda)
+300305,Tecnico em Eletromecanica
+301105,Tecnico de Laboratorio Industrial
+311505,Tecnico de Controle de Meio Ambiente
+313105,Eletrotecnico
+313115,"Eletrotenico na Fabricacao, Montagem e Instalacao de Maquinas e Equipamentos"
+313120,Tecnico de Manutencao Eletrica
+313125,Tecnico de Manutencao Eletrica de Maquina
+313130,Tecnico Eletricista
+313220,Tecnico em Manutencao de Equipamentos de Informatica
+313310,Tecnico de Rede (Telecomunicacoes)
+313415,"Encarregado de Manutencao de Instrumentos de Controle, Medicao e Similares"
+314410,Tecnico em Manutencao de Maquinas
+316305,Tecnico de Mineracao
+317110,Programador de Sistemas de Informacao
+317210,Tecnico de Apoio ao Usuario de Informatica (Helpdesk)
+318405,Desenhista Tecnico (Artes Graficas)
+318420,Desenhista Tecnico (Industria Textil)
+318810,Modelista de Roupas
+321105,Tecnico Agricola
+322120,Massoterapeuta
+322130,Esteticista
+322205,Tecnico de Enfermagem
+322230,Auxiliar de Enfermagem
+322405,Tecnico em Saude Bucal
+322415,Auxiliar em Saude Bucal
+324205,Tecnico em Patologia Clinica
+331110,Auxiliar de Desenvolvimento Infantil
+333105,Instrutor de Auto-Escola
+333110,Instrutor de Cursos Livres
+342110,Operador de Transporte Multimodal
+351405,Escrevente
+351415,Escrivao Extra - Judicial
+351430,Auxiliar de Servicos Juridicos
+351505,Tecnico em Secretariado
+351510,Taquigrafo
+351605,Tecnico em Seguranca no Trabalho
+352205,Agente de Defesa Ambiental
+353235,Chefe de Servicos Bancarios
+354120,Agente de Vendas de Servicos
+354125,Assistente de Vendas
+354205,Comprador
+354505,Corretor de Seguros
+371105,Auxiliar de Biblioteca
+377110,Atleta Profissional de Futebol
+391105,Cronoanalista
+391125,Tecnico de Planejamento de Producao
+391130,Tecnico de Planejamento e Programacao da Manutencao
+391205,Inspetor de Qualidade
+391210,Tecnico de Garantia da Qualidade
+391215,Operador de Inspecao de Qualidade
+410105,Supervisor Administrativo
+410225,Supervisor de Credito e Cobranca
+410235,Supervisor de Tesouraria
+410240,Supervisor de Logistica
+411005,"Auxiliar de Escritorio, em Geral"
+411010,Assistente Administrativo
+411025,Auxiliar de Cartorio
+411030,Auxiliar de Pessoal
+412205,Continuo
+413110,Auxiliar de Contabilidade
+413210,Caixa de Banco
+413225,Escriturario de Banco
+414105,Almoxarife
+414110,Armazenista
+414115,Balanceiro
+414120,Conferente Mercadoria (Exceto Carga e Descarga)
+414125,Estoquista
+414135,Expedidor de Mercadorias
+414205,Apontador de Mao-De-Obra
+414210,Apontador de Producao
+414215,Conferente de Carga e Descarga
+415205,Carteiro
+415215,Entregador de Publicacoes
+420105,Supervisor de Caixas e Bilheteiros (Exceto Caixa de Banco)
+421105,Atendente Comercial (Agencia Postal)
+421125,Operador de Caixa
+421305,Cobrador Externo
+422105,"Recepcionista, em Geral"
+422205,Telefonista
+512105,Empregado Domestico nos Servicos Gerais
+512115,Empregado Domestico Faxineiro
+513205,Cozinheiro Geral
+513315,Camareiro de Hotel
+513325,Guarda-Roupeira de Cinema
+513405,Garcom
+513415,Cumim
+513420,Barman
+513425,Copeiro
+513435,Atendente de Lanchonete
+513505,Auxiliar nos Serviços de Alimentação
+513605,Churrasqueiro
+514120,Zelador de Edificio
+514215,Varredor de Rua
+514225,Trabalhador de Servicos de Limpeza e Conservacao de Areas Publicas
+514230,Coletor de Resíduos Sólidos de Serviços de Saúde
+514310,Auxiliar de Manutenção Predial
+514320,Faxineiro (Desativado em 2010)
+514325,Trabalhador da Manutenção de Edificações
+515105,Agente Comunitario de Saude
+515210,Auxiliar de Farmacia de Manipulacao
+515215,Auxiliar de Laboratorio de Analises Clinicas
+515225,Auxiliar de Producao Farmaceutica
+515305,Educador Social
+516220,Cuidador em Saúde
+516345,Auxiliar de Lavanderia
+516505,Agente Funerario
+517215,Guarda-Civil Municipal
+517220,Agente de Transito
+517330,Vigilante
+517410,Porteiro de Edificios
+517420,Vigia
+519110,Motociclista no Transporte de Documentos e Pequenos Volumes
+519115,Mototaxista
+520105,Supervisor de Vendas de Servicos
+520110,Supervisor de Vendas Comercial
+521105,Vendedor em Comercio Atacadista
+521110,Vendedor de Comercio Varejista
+521125,Repositor de Mercadorias
+521130,Atendente de Farmacia - Balconista
+521135,Frentista
+521140,Atendente de Lojas e Mercados
+524105,Vendedor em Domicilio
+524305,Vendedor Ambulante
+611005,"Produtor Agropecuario, em Geral"
+612005,Produtor Agricola Polivalente
+613115,Criador de Bovinos (Leite)
+620110,Supervisor de Exploracao Agropecuaria
+620115,Supervisor de Exploracao Pecuaria
+621005,Trabalhador Agropecuario em Geral
+622005,Caseiro (Agricultura)
+622010,Jardineiro
+622020,Trabalhador Volante da Agricultura
+622310,Trabalhador na Olericultura (Legumes)
+622730,Trabalhador na Cultura de Soja
+623015,Trabalhador de Pecuaria Polivalente
+623020,Tratador de Animais
+623105,Trabalhador da Pecuaria (Asininos e Muares)
+623110,Trabalhador da Pecuaria (Bovinos Corte)
+623115,Trabalhador da Pecuaria (Bovinos Leite)
+641010,Operador de Maquinas de Beneficiamento de Produtos Agricolas
+641015,Tratorista Agricola
+710105,Supervisor de Apoio Operacional na Mineracao
+710115,Supervisor de Perfuracao e Desmonte
+710205,Mestre (Construcao Civil)
+710215,Inspetor de Terraplenagem
+711205,Operador de Caminhao (Minas e Pedreiras)
+711210,Operador de Carregadeira
+711215,Operador de Maquina Cortadora (Minas e Pedreiras)
+711225,Operador de Maquina Perfuradora (Minas e Pedreiras)
+711230,Operador de Maquina Perfuratriz
+712120,Operador de Britador de Mandibulas
+715115,Operador de Escavadeira
+715125,Operador de Maquinas de Construcao Civil e Mineracao
+715135,Operador de Pa Carregadeira
+715145,Operador de Trator de Lamina
+715210,Pedreiro
+715230,Pedreiro de Edificacoes
+715305,Armador de Estrutura de Concreto
+715315,Armador de Estrutura de Concreto Armado
+715415,Operador de Central de Concreto
+715505,Carpinteiro
+715525,Carpinteiro de Obras
+715615,Eletricista de Instalacoes
+716305,Vidraceiro
+716510,Ladrilheiro
+716610,Pintor de Obras
+717020,Servente de Obras
+721215,Operador de Maquinas-Ferramenta Convencionais
+721415,Operador de Mandriladora com Comando Numerico
+723320,Pintor de Veiculos (Fabricacao)
+724110,Encanador
+724205,Montador de Estruturas Metalicas
+724220,Preparador de Estruturas Metalicas
+724315,Soldador
+724440,Serralheiro
+724510,Operador de Maquina de Dobrar Chapas
+730105,Supervisor de Montagem e Instalacao Eletroeletronica
+731125,Montador de Equipamentos Eletricos (Centrais Eletricas)
+731135,Montador de Equipamentos Eletricos
+731320,Instalador-Reparador de Linhas e Aparelhos de Telecomunicacoes
+731325,Instalador-Reparador de Redes e Cabos Telefonicos
+752210,Cortador de Vidro
+760310,Encarregado de Costura na Confeccao do Vestuario
+762345,Vaqueador de Couros e Peles
+763105,Auxiliar de Corte (Preparacao da Confeccao de Roupas)
+763125,Ajudante de Confecção
+763210,Costureiro na Confeccao em Serie
+763215,"Costureiro, a Maquina na Confeccao em Serie"
+763315,Marcador de Pecas Confeccionadas para Bordar
+763320,Operador de Maquina de Costura de Acabamento
+766315,Operador de Acabamento (Industria Grafica)
+771105,Marceneiro
+774105,Montador de Moveis e Artefatos de Madeira
+782140,Operador de Talha Eletrica
+782205,Guincheiro (Construcao Civil)
+782220,Operador de Empilhadeira
+782305,Motorista de Carro de Passeio
+782310,Motorista de Furgao ou Veiculo Similar
+782410,Motorista de Onibus Urbano
+782510,Motorista de Caminhao (Rotas Regionais e Internacionais)
+782515,Motorista Operacional de Guincho
+782810,Tropeiro
+783105,Agente de Patio
+783215,Carregador (Veiculos de Transportes Terrestres)
+783225,Ajudante de Motorista
+784105,"Embalador, a Mao"
+784110,"Embalador, a Maquina"
+784115,Operador de Maquina de Etiquetar
+784205,Alimentador de Linha de Producao
+811630,Operador de Painel de Controle
+820205,"Supervisor de Fabricacao de Produtos Ceramicos, Porcelanatos e Afins"
+821205,Forneiro e Operador (Alto-Forno)
+823315,Forneiro (Materiais de Construcao)
+823325,Trabalhador da Elaboracao de Pre-Fabricados (Concreto Armado)
+828105,Oleiro (Fabricacao de Telhas)
+828110,Oleiro (Fabricacao de Tijolos)
+840105,Supervisor de Producao da Industria Alimenticia
+841408,Cozinhador (Conservacao de Alimentos)
+841420,Cozinhador de Frutas e Legumes
+841468,Preparador de Racoes
+848110,Salgador de Alimentos
+848210,Queijeiro na Fabricacao de Laticinio
+848305,Padeiro
+848310,Confeiteiro
+848510,Acougueiro
+848515,Desossador
+848520,Magarefe
+848525,Retalhador de Carne
+862120,Operador de Caldeira
+862150,"Operador de Maquinas Fixas, em Geral"
+862305,Operador de Estacao de Tratamento de Agua e Efluentes
+910105,Encarregado de Manutencao Mecanica de Sistemas Operacionais
+910130,Supervisor de Manutencao de Maquinas Operatrizes e de Usinagem
+910205,Supervisor da Manutencao e Reparacao de Veiculos Leves
+911105,Mecanico de Manutencao de Bomba Injetora (Exceto de Veiculos Automotores)
+911305,"Mecanico de Manutencao de Maquinas, em Geral"
+913110,Mecanico de Manutencao de Equipamento de Mineracao
+913120,Mecanico de Manutencao de Maquinas de Construcao e Terraplenagem
+914405,"Mecanico de Manutencao de Automoveis, Motocicletas e Veiculos Similares"
+914415,Mecanico de Manutencao de Motocicletas
+914425,Mecanico de Veiculos Automotores a Diesel (Exceto Tratores)
+919110,Lubrificador de Veiculos Automotores (Exceto Embarcacoes)
+919205,"Mecanico de Manutencao de Maquinas Cortadoras de Grama, Rocadeiras, Motosserras e Similares"
+951105,Eletricista de Manutencao Eletroeletronica
+951305,Instalador de Sistemas Eletroeletronicos de Seguranca
+953115,"Eletricista de Instalacoes (Veiculos Automotores e Maquinas Operatrizes, Exceto Aeronaves e Embarcacoes)"
+992115,Borracheiro
+992205,Encarregado Geral de Operacoes de Conservacao de Vias Permanentes (Exceto Trilhos)
+992220,Pedreiro de Conservacao de Vias Permanentes (Exceto Trilhos)
+992225,Auxiliar Geral de Conservacao de Vias Permanentes (Exceto Trilhos)
+999999,Não Identificado
