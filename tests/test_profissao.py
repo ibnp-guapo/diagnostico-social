@@ -192,7 +192,7 @@ class TransformacaoCagedERais(unittest.TestCase):
             linha_rais(),
             linha_rais(Idade="{ñ class}", **{"Escolaridade após 2005": "-1", "Vl Remun Média Nom": "0,00", "Vl Remun Média (SM)": "0,00"}),
         ]
-        vinculos = [v for l in linhas if (v := prof.interpretar_vinculo_rais(l, 2025))]
+        vinculos = [v for linha in linhas if (v := prof.interpretar_vinculo_rais(linha, 2025))]
         self.assertEqual(len(vinculos), 2)
 
         estoque = prof.agregar_rais(vinculos, cbo)

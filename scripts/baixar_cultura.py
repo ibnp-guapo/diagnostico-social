@@ -907,7 +907,7 @@ def _aplicar_vistorias_local(saida):
         validar_geojson_equipamentos(eq_geo, mun_geo)
         + validar_cobertura_bairros(cob_geo, eq_geo)
         + validar_consistencia_csv_geojson_cultura(
-            [dict(zip(COLUNAS_EQUIPAMENTOS, l)) for l in linhas_csv], eq_geo
+            [dict(zip(COLUNAS_EQUIPAMENTOS, linha)) for linha in linhas_csv], eq_geo
         )
     )
     if problemas:
@@ -1011,7 +1011,7 @@ def main():
         + validar_cobertura_bairros(cobertura_geo, eq_geo)
         + validar_vistorias(vistorias_doc, ids)
         + validar_consistencia_csv_geojson_cultura(
-            [dict(zip(COLUNAS_EQUIPAMENTOS, l)) for l in linhas_csv], eq_geo
+            [dict(zip(COLUNAS_EQUIPAMENTOS, linha)) for linha in linhas_csv], eq_geo
         )
     )
     if problemas:

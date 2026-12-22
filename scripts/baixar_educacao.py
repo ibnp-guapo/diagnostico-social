@@ -202,7 +202,7 @@ def interpretar_taxas(fonte, cabecalho, linhas):
     nome, etapas, blocos = TAXAS[fonte["indicador"]]
     indice, inicios = achar_etapas(cabecalho, len(blocos), etapas)
     for (metrica, trecho), coluna in zip(blocos, inicios):
-        titulo = simplificar(" ".join(l.get(coluna, "") for l in cabecalho[: indice + 1]))
+        titulo = simplificar(" ".join(linha.get(coluna, "") for linha in cabecalho[: indice + 1]))
         if trecho not in titulo:
             raise RuntimeError(f"bloco de {metrica} fora do esperado: {titulo!r}")
     periodo = str(fonte["ano"])
@@ -242,12 +242,12 @@ IDEB_COLUNAS = {
 
 def interpretar_ideb(fonte, cabecalho, linhas):
     """Série histórica do IDEB: um grupo de colunas por edição."""
-    indice = next((i for i, l in enumerate(cabecalho) if "CO_MUNICIPIO" in l.values()), None)
+    indice = next((i for i, linha in enumerate(cabecalho) if "CO_MUNICIPIO" in linha.values()), None)
     if indice is None:
         raise RuntimeError("linha de códigos do IDEB não encontrada")
     codigos = {texto: coluna for coluna, texto in cabecalho[indice].items()}
-    grupos = next((l for l in cabecalho[:indice]
-                   if any("saeb" in simplificar(t) for t in l.values()) and len(l) > 5), {})
+    grupos = next((linha for linha in cabecalho[:indice]
+                   if any("saeb" in simplificar(t) for t in linha.values()) and len(linha) > 5), {})
 
     colunas = []
     for codigo, coluna in codigos.items():
@@ -257,7 +257,7 @@ def interpretar_ideb(fonte, cabecalho, linhas):
         metrica, trecho = IDEB_COLUNAS[achado.group(1)]
         # confere com o título visível; os anos podem ter nota colada ("20212")
         titulo = simplificar(grupos[max(c for c in grupos if c <= coluna)])
-        visivel = " ".join(l.get(coluna, "") for l in cabecalho[:indice])
+        visivel = " ".join(linha.get(coluna, "") for linha in cabecalho[:indice])
         ano = achado.group(2)
         if trecho not in titulo or ano not in f"{titulo} {visivel}":
             raise RuntimeError(f"{codigo} não corresponde ao título {titulo!r}")

@@ -11,13 +11,10 @@ RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "scripts"))
 
 import baixar_escolas as esc  # noqa: E402
-from curadoria_escolas import CURADORIA_ESCOLAS, normalizar_bairro  # noqa: E402
+from curadoria_escolas import normalizar_bairro  # noqa: E402
 from schema_escolas import (  # noqa: E402
-    BBOX_GUAPO,
-    CAMPOS_INFRA,
     COLUNAS_ESCOLAS,
     DEPENDENCIAS_PUBLICAS,
-    ETAPAS_ACEITAS,
     MUNICIPIO,
     distancia_haversine_km,
     envoltoria_convexa,

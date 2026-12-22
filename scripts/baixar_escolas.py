@@ -495,12 +495,16 @@ def baixar_censo_2025():
             fim = min(data_end - 1, hi + 1048576)
             fatia = _buscar_range(URL_CENSO_2025, f"{inicio}-{fim}", espera=120)
             linhas_txt = fatia.decode("latin-1", "replace").splitlines()[1:-1]
-            munis = sorted({l.split(";")[idx_muni] for l in linhas_txt if len(l.split(";")) > idx_muni})
+            munis = sorted({
+                linha.split(";")[idx_muni]
+                for linha in linhas_txt
+                if len(linha.split(";")) > idx_muni
+            })
             if munis and munis[0] < MUNICIPIO < munis[-1]:
                 return [
-                    dict(zip(colunas, l.split(";")))
-                    for l in linhas_txt
-                    if f";{MUNICIPIO};" in l
+                    dict(zip(colunas, linha.split(";")))
+                    for linha in linhas_txt
+                    if f";{MUNICIPIO};" in linha
                 ]
     except Exception:
         pass
@@ -1024,7 +1028,7 @@ def main():
         validar_geojson_escolas(escolas_geo, municipio_geo)
         + validar_geojson_bairros(bairros_geo, escolas_geo)
         + validar_consistencia_csv_geojson(
-            [dict(zip(COLUNAS_ESCOLAS, l)) for l in linhas_csv], escolas_geo
+            [dict(zip(COLUNAS_ESCOLAS, linha)) for linha in linhas_csv], escolas_geo
         )
     )
     if problemas:

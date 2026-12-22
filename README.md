@@ -4,6 +4,21 @@ Plataforma de inteligência territorial e diagnóstico social do município de *
 
 ---
 
+## Desenvolvimento local
+
+Requer Python 3.10+. Os scripts de dados usam só a biblioteca padrão. O linter e a cobertura são dependências de desenvolvimento:
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m ruff check scripts tests
+python -m coverage run -m unittest discover -s tests -v
+python -m coverage report
+```
+
+O GitHub Actions, em `.github/workflows/testes.yml`, roda o linter e os testes com cobertura a cada push e pull request. A cobertura mínima exigida é 65%. A conferência mensal das OSCs fica em `.github/workflows/conferir-oscs.yml`.
+
+---
+
 ## 🎯 Monitores do Projeto
 
 1. **Monitor de Educação & Infância**
