@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:">
+<meta name="description" content="Status de atualização, datas de extração das fontes oficiais e resiliência offline dos painéis do Diagnóstico Social de Guapó - GO.">
+<link rel="icon" href="data:image/png;base64,__ICONE__">
+<title>Status dos dados e resiliência offline — Guapó</title>
+<style>
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 400; src: url(data:font/woff2;base64,__FONTE_400__) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; src: url(data:font/woff2;base64,__FONTE_700__) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 800; src: url(data:font/woff2;base64,__FONTE_800__) format("woff2"); }
+:root {
+  color-scheme: light;
+  --plano: #fbf8f3; --superficie: #fff; --tinta: #111c2d; --tinta2: #56657a;
+  --grade: #ece6dc; --eixo: #c9c0b2; --areia: #f1d6a7;
+  --vermelho: #b61800; --ferrugem: #a83900; --verde: #2f6f5e; --ocre: #b7791f;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--plano); color: var(--tinta);
+  font: 16px/1.5 "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.largura { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+.topo { background: radial-gradient(circle at 100% 0, rgb(241 214 167 / .55), transparent 420px); }
+.topo header { padding-top: 24px; padding-bottom: 24px; }
+header p { margin: 12px 0 0; max-width: 68ch; color: var(--tinta2); }
+.marca-ibnp { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-bottom: 24px; line-height: 1.25; }
+.marca-ibnp img { width: 132px; height: auto; padding: 18px; background: #fff; border-radius: 24px;
+  box-shadow: 0 8px 24px rgb(17 28 45 / .08); }
+.marca-ibnp strong { display: block; font-size: 1.25rem; font-weight: 800; }
+.marca-ibnp span { color: var(--tinta2); }
+.nav-topo { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-left: auto; font-size: .88rem; }
+.rotulo { margin: 0 0 8px; color: var(--ferrugem); font-size: .8rem; font-weight: 700;
+  letter-spacing: .12em; text-transform: uppercase; }
+h1 { margin: 0; max-width: 22ch; font-size: clamp(1.9rem, 5.5vw, 3rem); font-weight: 800; line-height: 1.08; letter-spacing: -.02em; }
+h1 em { font-style: normal; color: var(--vermelho); }
+h2 { margin: 0 0 8px; font-size: 1.4rem; font-weight: 800; }
+section { margin: 36px 0; }
+a { color: var(--vermelho); }
+.aviso-extracao { margin-top: 18px; padding: 12px 16px; border-radius: 14px; background: #fff;
+  border: 1px solid var(--areia); border-left: 4px solid var(--verde); font-size: .9rem; color: var(--tinta); }
+.numeros { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); margin: 0; }
+.cartao { background: var(--superficie); border: 1px solid var(--grade); border-radius: 24px; padding: 20px; min-width: 0; }
+.numeros dt { font-size: .86rem; color: var(--tinta2); }
+.numeros dd { margin: 0; }
+.numeros .valor { font-size: 2rem; font-weight: 800; line-height: 1.25; }
+.nota { font-size: .86rem; color: var(--tinta2); margin: 6px 0 0; }
+.rolagem { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .88rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--grade); }
+th { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--tinta2); background: var(--plano); }
+.selo { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: .76rem; font-weight: 700; }
+.selo.atualizado { background: #e6f4ee; color: var(--verde); }
+.selo.atencao { background: #fef3dc; color: var(--ocre); }
+.selo.defasado { background: #fde8e5; color: var(--vermelho); }
+footer { border-top: 1px solid var(--grade); padding: 24px 0 48px; font-size: .88rem; color: var(--tinta2); }
+</style>
+</head>
+<body>
+<div class="topo"><header class="largura">
+  <div class="marca-ibnp">
+    <img src="data:image/png;base64,__LOGO__" width="__LOGO_L__" height="__LOGO_A__" alt="Logo da IBNP: Esta igreja ama você">
+    <div><strong>IBNP</strong><span>Guapó-GO</span></div>
+    <nav class="nav-topo" aria-label="Painéis">
+      <a href="index.html">Educação</a>
+      <a href="juventude.html">Juventude</a>
+      <a href="terceiro_setor.html">Terceiro setor</a>
+      <a href="economia.html">Economia e MEIs</a>
+      <a href="trabalho.html">Trabalho</a>
+    </nav>
+  </div>
+  <p class="rotulo">Fundação de dados &amp; resiliência offline</p>
+  <h1><em>Status das fontes</em> e cache offline</h1>
+  <p>Todos os painéis do Diagnóstico Social funcionam integralmente sem internet a partir de snapshots locais validados. Esta tela mostra a data oficial de extração de cada base governamental e a disponibilidade das camadas de fallback.</p>
+  <div class="aviso-extracao" id="banner-status" role="status"></div>
+</header></div>
+
+<main class="largura">
+  <section aria-labelledby="t-kpis">
+    <h2 id="t-kpis">Resumo da resiliência local</h2>
+    <dl class="numeros" id="kpis"></dl>
+  </section>
+
+  <section aria-labelledby="t-fontes">
+    <h2 id="t-fontes">Datas de extração por fonte oficial</h2>
+    <div class="cartao rolagem">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Fonte oficial</th>
+            <th scope="col">Dimensão</th>
+            <th scope="col">Data de extração</th>
+            <th scope="col">SLA (dias)</th>
+            <th scope="col">Situação</th>
+            <th scope="col">Painel</th>
+          </tr>
+        </thead>
+        <tbody id="tbody-fontes"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="largura">
+  <p>Camada de fallback local: SQLite snapshot → CSV consolidado (<code>dados/metricas_territoriais.csv</code>) → JSON snapshot (<code>dados/snapshot_offline.json</code>).</p>
+  <p>Igreja Batista Nacional da Paz, Guapó-GO · <a href="https://ibnpguapo.org.br/">ibnpguapo.org.br</a></p>
+</footer>
+
+<script type="application/json" id="dados">__DADOS__</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("dados").textContent);
+const $ = id => document.getElementById(id);
+const fmtData = iso => iso ? iso.split("-").reverse().join("/") : "N/D";
+const el = (tag, attrs = {}, ...filhos) => {
+  const no = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) if (v != null) no.setAttribute(k, v);
+  no.append(...filhos);
+  return no;
+};
+
+$("banner-status").textContent =
+  `Modo offline operacional · Última extração registrada em ${fmtData(D.ultima_extracao)} ` +
+  `(extração mais antiga: ${fmtData(D.extracao_mais_antiga)}).`;
+
+const disponiveis = (D.fontes || []).filter(f => f.disponivel_offline).length;
+const kpis = [
+  ["Última extração", fmtData(D.ultima_extracao), `Mais antiga: ${fmtData(D.extracao_mais_antiga)}`],
+  ["Fontes offline", `${disponiveis} / ${(D.fontes || []).length}`, "100% disponíveis sem internet"],
+  ["Métricas consolidadas", Number(D.total_metricas || 0).toLocaleString("pt-BR"), "Educação, Cultura, Profissão e Demografia"],
+  ["Fallback local", D.camadas_fallback && D.camadas_fallback.json_snapshot ? "Ativo" : "Parcial", "SQLite → CSV → JSON snapshot"],
+];
+$("kpis").replaceChildren(...kpis.map(([t, v, n]) =>
+  el("div", { class: "cartao" }, el("dt", {}, t), el("dd", { class: "valor" }, v), el("dd", { class: "nota" }, n))
+));
+
+const labels = { atualizado: "Atualizado", atencao: "Atenção", defasado: "Defasado" };
+$("tbody-fontes").replaceChildren(...(D.fontes || []).map(f => el("tr", {},
+  el("td", {}, el("strong", {}, f.nome)),
+  el("td", {}, f.dimensao),
+  el("td", {}, fmtData(f.data_extracao)),
+  el("td", {}, String(f.sla_dias)),
+  el("td", {}, el("span", { class: `selo ${f.status}` }, labels[f.status] || f.status)),
+  el("td", {}, el("a", { href: f.painel }, f.painel))
+)));
+</script>
+</body>
+</html>

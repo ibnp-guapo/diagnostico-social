@@ -43,6 +43,22 @@ O GitHub Actions, em `.github/workflows/testes.yml`, roda o linter e os testes c
 
 ---
 
+## 🛡️ Cache offline, snapshot local e resiliência de APIs
+
+Camada de resiliência para garantir continuidade mesmo quando APIs governamentais (IBGE, Receita Federal, INEP, MTE) estiverem lentas ou fora do ar:
+
+- **Cache HTTP/JSON com fallback *stale-while-error*** (`scripts/cache_offline.py`): retry com backoff exponencial em falhas transitórias (`timeout`, `URLError`, HTTP `429`/`5xx`), integridade SHA-256 e fallback automático para cópia local em `dados/cache/` (ex.: `python scripts/baixar_ibge.py --cache` ou `--offline`).
+- **Snapshot offline consolidado e cadeia de fallback** (`scripts/snapshot_offline.py`): consolida datas de extração e métricas recentes em `dados/snapshot_offline.json` e oferece leitura resiliente `SQLite → CSV → JSON snapshot`.
+- **Notificação na interface e painel de status** (`painel/status_dados.html`): todos os painéis exibem um banner de status no topo com a data de extração dos dados exibidos e link para `painel/status_dados.html`.
+
+```bash
+python scripts/snapshot_offline.py            # gera dados/snapshot_offline.json
+python scripts/gerar_painel_status.py         # gera painel/status_dados.html, sem rede
+python -m unittest tests/test_resiliencia.py -v
+```
+
+---
+
 ## 🗄️ Schema de métricas territoriais e banco de dados (SQLite / PostgreSQL)
 
 Modelagem relacional padronizada (`banco/SCHEMA.md`) que unifica as quatro dimensões (**Demografia**, **Educação**, **Cultura** e **Profissão**) em uma tabela fato com chave única de série histórica (`codigo_ibge`, `bairro`, `ano`, `mes`, `dimensao`, `metrica`, `segmento`), integridade referencial (`territorios` e `fontes_dados`) e migrations versionadas para **SQLite** e **PostgreSQL** (`banco/migrations/{sqlite,postgres}/001_schema_inicial.sql`):

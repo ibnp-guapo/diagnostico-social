@@ -22,6 +22,7 @@ from datetime import date
 from pathlib import Path
 
 from baixar_pnds import buscar_json, gravar_csv
+from cache_offline import PASTA_CACHE, criar_buscador_resiliente
 from schema_ibge import (
     COLUNAS_PIRAMIDE,
     COLUNAS_RENDA_FAIXAS,
@@ -470,11 +471,19 @@ def main(argv=None):
         description="Ingere dados demográficos e socioeconômicos de Guapó - GO via APIs oficiais do IBGE."
     )
     parser.add_argument("--saida", type=Path, default=SAIDA, help="pasta de destino")
+    parser.add_argument("--cache", action="store_true", help="usa cache local com fallback em erro de rede")
+    parser.add_argument("--offline", action="store_true", help="usa apenas o cache local, sem rede")
+    parser.add_argument("--ttl-horas", type=float, default=168.0, help="validade do cache em horas")
     args = parser.parse_args(argv)
 
+    buscador = (
+        criar_buscador_resiliente(pasta_cache=PASTA_CACHE, ttl_horas=args.ttl_horas, somente_cache=args.offline)
+        if (args.cache or args.offline)
+        else buscar_json
+    )
     print("Consultando APIs oficiais do IBGE (Localidades + SIDRA Censo 2022)...", flush=True)
     try:
-        resumo = executar_ingestao(args.saida)
+        resumo = executar_ingestao(args.saida, buscador=buscador)
     except (RuntimeError, ValueError) as exc:
         print(str(exc), file=sys.stderr)
         print("Falha na ingestão/validação; nenhum arquivo foi gravado.", file=sys.stderr)
