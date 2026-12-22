@@ -1,0 +1,23 @@
+{
+  "data_da_consulta": "2026-12-22",
+  "setores": 36,
+  "valores_ocultos_contados_como_zero": 30,
+  "fontes": [
+    {
+      "nome": "IBGE, Censo 2022: alfabetização por setor censitário",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/Agregados_por_setores_alfabetizacao_BR.zip"
+    },
+    {
+      "nome": "IBGE, Censo 2022: esgoto por setor censitário",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/Agregados_por_setores_caracteristicas_domicilio2_BR_20250417.zip"
+    },
+    {
+      "nome": "IBGE, Censo 2022: renda do responsável por setor censitário",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios_Rendimento_do_Responsavel/Agregados_por_setores_renda_responsavel_BR_20260508_csv.zip"
+    },
+    {
+      "nome": "IBGE, CNEFE 2022 (Guapó)",
+      "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/52_GO/5209200_GUAPO.zip"
+    }
+  ]
+}

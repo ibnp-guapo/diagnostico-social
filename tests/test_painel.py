@@ -60,7 +60,7 @@ class Montagem(unittest.TestCase):
 class Publicado(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.html = (RAIZ / "painel" / "index.html").read_text(encoding="utf-8")
+        cls.html = (RAIZ / "painel" / "educacao.html").read_text(encoding="utf-8")
         texto = re.search(r'id="dados">(.*?)</script>', cls.html, re.S).group(1)
         cls.dados = json.loads(texto)
 

@@ -1,4 +1,4 @@
-"""Gera o painel de evasão e defasagem escolar de Guapó em painel/index.html.
+"""Gera o painel de evasão e defasagem escolar de Guapó em painel/educacao.html.
 
 Uso:
     python scripts/gerar_painel.py                  # lê dados/educacao/ e grava painel/
@@ -175,13 +175,13 @@ def main():
     args = parser.parse_args()
 
     paginas = {
-        "index.html": gerar_html(carregar()),
+        "educacao.html": gerar_html(carregar()),
         "mapa.html": (DADOS / "mapa_escolas.html").read_text(encoding="utf-8"),
     }
     args.saida.mkdir(parents=True, exist_ok=True)
     for nome, conteudo in paginas.items():
         (args.saida / nome).write_text(conteudo, encoding="utf-8", newline="\n")
-    print(f"Painel gravado em {args.saida / 'index.html'}")
+    print(f"Painel gravado em {args.saida / 'educacao.html'}")
     return 0
 
 

@@ -168,7 +168,7 @@ class Publicado(unittest.TestCase):
                                    guapo["Total"][campo], delta=2)
 
     def test_paineis_ligados_entre_si(self):
-        paginas = {"index.html", "terceiro_setor.html", "juventude.html", "economia.html",
+        paginas = {"index.html", "educacao.html", "terceiro_setor.html", "juventude.html", "economia.html",
                    "trabalho.html"}
         for pagina in paginas:
             html = (RAIZ / "painel" / pagina).read_text(encoding="utf-8")

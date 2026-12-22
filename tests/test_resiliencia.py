@@ -295,8 +295,8 @@ class TestesPainelStatusENotificacaoExtracao(unittest.TestCase):
         self.assertEqual(re.findall(r"@import|url\((?!data:)|fetch\(", html_status), [])
         self.assertIn('role="status"', html_status)
 
-        # Todos os 5 painéis principais exibem a notificação visível da data de extração
-        for nome in ("index.html", "juventude.html", "terceiro_setor.html", "economia.html", "trabalho.html"):
+        # A página inicial e os 5 painéis principais exibem a notificação visível da data de extração
+        for nome in ("index.html", "educacao.html", "juventude.html", "terceiro_setor.html", "economia.html", "trabalho.html"):
             html = (RAIZ / "painel" / nome).read_text(encoding="utf-8")
             self.assertIn('class="aviso-extracao"', html, f"{nome} sem aviso-extracao")
             self.assertIn("status_dados.html", html, f"{nome} sem link para status_dados.html")
