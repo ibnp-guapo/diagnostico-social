@@ -43,6 +43,26 @@ O GitHub Actions, em `.github/workflows/testes.yml`, roda o linter e os testes c
 
 ---
 
+## 🏘️ Dados demográficos e socioeconômicos (APIs do IBGE)
+
+Conector de ingestão oficial das APIs do IBGE (Localidades + SIDRA Censo Demográfico 2022) para Guapó - GO (`5209200`), consolidando população, densidade demográfica, pirâmide etária (`0-14`, `15-29`, `30-59`, `60+` e 21 faixas quinquenais por sexo), renda domiciliar per capita média/mediana e indicadores de vulnerabilidade de renda e saneamento domiciliar:
+
+```bash
+python scripts/baixar_ibge.py                  # baixa APIs oficiais do IBGE e grava em dados/ibge/
+python scripts/baixar_ibge.py --saida teste    # grava em pasta alternativa
+python -m unittest tests/test_ibge.py -v       # testes unitários e de integração simulando a API do IBGE
+```
+
+Saídas validadas em `dados/ibge/`:
+
+- `demografia_resumo.json` — hierarquia territorial (Localidades), população (`19.545`), densidade (`38,01 hab/km²`), crescimento 2010–2022 (`+2,83% a.a.`), renda domiciliar per capita média (`R$ 1.227,07`) e mediana (`R$ 937,25`), e percentuais de vulnerabilidade.
+- `piramide_etaria.csv` — distribuição por sexo nas 4 faixas estratégicas (`0-14`, `15-29`, `30-59`, `60+`) e 21 faixas quinquenais (SIDRA `9514`).
+- `renda_faixas.csv` — moradores por classes de rendimento domiciliar per capita (SIDRA `10296`), com marcação de baixa renda (≤ 1/2 SM ou sem rendimento) e extrema vulnerabilidade (≤ 1/4 SM ou sem rendimento).
+- `domicilios_saneamento.csv` — domicílios particulares permanentes ocupados (`7.170`) por abastecimento de água (`6803`), esgotamento sanitário (`6805`) e destino do lixo (`6892`).
+- `fontes_ibge.json` — URLs oficiais consultadas e data da consulta.
+
+---
+
 ## 📥 Dados da PNDS 2023 (IBGE)
 
 Baixa as tabelas da Pesquisa Nacional de Demografia e Saúde pela API do SIDRA (requer só Python 3.10+):

@@ -1,0 +1,48 @@
+{
+  "municipio": "Guapó - GO",
+  "codigo_ibge": "5209200",
+  "ano_censo": 2022,
+  "data_da_consulta": "2026-12-22",
+  "fontes": [
+    {
+      "nome": "localidades_municipio",
+      "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/5209200"
+    },
+    {
+      "nome": "localidades_distritos",
+      "url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/5209200/distritos"
+    },
+    {
+      "nome": "sidra_4714",
+      "url": "https://apisidra.ibge.gov.br/values/t/4714/n6/5209200/v/93,6318,614/p/2022"
+    },
+    {
+      "nome": "sidra_4709",
+      "url": "https://apisidra.ibge.gov.br/values/t/4709/n6/5209200/v/93,5936,10605/p/2022"
+    },
+    {
+      "nome": "sidra_9514",
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/5209200/v/93/p/2022/c2/all/c287/all/c286/113635"
+    },
+    {
+      "nome": "sidra_10295",
+      "url": "https://apisidra.ibge.gov.br/values/t/10295/n6/5209200/v/13604,13431,13534/p/2022/c2/all/c86/95251/c58/95253"
+    },
+    {
+      "nome": "sidra_10296",
+      "url": "https://apisidra.ibge.gov.br/values/t/10296/n6/5209200/v/13604,1013604/p/2022/c2/6794/c86/95251/c386/all"
+    },
+    {
+      "nome": "sidra_6803",
+      "url": "https://apisidra.ibge.gov.br/values/t/6803/n6/5209200/v/381,1000381/p/2022/c1821/all"
+    },
+    {
+      "nome": "sidra_6805",
+      "url": "https://apisidra.ibge.gov.br/values/t/6805/n6/5209200/v/381,1000381/p/2022/c11558/all"
+    },
+    {
+      "nome": "sidra_6892",
+      "url": "https://apisidra.ibge.gov.br/values/t/6892/n6/5209200/v/381,1000381/p/2022/c67/all"
+    }
+  ]
+}

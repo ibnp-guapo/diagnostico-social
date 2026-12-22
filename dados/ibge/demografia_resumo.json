@@ -1,0 +1,71 @@
+{
+  "codigo_ibge": "5209200",
+  "ano_censo": 2022,
+  "data_da_consulta": "2026-12-22",
+  "localidade": {
+    "municipio": "Guapó",
+    "uf_sigla": "GO",
+    "uf_nome": "Goiás",
+    "regiao": "Centro-Oeste",
+    "microrregiao": "Goiânia",
+    "mesorregiao": "Centro Goiano",
+    "regiao_imediata": "Goiânia",
+    "regiao_intermediaria": "Goiânia",
+    "distritos": [
+      "Guapó"
+    ]
+  },
+  "demografia": {
+    "populacao_total": 19545,
+    "area_km2": 514.178,
+    "densidade_demografica": 38.01,
+    "variacao_populacao_2010_2022": 5569,
+    "taxa_crescimento_geometrico_pct": 2.83,
+    "faixas_etarias": {
+      "0-14": {
+        "populacao": 4290,
+        "percentual": 21.95
+      },
+      "15-29": {
+        "populacao": 4380,
+        "percentual": 22.41
+      },
+      "30-59": {
+        "populacao": 8150,
+        "percentual": 41.7
+      },
+      "60+": {
+        "populacao": 2725,
+        "percentual": 13.94
+      }
+    }
+  },
+  "renda": {
+    "universo_moradores": 19514,
+    "renda_domiciliar_per_capita_media": 1227.07,
+    "renda_domiciliar_per_capita_mediana": 937.25,
+    "por_sexo": {
+      "Homens": {
+        "media": 1235.87,
+        "mediana": 952.0
+      },
+      "Mulheres": {
+        "media": 1218.43,
+        "mediana": 920.67
+      }
+    }
+  },
+  "vulnerabilidade": {
+    "moradores_ate_meio_sm_ou_sem_renda": 6054,
+    "pct_moradores_ate_meio_sm_ou_sem_renda": 31.02,
+    "moradores_ate_quarto_sm_ou_sem_renda": 1601,
+    "pct_moradores_ate_quarto_sm_ou_sem_renda": 8.2,
+    "domicilios_particulares_permanentes_ocupados": 7170,
+    "domicilios_sem_rede_agua": 902,
+    "pct_domicilios_sem_rede_agua": 12.58,
+    "domicilios_esgotamento_inadequado": 1621,
+    "pct_domicilios_esgotamento_inadequado": 22.61,
+    "domicilios_sem_coleta_lixo": 335,
+    "pct_domicilios_sem_coleta_lixo": 4.67
+  }
+}
