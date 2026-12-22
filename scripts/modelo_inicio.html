@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:">
+<meta name="description" content="Índice de vulnerabilidade por bairro de Guapó, Goiás, com indicadores de educação, cultura e profissão.">
+<link rel="icon" href="data:image/png;base64,__ICONE__">
+<title>Vulnerabilidade por bairro em Guapó</title>
+<style>
+/* Identidade da IBNP: creme, vermelho institucional e Plus Jakarta Sans. */
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 400; src: url(data:font/woff2;base64,__FONTE_400__) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; src: url(data:font/woff2;base64,__FONTE_700__) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 800; src: url(data:font/woff2;base64,__FONTE_800__) format("woff2"); }
+:root {
+  color-scheme: light;
+  --plano: #fbf8f3; --superficie: #fff; --tinta: #111c2d; --tinta2: #56657a;
+  --grade: #ece6dc; --eixo: #c9c0b2; --bairro: #f3ebdd; --areia: #f1d6a7;
+  --vermelho: #b61800; --ferrugem: #a83900; --neutro: #94a3b8;
+  --calor1: #e79c89; --calor2: #d4634a; --calor3: #b02a12; --calor4: #6b0e00;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--plano); color: var(--tinta);
+  font: 16px/1.5 "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.largura { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+.topo { background: radial-gradient(circle at 100% 0, rgb(241 214 167 / .55), transparent 420px); }
+.topo header { padding-top: 24px; padding-bottom: 24px; }
+header p { margin: 12px 0 0; max-width: 62ch; color: var(--tinta2); }
+.marca-ibnp { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-bottom: 28px; line-height: 1.25; }
+.marca-ibnp img { width: 132px; height: auto; padding: 18px; background: #fff; border-radius: 24px;
+  box-shadow: 0 8px 24px rgb(17 28 45 / .08); }
+.marca-ibnp strong { display: block; font-size: 1.25rem; font-weight: 800; }
+.marca-ibnp span { color: var(--tinta2); }
+.nav-topo { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-left: auto; font-size: .88rem; }
+.nav-topo a { padding: 4px 0; }
+.rotulo { margin: 0 0 8px; color: var(--ferrugem); font-size: .8rem; font-weight: 700;
+  letter-spacing: .12em; text-transform: uppercase; }
+h1 { margin: 0; max-width: 18ch; font-size: clamp(2rem, 6vw, 3.2rem); font-weight: 800; line-height: 1.08;
+  letter-spacing: -.02em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--vermelho); }
+h2 { margin: 0 0 4px; font-size: 1.5rem; font-weight: 800; line-height: 1.2; letter-spacing: -.01em; text-wrap: balance; }
+h3 { margin: 0 0 8px; font-size: 1rem; line-height: 1.4; }
+section { margin: 40px 0; }
+section > p { margin: 0 0 16px; max-width: 72ch; color: var(--tinta2); }
+a { color: var(--vermelho); }
+:focus-visible { outline: 2px solid var(--vermelho); outline-offset: 2px; }
+.filtros { position: sticky; top: 0; z-index: 5; background: var(--plano);
+  border-bottom: 1px solid var(--grade); }
+.filtros form { display: flex; flex-wrap: wrap; gap: 12px; padding: 12px 16px; }
+.filtros label { font-size: .8rem; color: var(--tinta2); flex: 1 1 90px; max-width: 220px; }
+select { display: block; width: 100%; min-height: 44px; margin-top: 2px; padding: 0 8px;
+  font: inherit; color: var(--tinta); background: var(--superficie);
+  border: 1px solid var(--eixo); border-radius: 12px; }
+.grade { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.numeros { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.cartao { background: var(--superficie); border: 1px solid var(--grade); border-radius: 24px;
+  padding: 20px; min-width: 0; }
+.numeros dt { font-size: .9rem; }
+.numeros dd { margin: 0; }
+.numeros .valor { font-size: 2.25rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.3; }
+.nota { font-size: .875rem; color: var(--tinta2); margin: 8px 0 0; }
+.legenda { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 8px; padding: 0;
+  list-style: none; font-size: .875rem; color: var(--tinta2); }
+.legenda li { display: flex; align-items: center; gap: 6px; }
+svg { display: block; width: 100%; overflow: visible; }
+svg text { font-size: 12px; fill: var(--tinta2); }
+svg .forte { fill: var(--tinta); font-weight: 700; }
+svg .nome { fill: var(--tinta); font-size: 13px; }
+svg .nome, svg .forte { paint-order: stroke; stroke: var(--superficie); stroke-width: 4px; stroke-linejoin: round; }
+svg [tabindex]:focus-visible { outline-offset: 0; }
+.mapa svg { overflow: hidden; border-radius: 12px; }
+details { margin-top: 12px; }
+summary { cursor: pointer; font-size: .875rem; color: var(--vermelho); padding: 8px 0; }
+.rolagem { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .875rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 6px 10px; border-bottom: 1px solid var(--grade); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; white-space: normal; min-width: 9em; }
+.selo { font-weight: 700; }
+#dica { position: fixed; z-index: 10; pointer-events: none; max-width: 260px; padding: 8px 10px;
+  background: var(--superficie); border: 1px solid var(--eixo); border-radius: 12px;
+  box-shadow: 0 8px 24px rgb(17 28 45 / .16); font-size: .85rem; }
+#dica[hidden] { display: none; }
+#dica div { display: flex; align-items: center; gap: 6px; }
+#dica span { color: var(--tinta2); }
+footer { border-top: 1px solid var(--grade); padding: 24px 0 48px; font-size: .9rem; color: var(--tinta2); }
+footer li { margin-bottom: 6px; max-width: 80ch; }
+@media (max-width: 520px) { .cartao { padding: 16px; } .filtros form { gap: 8px; } select { padding: 0 4px; } }
+@media print { .filtros { position: static; } }
+.aviso-extracao { margin-top: 14px; padding: 10px 14px; border-radius: 14px; background: #fff;
+  border: 1px solid var(--areia); border-left: 4px solid #2f6f5e; font-size: .86rem; color: var(--tinta); }
+.alertas { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); margin: 0; padding: 0; list-style: none; }
+.alertas .cartao { border-top: 4px solid var(--vermelho); }
+.alertas .indice { font-size: 2.25rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
+.alertas .indice small { font-size: .875rem; font-weight: 400; letter-spacing: 0; color: var(--tinta2); }
+.confirmar { margin-top: 16px; }
+.confirmar ul { margin: 0; padding-left: 20px; }
+.paineis { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); margin: 0; padding: 0; list-style: none; }
+.paineis a { font-weight: 700; display: inline-block; padding: 4px 0; }
+</style>
+</head>
+<body>
+<div class="topo"><header class="largura">
+  <div class="marca-ibnp"><img src="data:image/png;base64,__LOGO__" width="__LOGO_L__" height="__LOGO_A__" alt="Logo da IBNP: Esta igreja ama você">
+    <div><strong>IBNP</strong><span>Guapó-GO</span></div>
+    <nav class="nav-topo" aria-label="Outros painéis"><a href="educacao.html">Educação</a><a href="terceiro_setor.html">Terceiro setor</a><a href="juventude.html">Juventude</a><a href="economia.html">Economia</a><a href="trabalho.html">Trabalho</a><a href="status_dados.html">Status</a></nav></div>
+  <p class="rotulo">Painel executivo</p>
+  <h1><em>Onde agir</em> primeiro em Guapó</h1>
+  <p>Educação, cultura e profissão reunidas em um índice por bairro. Um estudo da Igreja Batista Nacional da Paz de Guapó para decidir onde a ação social é mais urgente.</p>
+  <div class="aviso-extracao" role="status"><strong>Snapshot offline:</strong> índice calculado com dados extraídos em <span id="data-extracao"></span> · <a href="status_dados.html">Ver status das fontes</a></div>
+</header></div>
+
+<main class="largura">
+  <noscript><p>Este painel precisa de JavaScript para desenhar o mapa e a tabela.</p></noscript>
+
+  <section aria-labelledby="t-resumo">
+    <h2 id="t-resumo">Guapó em números</h2>
+    <p>Os valores são da cidade inteira.</p>
+    <dl class="numeros" id="numeros"></dl>
+  </section>
+
+  <section aria-labelledby="t-alertas">
+    <h2 id="t-alertas">Atenção imediata</h2>
+    <p id="texto-alertas"></p>
+    <ul class="alertas" id="alertas"></ul>
+    <div class="cartao confirmar" id="confirmar"></div>
+  </section>
+
+  <section aria-labelledby="t-mapa">
+    <h2 id="t-mapa">Mapa por bairro</h2>
+    <p id="texto-mapa" aria-live="polite"></p>
+    <div class="filtros"><form aria-label="Filtro do mapa e da tabela" style="padding:0 0 12px">
+      <label>Mostrar<select id="f-camada"></select></label>
+    </form></div>
+    <div class="cartao mapa">
+      <ul class="legenda" id="legenda"></ul>
+      <div id="mapas"></div>
+      <p class="nota">Os contornos são aproximados, e o mapa mostra só a parte com casas. Toque em um bairro para ver as três notas.</p>
+    </div>
+    <div class="cartao" id="rural" style="margin-top:16px"></div>
+  </section>
+
+  <section aria-labelledby="t-bairros">
+    <h2 id="t-bairros">Todos os bairros</h2>
+    <p id="texto-tabela"></p>
+    <div class="cartao"><div class="rolagem" id="tabela" tabindex="0" role="region" aria-labelledby="t-bairros"></div>
+      <p class="nota" id="sem-nota"></p></div>
+  </section>
+
+  <section aria-labelledby="t-paineis">
+    <h2 id="t-paineis">Ver cada tema</h2>
+    <ul class="paineis">
+      <li class="cartao"><a href="educacao.html">Educação</a><p class="nota">Evasão, defasagem e IDEB por escola.</p></li>
+      <li class="cartao"><a href="juventude.html">Juventude</a><p class="nota">Jovens longe de praças e espaços esportivos.</p></li>
+      <li class="cartao"><a href="terceiro_setor.html">Terceiro setor</a><p class="nota">Organizações com CNPJ ativo e iniciativas.</p></li>
+      <li class="cartao"><a href="economia.html">Economia</a><p class="nota">Empresas, MEIs e PIB.</p></li>
+      <li class="cartao"><a href="trabalho.html">Trabalho</a><p class="nota">Empregos, salários e profissões em falta.</p></li>
+      <li class="cartao"><a href="status_dados.html">Status dos dados</a><p class="nota">Data de cada fonte.</p></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="largura">
+  <h2>Como o índice é feito</h2>
+  <ul>
+    <li>O índice é a média de três notas de 0 a 100, com o mesmo peso. Quanto maior, mais vulnerável.</li>
+    <li>Educação: pessoas de 15 anos ou mais que não sabem ler e escrever. Profissão: renda mediana do responsável pela casa. Nas duas, o bairro em melhor situação recebe 0 e o pior recebe 100.</li>
+    <li>Cultura: porcentagem dos jovens de 12 a 24 anos que mora a mais de <span id="distancia"></span> m, em linha reta, de uma praça ou espaço esportivo.</li>
+    <li>O esgoto inadequado (fossa rudimentar, vala, rio, outra forma ou casa sem banheiro) aparece na tabela, mas não entra no índice.</li>
+  </ul>
+  <h2>Fontes e limites</h2>
+  <ul>
+    <li>IBGE, Censo 2022: renda, alfabetização e esgoto por setor censitário, e endereços (CNEFE), consultados em <span id="consulta"></span>. INEP: IDEB. Ministério do Trabalho: Novo CAGED.</li>
+    <li>Os números por bairro são estimativas. O Censo publica os dados por setor, e eles foram divididos por igual entre as casas de cada setor.</li>
+    <li>A ordem exata não é segura: mudar a forma de medir a renda troca bairros de posição. Use o nível e o alerta, não a diferença de poucos pontos.</li>
+    <li>O índice compara os bairros de Guapó entre si. Ele não serve para comparar com outras cidades.</li>
+    <li>O número descreve o bairro, não as famílias. Há famílias em dificuldade em bairros de nível baixo.</li>
+    <li>O retrato é de 2022. Os espaços de lazer ainda não foram vistoriados.</li>
+  </ul>
+  <p>Igreja Batista Nacional da Paz, Guapó-GO · <a href="https://ibnpguapo.org.br/">ibnpguapo.org.br</a></p>
+</footer>
+<div id="dica" role="status" hidden></div>
+
+<script type="application/json" id="dados">__DADOS__</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("dados").textContent);
+const $ = id => document.getElementById(id);
+const CAMADAS = { indice: "Índice geral", educacao: "Educação", cultura: "Cultura", profissao: "Profissão" };
+const NIVEL = {
+  alta: { nome: "Alta", cor: "var(--calor4)", texto: "#fff" },
+  media: { nome: "Média", cor: "var(--calor2)", texto: "var(--tinta)" },
+  baixa: { nome: "Baixa", cor: "var(--calor1)", texto: "var(--tinta)" },
+};
+const SEM_NOTA = "#dfe3e8";
+const SITUACAO = { atencao: "▲ Atenção imediata", confirmar: "○ Confirmar em campo" };
+const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+let camada = "indice";
+
+const inteiro = v => Math.round(v).toLocaleString("pt-BR");
+const decimal = v => v.toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const pct = v => `${inteiro(v)}%`;
+const reais = v => `R$\u00a0${inteiro(v)}`;
+const mes = c => `${MESES[c.slice(5) - 1]}/${c.slice(2, 4)}`;
+const nivel = v => v >= D.alta ? "alta" : v >= D.media ? "media" : "baixa";
+const medidas = b => ({
+  educacao: `${decimal(b.naoLeem)}% não sabem ler e escrever`,
+  cultura: `${pct(b.longe)} dos jovens moram longe do lazer`,
+  profissao: `renda do responsável de ${reais(b.renda)}`,
+});
+const comNota = D.bairros.filter(b => b.indice != null);
+
+function el(tag, atributos = {}, ...filhos) {
+  const no = document.createElement(tag);
+  for (const [k, v] of Object.entries(atributos)) no.setAttribute(k, v);
+  no.append(...filhos);
+  return no;
+}
+function svg(tag, atributos = {}, texto) {
+  const no = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [k, v] of Object.entries(atributos)) no.setAttribute(k, v);
+  if (texto != null) no.textContent = texto;
+  return no;
+}
+function amostra(cor, tracejada) {
+  const s = svg("svg", { width: 16, height: 14, "aria-hidden": "true", style: "width:16px;flex:none" });
+  s.append(svg("rect", { x: 1, y: 1, width: 14, height: 12, rx: 2, fill: cor, ...(tracejada ? { stroke: "var(--tinta)", "stroke-width": 1.5, "stroke-dasharray": "3 2" } : {}) }));
+  return s;
+}
+
+const dica = $("dica");
+function mostrarDica(x, y, titulo, linhas) {
+  dica.replaceChildren(el("strong", {}, titulo), ...linhas.map(l => el("div", {}, el("span", {}, l))));
+  dica.hidden = false;
+  const r = dica.getBoundingClientRect();
+  dica.style.left = Math.max(8, Math.min(x + 12, innerWidth - r.width - 8)) + "px";
+  dica.style.top = (y - r.height - 12 < 8 ? y + 16 : y - r.height - 12) + "px";
+}
+const esconderDica = () => { dica.hidden = true; };
+function ligarDica(no, titulo, linhas) {
+  const mover = e => mostrarDica(e.clientX, e.clientY, titulo, linhas);
+  no.addEventListener("pointermove", mover);
+  no.addEventListener("pointerdown", mover);
+  no.addEventListener("pointerleave", esconderDica);
+  no.addEventListener("focus", () => { const r = no.getBoundingClientRect(); mostrarDica(r.left + r.width / 2, r.top, titulo, linhas); });
+  no.addEventListener("blur", esconderDica);
+}
+function detalhes(b) {
+  if (b.indice == null) return ["Menos de " + D.minimo + " moradores: sem nota"];
+  const m = medidas(b);
+  return [`Índice ${b.indice}, vulnerabilidade ${NIVEL[b.nivel].nome.toLowerCase()}`,
+    ...["educacao", "cultura", "profissao"].map(c => `${CAMADAS[c]} ${b[c]}: ${m[c]}`),
+    ...(b.firme ? [] : ["Estimativa frágil"])];
+}
+
+function desenharNumeros() {
+  const i = D.indicadores, saldo = i.empregos.saldo;
+  $("numeros").replaceChildren(...[
+    ["População vulnerável", inteiro(i.vulneraveis), `${pct(i.pctVulneraveis)} dos moradores vivem com até meio salário mínimo por pessoa (2022)`],
+    [`IDEB de ${i.ideb.ano}`, i.ideb.notas.map(decimal).join(" · "), "anos iniciais, anos finais e ensino médio da rede pública"],
+    ["Saldo de empregos", saldo > 0 ? `+${inteiro(saldo)}` : saldo < 0 ? `−${inteiro(-saldo)}` : "0", `vagas com carteira, de ${mes(i.empregos.inicio)} a ${mes(i.empregos.fim)}`],
+    ["Carência cultural", pct(100 * i.lazer.longe / i.lazer.jovens), `${inteiro(i.lazer.longe)} dos ${inteiro(i.lazer.jovens)} jovens da área urbana moram longe de praça ou esporte`],
+  ].map(([t, v, n], i) => el("div", { class: "cartao" }, el("dt", {}, t),
+    el("dd", { class: "valor", ...(i === 1 ? { style: "font-size:1.6rem;line-height:1.83;white-space:nowrap" } : {}) }, v), el("dd", { class: "nota", style: "margin:0" }, n))));
+}
+
+function desenharAlertas() {
+  const urgentes = comNota.filter(b => b.situacao === "atencao"), duvida = comNota.filter(b => b.situacao === "confirmar");
+  $("texto-alertas").textContent = urgentes.length
+    ? `Bairros com índice de ${D.alta} ou mais e estimativa firme. Cada cartão mostra o que mais pesa.`
+    : `Nenhum bairro com estimativa firme tem índice de ${D.alta} ou mais.`;
+  $("alertas").replaceChildren(...urgentes.map(b => {
+    const pior = ["educacao", "cultura", "profissao"].sort((x, y) => b[y] - b[x])[0];
+    return el("li", { class: "cartao" }, el("h3", { style: "margin:0" }, `▲ ${b.nome}`),
+      el("div", { class: "indice" }, String(b.indice), el("small", {}, " de 100")),
+      el("p", { class: "nota" }, `${CAMADAS[pior]} pesa mais: ${medidas(b)[pior]}.`),
+      el("p", { class: "nota" }, `Cerca de ${inteiro(b.moradores)} moradores.`));
+  }));
+  $("confirmar").hidden = !duvida.length;
+  $("confirmar").replaceChildren(el("h3", {}, "○ Confirmar em campo"),
+    el("p", { class: "nota", style: "margin:0 0 8px" }, "O índice também é alto, mas a estimativa é frágil: a maior parte dos setores do Censo é dividida com bairros vizinhos. Vale uma visita antes de decidir."),
+    el("ul", {}, ...duvida.map(b => el("li", {}, `${b.nome}: índice ${b.indice}, cerca de ${inteiro(b.moradores)} moradores`))));
+}
+
+const segmentos = pts => pts.map((p, i) => [p, pts[(i + 1) % pts.length]]);
+const dentro = ([x, y], pts) => segmentos(pts).reduce((d, [[a, b], [c, e]]) => (b > y) !== (e > y) && x < (c - a) * (y - b) / (e - b) + a ? !d : d, false);
+function distancia([x, y], [a, b], [c, d]) {
+  const n = (c - a) ** 2 + (d - b) ** 2, t = n ? Math.max(0, Math.min(1, ((x - a) * (c - a) + (y - b) * (d - b)) / n)) : 0;
+  return Math.hypot(x - a - t * (c - a), y - b - t * (d - b));
+}
+
+function desenharMapas() {
+  const geral = camada === "indice";
+  $("texto-mapa").textContent = geral
+    ? "Quanto mais escuro, maior a vulnerabilidade. O número é o índice, de 0 a 100."
+    : `Quanto mais escuro, pior a situação em ${CAMADAS[camada].toLowerCase()}. O número é a nota, de 0 a 100.`;
+  $("legenda").replaceChildren(...[
+    [NIVEL.alta.cor, `Alta (${D.alta} ou mais)`], [NIVEL.media.cor, `Média (${D.media} a ${D.alta - 1})`], [NIVEL.baixa.cor, `Baixa (menos de ${D.media})`],
+    [SEM_NOTA, "Sem nota (poucos moradores)"], ["var(--superficie)", "Estimativa frágil", true],
+  ].map(([cor, nome, tracejada]) => el("li", {}, amostra(cor, tracejada), nome)));
+  const alvo = $("mapas"), maximo = Math.max(240, alvo.clientWidth);
+  alvo.replaceChildren();
+  for (const nucleo of ["Sede de Guapó", "Posselândia"]) {
+    const area = c => { const xs = c.aneis[0].map(p => p[0]), ys = c.aneis[0].map(p => p[1]); return (Math.max(...xs) - Math.min(...xs)) * (Math.max(...ys) - Math.min(...ys)); };
+    const formas = D.contornos.filter(c => c.nucleo === nucleo).sort((a, b) => area(b) - area(a)); // os menores por cima
+    const [x0, y0, x1, y1] = D.recortes[nucleo]; // só a parte habitada
+    const fator = Math.cos((y0 + y1) / 2 * Math.PI / 180), k = Math.min((maximo - 8) / ((x1 - x0) * fator), (nucleo === "Posselândia" ? 340 : 600) / (y1 - y0));
+    const A = (y1 - y0) * k + 8, L = (x1 - x0) * fator * k + 8;
+    const P = ([a, b]) => [4 + (a - x0) * fator * k, 4 + (y1 - b) * k];
+    const s = svg("svg", { viewBox: `0 0 ${L} ${A}`, style: `width:${L}px;margin:0 auto`, role: "group", "aria-label": `Mapa: ${nucleo}. Os números estão na tabela de bairros.` });
+    const rotulos = [], formasDesenhadas = [];
+    for (const c of formas) {
+      const b = D.bairros.find(x => x.nome === c.nome && x.nucleo === nucleo), pts = c.aneis[0].map(P);
+      if (!b) continue;
+      const estilo = b.indice == null ? null : NIVEL[nivel(b[camada])], linhas = detalhes(b);
+      const f = svg("path", { d: c.aneis.map(a => "M" + a.map(p => P(p).map(v => v.toFixed(1)).join(" ")).join("L") + "Z").join(""),
+        fill: estilo ? estilo.cor : SEM_NOTA, stroke: "var(--superficie)", "stroke-width": 2.5, tabindex: 0, role: "img", "aria-label": `${b.nome}. ${linhas.join(". ")}` });
+      ligarDica(f, b.nome, linhas);
+      s.append(f);
+      if (b.indice != null && !b.firme) s.append(svg("path", { d: f.getAttribute("d"), fill: "none", stroke: "var(--tinta)", "stroke-width": 1.5, "stroke-dasharray": "5 3", "pointer-events": "none" }));
+      formasDesenhadas.push({ pts });
+      if (!estilo) continue;
+      rotulos.push({ b, estilo, pts });
+    }
+    // o rótulo vai no ponto mais folgado do bairro, sem encostar em divisas nem em bairros por cima
+    rotulos.forEach(r => {
+      const porCima = formasDesenhadas.slice(formasDesenhadas.findIndex(f => f.pts === r.pts) + 1);
+      const lado = v => [Math.max(0, Math.min(...r.pts.map(p => p[v]))), Math.min(v ? A : L, Math.max(...r.pts.map(p => p[v])))];
+      const [xa, xb] = lado(0), [ya, yb] = lado(1), bordas = [r, ...porCima].flatMap(f => segmentos(f.pts));
+      const livre = [];
+      for (let m = 1; m < 24; m++) for (let n = 1; n < 24; n++) {
+        const p = [xa + (xb - xa) * m / 24, ya + (yb - ya) * n / 24];
+        if (dentro(p, r.pts) && !porCima.some(f => dentro(p, f.pts))) livre.push(p);
+      }
+      const cabe = (meia, alto) => {
+        let melhor = null;
+        for (const p of livre) {
+          if (p[0] < meia + 2 || p[0] > L - meia - 2 || p[1] < alto + 2 || p[1] > A - alto - 2) continue;
+          // distância em caixa: 1 quer dizer que o rótulo encosta na divisa
+          const folga = Math.min(...bordas.map(([a, c]) => distancia([p[0] / meia, p[1] / alto], [a[0] / meia, a[1] / alto], [c[0] / meia, c[1] / alto])));
+          if (folga > 1.05 && (!melhor || folga > melhor.folga)) melhor = { p, folga };
+        }
+        return melhor && melhor.p;
+      };
+      const comNome = cabe(r.b.nome.length * 3.6 + 2, 18), p = comNome || cabe(11, 9);
+      if (!p) return;
+      const cor = `fill:${r.estilo.texto};font-weight:700;pointer-events:none`;
+      if (comNome) s.append(svg("text", { x: p[0], y: p[1] - 3, "text-anchor": "middle", style: cor }, r.b.nome));
+      s.append(svg("text", { x: p[0], y: p[1] + (comNome ? 13 : 5), "text-anchor": "middle", style: cor + ";font-size:14px" }, String(r.b[camada])));
+    });
+    alvo.append(el("h3", { style: "margin-top:16px" }, nucleo), s);
+  }
+  const rural = comNota.find(b => b.nucleo === "Zona Rural");
+  $("rural").hidden = !rural;
+  if (rural) $("rural").replaceChildren(el("h3", {}, `Zona rural: ${geral ? "índice" : CAMADAS[camada].toLowerCase()} ${rural[camada]} (${NIVEL[nivel(rural[camada])].nome.toLowerCase()})`),
+    el("p", { class: "nota" }, `Cerca de ${inteiro(rural.moradores)} moradores espalhados pelo município. ${decimal(rural.naoLeem)}% não sabem ler e escrever, e a renda do responsável é de ${reais(rural.renda)}. A nota de cultura (${rural.cultura}) pesa muito, mas a distância até uma praça mede pior a vida no campo.`));
+}
+
+function desenharTabela() {
+  const lista = [...comNota].sort((a, b) => b[camada] - a[camada] || b.indice - a.indice);
+  $("texto-tabela").textContent = `Em ordem de ${camada === "indice" ? "índice" : `nota em ${CAMADAS[camada].toLowerCase()}`}, do mais vulnerável para o menos.`;
+  $("tabela").replaceChildren(el("table", {},
+    el("thead", {}, el("tr", {}, ...["Bairro", "Índice", "Nível", "Situação", "Educação", "Cultura", "Profissão", "Não leem", "Jovens longe", "Renda", "Esgoto inadequado", "Moradores"].map(c => el("th", { scope: "col" }, c)))),
+    el("tbody", {}, ...lista.map(b => el("tr", {}, ...[b.nome, b.indice, NIVEL[b.nivel].nome, b.situacao ? SITUACAO[b.situacao] : b.firme ? "–" : "Estimativa frágil", b.educacao, b.cultura, b.profissao,
+      `${decimal(b.naoLeem)}%`, pct(b.longe), reais(b.renda), pct(b.esgoto), inteiro(b.moradores)].map(v => el("td", {}, String(v))))))));
+}
+
+const pequenos = D.bairros.filter(b => b.indice == null).map(b => b.nome).sort((a, b) => a.localeCompare(b, "pt-BR"));
+$("sem-nota").textContent = `Sem nota, por terem menos de ${D.minimo} moradores estimados: ${pequenos.join(", ")}.`;
+$("consulta").textContent = $("data-extracao").textContent = D.consulta.split("-").reverse().join("/");
+$("distancia").textContent = D.distancia;
+$("f-camada").append(...Object.entries(CAMADAS).map(([v, n]) => el("option", { value: v }, n)));
+$("f-camada").value = camada;
+$("f-camada").addEventListener("change", e => { camada = e.target.value; esconderDica(); desenharMapas(); desenharTabela(); });
+desenharNumeros(); desenharAlertas(); desenharTabela();
+// chegar a um bairro com Tab rola a página: a dica acompanha o bairro em vez de sumir
+addEventListener("scroll", () => {
+  const foco = document.activeElement;
+  if (foco.closest("#mapas")) foco.dispatchEvent(new Event("focus"));
+  else esconderDica();
+}, { passive: true });
+let largura = 0;
+new ResizeObserver(([e]) => {
+  if (Math.abs(e.contentRect.width - largura) > 1) { largura = e.contentRect.width; esconderDica(); desenharMapas(); }
+}).observe(document.querySelector("main"));
+</script>
+</body>
+</html>

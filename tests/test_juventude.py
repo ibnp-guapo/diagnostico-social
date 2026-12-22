@@ -122,7 +122,7 @@ class Publicado(unittest.TestCase):
                 self.assertEqual(acesso["indice"], float(r[f"indice_{d}m"]))
 
     def test_paineis_ligados_entre_si(self):
-        paginas = {"index.html", "terceiro_setor.html", "juventude.html"}
+        paginas = {"index.html", "educacao.html", "terceiro_setor.html", "juventude.html"}
         for pagina in paginas:
             html = (RAIZ / "painel" / pagina).read_text(encoding="utf-8")
             for outra in paginas - {pagina}:

@@ -43,6 +43,27 @@ O GitHub Actions, em `.github/workflows/testes.yml`, roda o linter e os testes c
 
 ---
 
+## 🏠 Página inicial: vulnerabilidade por bairro
+
+Reúne os três monitores em um índice por bairro, com indicadores da cidade, alertas e mapa:
+
+```bash
+python scripts/baixar_vulnerabilidade.py    # renda, alfabetização e esgoto por setor (Censo 2022, cerca de 240 MB)
+python scripts/gerar_painel_inicio.py       # gera painel/index.html, sem rede
+```
+
+O cálculo grava `bairros.csv` e `fontes.json` em `dados/vulnerabilidade/`, só com totais por bairro, e para se não bater com os totais do município. **Gere a página de novo também quando mudarem** o IDEB, o CAGED ou `juventude_bairros.csv`: um teste avisa.
+
+- **Índice (0 a 100):** média de três notas com o mesmo peso; quanto maior, mais vulnerável. **Educação:** pessoas de 15 anos ou mais que não sabem ler e escrever. **Cultura:** jovens a mais de 800 m de praça ou espaço esportivo. **Profissão:** renda mediana do responsável pela casa.
+- **Níveis:** alta (50 ou mais), média (30 a 49) e baixa (menos de 30).
+- **Atenção imediata:** nível alto com estimativa firme. **Confirmar em campo:** nível alto, mas com a maior parte dos setores dividida com bairros vizinhos.
+- Bairros com menos de 100 moradores estimados ficam **sem nota**. O esgoto aparece ao lado, fora do índice.
+- São **estimativas de 2022** que comparam os bairros de Guapó entre si. A ordem exata não é segura e o índice não descreve nenhuma família.
+
+O painel de educação, que antes era a página inicial, agora fica em `painel/educacao.html`.
+
+---
+
 ## 🛡️ Cache offline, snapshot local e resiliência de APIs
 
 Camada de resiliência para garantir continuidade mesmo quando APIs governamentais (IBGE, Receita Federal, INEP, MTE) estiverem lentas ou fora do ar:
@@ -139,7 +160,7 @@ Página única com evasão por ano escolar, IDEB e metas, comparação entre esc
 python scripts/gerar_painel.py      # lê dados/educacao/ e grava painel/
 ```
 
-Abra `painel/index.html` no navegador. A página funciona sem internet e não usa rastreadores; só o mapa completo (`painel/mapa.html`) carrega imagens e código de fora. Para publicar, basta servir a pasta `painel/`. **Gere o painel de novo sempre que os dados mudarem**: um teste avisa quando ele fica desatualizado.
+Abra `painel/educacao.html` no navegador. A página funciona sem internet e não usa rastreadores; só o mapa completo (`painel/mapa.html`) carrega imagens e código de fora. Para publicar, basta servir a pasta `painel/`. **Gere o painel de novo sempre que os dados mudarem**: um teste avisa quando ele fica desatualizado.
 
 Uma escola entra em **atenção** quando sua distorção idade-série supera a da rede pública de Guapó na mesma etapa, no ano escolhido e em pelo menos 2 dos últimos 3. Com menos de 3 anos de dados, ela aparece como **observar**.
 
@@ -218,7 +239,7 @@ Todo dia 20, o GitHub Actions compara a lista com a Receita e, se algo mudou, ab
 
 ### Painel do terceiro setor e cadastro de iniciativas culturais
 
-Gera o painel estático autocontido (sem recursos externos, mesma identidade visual de `painel/index.html`) com os bairros das OSCs padronizados com `dados/educacao/bairros.geojson`, mapa coroplético por bairro, análise de sinergias/lacunas e formulário de cadastro de iniciativas comunitárias (esporte, cultura, música, artesanato e projetos sociais):
+Gera o painel estático autocontido (sem recursos externos, mesma identidade visual de `painel/educacao.html`) com os bairros das OSCs padronizados com `dados/educacao/bairros.geojson`, mapa coroplético por bairro, análise de sinergias/lacunas e formulário de cadastro de iniciativas comunitárias (esporte, cultura, música, artesanato e projetos sociais):
 
 ```bash
 python scripts/gerar_painel_terceiro_setor.py   # gera painel/terceiro_setor.html, oscs-padronizadas.csv e iniciativas.csv

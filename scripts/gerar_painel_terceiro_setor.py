@@ -5,7 +5,7 @@ Uso:
     python scripts/gerar_painel_terceiro_setor.py --saida teste    # grava em outra pasta
 
 A página é um arquivo único, com os dados embutidos e sem nenhum recurso externo,
-na mesma identidade visual do painel de educação (painel/index.html). Não acessa a rede.
+na mesma identidade visual do painel de educação (painel/educacao.html). Não acessa a rede.
 """
 
 import argparse
@@ -97,7 +97,7 @@ def montar_dados(oscs_csv, fonte_osc, bairros_geo, iniciativas_doc):
         })
     iniciativas.sort(key=lambda i: (i["nome"], i["id_iniciativa"]))
 
-    # Polígonos urbanos por núcleo (mesmo padrão de painel/index.html)
+    # Polígonos urbanos por núcleo (mesmo padrão de painel/educacao.html)
     nucleos = []
     for nome_nucleo in ("Sede de Guapó", "Posselândia"):
         poligonos = [

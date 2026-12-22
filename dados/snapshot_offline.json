@@ -18,6 +18,18 @@
       "disponivel_offline": true
     },
     {
+      "id": "ibge_vulnerabilidade",
+      "nome": "IBGE — Renda, Alfabetização e Esgoto por Bairro",
+      "dimensao": "Demografia",
+      "data_extracao": "2026-12-22",
+      "dias_desde_extracao": 0,
+      "sla_dias": 180,
+      "status": "atualizado",
+      "arquivo_fonte": "dados/vulnerabilidade/fontes.json",
+      "painel": "index.html",
+      "disponivel_offline": true
+    },
+    {
       "id": "inep_educacao",
       "nome": "INEP — IDEB, Rendimento, Distorção e Evasão",
       "dimensao": "Educação",
@@ -26,7 +38,7 @@
       "sla_dias": 180,
       "status": "atualizado",
       "arquivo_fonte": "dados/educacao/fontes.json",
-      "painel": "index.html",
+      "painel": "educacao.html",
       "disponivel_offline": true
     },
     {
@@ -38,7 +50,7 @@
       "sla_dias": 180,
       "status": "atualizado",
       "arquivo_fonte": "dados/educacao/fontes_escolas.json",
-      "painel": "index.html",
+      "painel": "educacao.html",
       "disponivel_offline": true
     },
     {

@@ -29,8 +29,9 @@ CAMINHO_CSV = RAIZ / "dados" / "metricas_territoriais.csv"
 # (id, nome, dimensao, caminho_relativo_fonte, sla_dias, painel_associado)
 CATALOGO_FONTES = (
     ("ibge_demografia", "IBGE — Censo 2022 e Localidades", "Demografia", "dados/ibge/fontes_ibge.json", 180, "status_dados.html"),
-    ("inep_educacao", "INEP — IDEB, Rendimento, Distorção e Evasão", "Educação", "dados/educacao/fontes.json", 180, "index.html"),
-    ("inep_escolas", "INEP / IBGE — Escolas Públicas e Bairros", "Educação", "dados/educacao/fontes_escolas.json", 180, "index.html"),
+    ("ibge_vulnerabilidade", "IBGE — Renda, Alfabetização e Esgoto por Bairro", "Demografia", "dados/vulnerabilidade/fontes.json", 180, "index.html"),
+    ("inep_educacao", "INEP — IDEB, Rendimento, Distorção e Evasão", "Educação", "dados/educacao/fontes.json", 180, "educacao.html"),
+    ("inep_escolas", "INEP / IBGE — Escolas Públicas e Bairros", "Educação", "dados/educacao/fontes_escolas.json", 180, "educacao.html"),
     ("cultura_equipamentos", "IBGE / IBNP — Equipamentos de Cultura e Lazer", "Cultura", "dados/cultura/fontes_cultura.json", 180, "juventude.html"),
     ("cultura_juventude", "IBGE — Juventude e Desertos Culturais", "Cultura", "dados/cultura/fontes_juventude.json", 180, "juventude.html"),
     ("oscs_terceiro_setor", "Receita Federal — OSCs Ativas (Terceiro Setor)", "Cultura", "dados/oscs_guapo/fonte.json", 35, "terceiro_setor.html"),
