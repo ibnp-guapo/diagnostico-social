@@ -92,16 +92,19 @@ footer { border-top: 1px solid var(--grade); padding: 24px 0 48px; font-size: .9
 footer li { margin-bottom: 6px; max-width: 80ch; }
 @media (max-width: 520px) { .cartao { padding: 16px; } .filtros form { gap: 8px; } select { padding: 0 4px; } }
 @media print { .filtros { position: static; } }
+.aviso-extracao { margin-top: 14px; padding: 10px 14px; border-radius: 14px; background: #fff;
+  border: 1px solid var(--areia); border-left: 4px solid #2f6f5e; font-size: .86rem; color: var(--tinta); }
 </style>
 </head>
 <body>
 <div class="topo"><header class="largura">
   <div class="marca-ibnp"><img src="data:image/png;base64,__LOGO__" width="__LOGO_L__" height="__LOGO_A__" alt="Logo da IBNP: Esta igreja ama você">
     <div><strong>IBNP</strong><span>Guapó-GO</span></div>
-    <nav class="nav-topo" aria-label="Outros painéis"><a href="terceiro_setor.html">Terceiro setor</a><a href="juventude.html">Juventude</a><a href="economia.html">Economia</a><a href="trabalho.html">Trabalho</a></nav></div>
+    <nav class="nav-topo" aria-label="Outros painéis"><a href="terceiro_setor.html">Terceiro setor</a><a href="juventude.html">Juventude</a><a href="economia.html">Economia</a><a href="trabalho.html">Trabalho</a><a href="status_dados.html">Status</a></nav></div>
   <p class="rotulo">Diagnóstico social</p>
   <h1><em>Evasão</em> e defasagem escolar em Guapó</h1>
   <p>Onde os estudantes das escolas públicas deixam de estudar ou ficam para trás. Dados oficiais do INEP, reunidos pela Igreja Batista Nacional da Paz de Guapó para orientar ações de apoio escolar.</p>
+  <div class="aviso-extracao" role="status"><strong>Snapshot offline:</strong> dados extraídos em <span id="data-extracao"></span> · <a href="status_dados.html">Ver status das fontes</a></div>
 </header></div>
 
 <div class="filtros"><form class="largura" aria-label="Filtros do painel">
@@ -501,6 +504,7 @@ function desenhar() {
 $("f-etapa").append(...D.etapas.map(e => el("option", {}, e)));
 $("f-ano").append(...[...D.anos].reverse().map(a => el("option", {}, String(a))));
 $("consulta").textContent = D.consulta.split("-").reverse().join("/");
+$("data-extracao").textContent = $("consulta").textContent;
 for (const campo of ["etapa", "rede", "ano"]) {
   const s = $("f-" + campo);
   s.value = String(estado[campo]);

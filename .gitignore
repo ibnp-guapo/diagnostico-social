@@ -4,5 +4,7 @@ htmlcov/
 .ruff_cache/
 *.sqlite
 *.db
+dados/cache/
+
 
 

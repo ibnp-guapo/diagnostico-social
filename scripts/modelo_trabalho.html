@@ -92,16 +92,19 @@ footer li { margin-bottom: 6px; max-width: 80ch; }
 .sinais { display: flex; flex-wrap: wrap; gap: 0 16px; margin: 4px 0 0; padding: 0; list-style: none; font-size: .875rem; }
 .sinais li { padding: 0; border: 0; }
 .sinais .nao { color: var(--tinta2); }
+.aviso-extracao { margin-top: 14px; padding: 10px 14px; border-radius: 14px; background: #fff;
+  border: 1px solid var(--areia); border-left: 4px solid #2f6f5e; font-size: .86rem; color: var(--tinta); }
 </style>
 </head>
 <body>
 <div class="topo"><header class="largura">
   <div class="marca-ibnp"><img src="data:image/png;base64,__LOGO__" width="__LOGO_L__" height="__LOGO_A__" alt="Logo da IBNP: Esta igreja ama você">
     <div><strong>IBNP</strong><span>Guapó-GO</span></div>
-    <nav class="nav-topo" aria-label="Outros painéis"><a href="index.html">Educação</a><a href="terceiro_setor.html">Terceiro setor</a><a href="juventude.html">Juventude</a><a href="economia.html">Economia</a></nav></div>
+    <nav class="nav-topo" aria-label="Outros painéis"><a href="index.html">Educação</a><a href="terceiro_setor.html">Terceiro setor</a><a href="juventude.html">Juventude</a><a href="economia.html">Economia</a><a href="status_dados.html">Status</a></nav></div>
   <p class="rotulo">Monitor de profissão e renda</p>
   <h1><em>Trabalho</em> e qualificação em Guapó</h1>
   <p>Quem está sendo contratado, com que salário e estudo, e quais profissões dão sinais de falta de gente na região de Goiânia. Um estudo da Igreja Batista Nacional da Paz de Guapó para escolher cursos.</p>
+  <div class="aviso-extracao" role="status"><strong>Snapshot offline:</strong> dados extraídos em <span id="data-extracao"></span> · <a href="status_dados.html">Ver status das fontes</a></div>
 </header></div>
 
 <div class="filtros"><form class="largura" aria-label="Filtros do painel">
@@ -400,6 +403,7 @@ function desenhar() {
 }
 
 $("consulta").textContent = D.consulta.split("-").reverse().join("/");
+$("data-extracao").textContent = $("consulta").textContent;
 $("f-periodo").append(el("option", { value: "24" }, "24 meses"), ...[1, 0].map(i => el("option", { value: i }, intervalo(D.blocos[i]))));
 $("f-setor").append(...SETORES.map(s => el("option", {}, s)));
 for (const campo of ["periodo", "setor", "formacao"]) {

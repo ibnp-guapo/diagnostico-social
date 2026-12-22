@@ -94,16 +94,19 @@ footer li { margin-bottom: 6px; max-width: 80ch; }
 .trilho { display: flex; gap: 2px; margin-top: 6px; }
 .trilho i { display: block; height: 12px; }
 .trilho i:last-of-type { border-radius: 0 4px 4px 0; }
+.aviso-extracao { margin-top: 14px; padding: 10px 14px; border-radius: 14px; background: #fff;
+  border: 1px solid var(--areia); border-left: 4px solid #2f6f5e; font-size: .86rem; color: var(--tinta); }
 </style>
 </head>
 <body>
 <div class="topo"><header class="largura">
   <div class="marca-ibnp"><img src="data:image/png;base64,__LOGO__" width="__LOGO_L__" height="__LOGO_A__" alt="Logo da IBNP: Esta igreja ama você">
     <div><strong>IBNP</strong><span>Guapó-GO</span></div>
-    <nav class="nav-topo" aria-label="Outros painéis"><a href="index.html">Educação</a><a href="terceiro_setor.html">Terceiro setor</a><a href="economia.html">Economia</a><a href="trabalho.html">Trabalho</a></nav></div>
+    <nav class="nav-topo" aria-label="Outros painéis"><a href="index.html">Educação</a><a href="terceiro_setor.html">Terceiro setor</a><a href="economia.html">Economia</a><a href="trabalho.html">Trabalho</a><a href="status_dados.html">Status</a></nav></div>
   <p class="rotulo">Monitor de cultura, lazer e juventude</p>
   <h1><em>Juventude</em> e desertos culturais em Guapó</h1>
   <p>Onde moram os jovens de 12 a 24 anos e quais bairros estão longe de uma praça ou de um espaço esportivo. Um estudo da Igreja Batista Nacional da Paz de Guapó para decidir onde levar oficinas.</p>
+  <div class="aviso-extracao" role="status"><strong>Snapshot offline:</strong> dados extraídos em <span id="data-extracao"></span> · <a href="status_dados.html">Ver status das fontes</a></div>
 </header></div>
 
 <div class="filtros"><form class="largura" aria-label="Filtros do painel">
@@ -325,6 +328,7 @@ $("rural").append(el("div", { class: "rolagem", tabindex: "0", role: "region", "
   el("thead", {}, el("tr", {}, ...["Localidade", "Jovens", "Distância média até praça ou esporte"].map(c => el("th", { scope: "col" }, c)))),
   el("tbody", {}, ...rurais.map(b => el("tr", {}, el("td", {}, b.bairro === "Zona Rural" ? "Demais áreas rurais" : b.bairro), el("td", {}, b.jovens < 1 ? "menos de 1" : inteiro(b.jovens)), el("td", {}, metros(b.distancia))))))));
 $("consulta").textContent = D.consulta.split("-").reverse().join("/");
+$("data-extracao").textContent = $("consulta").textContent;
 $("f-distancia").append(...D.distancias.map(d => el("option", { value: d }, d === 1000 ? "1 km" : `${d} m`)));
 for (const campo of ["nucleo", "distancia", "camada"]) {
   const s = $("f-" + campo);
