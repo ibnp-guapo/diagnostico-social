@@ -1,0 +1,63 @@
+name: Conferir OSCs de Guapó
+
+# Só avisa, por issue e sem nomes, que a lista mudou. O repositório é público:
+# a lista nova é gerada e revisada no computador de quem publica.
+
+on:
+  schedule:
+    - cron: "0 12 20 * *" # dia 20, 9h em Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: conferir-oscs
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Comparar com a Receita
+        id: comparar
+        run: |
+          codigo=0
+          python scripts/atualizar_oscs.py --conferir > resumo.txt || codigo=$?
+          cat resumo.txt
+          case "$codigo" in
+            0) echo "mudou=false" >> "$GITHUB_OUTPUT" ;;
+            3) echo "mudou=true" >> "$GITHUB_OUTPUT" ;;
+            *) exit "$codigo" ;;
+          esac
+
+      - name: Avisar por issue
+        if: steps.comparar.outputs.mudou == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TITULO: Atualizar a lista de OSCs de Guapó
+        run: |
+          {
+            cat resumo.txt
+            echo
+            echo "Para atualizar:"
+            echo "1. Rode \`python scripts/atualizar_oscs.py\`."
+            echo "2. Revise as mudanças com \`git diff dados/oscs_guapo\`. Não publique nomes de pessoas."
+            echo "3. Faça commit e push, e feche esta issue."
+          } > corpo.md
+          aberta=$(gh issue list --state open --limit 200 --json number,title \
+            --jq 'map(select(.title == env.TITULO))[0].number // empty')
+          if [ -n "$aberta" ]; then
+            gh issue comment "$aberta" --body-file corpo.md
+          else
+            gh issue create --title "$TITULO" --body-file corpo.md
+          fi
