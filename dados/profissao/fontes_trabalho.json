@@ -1,0 +1,53 @@
+{
+ "data_da_consulta": "2026-12-22",
+ "blocos": [
+  "2024-11 a 2025-10",
+  "2025-11 a 2026-10"
+ ],
+ "arquivos_do_caged": 72,
+ "regiao": [
+  "Abadia de Goiás",
+  "Aparecida de Goiânia",
+  "Aragoiânia",
+  "Bela Vista de Goiás",
+  "Bonfinópolis",
+  "Brazabrantes",
+  "Caldazinha",
+  "Caturaí",
+  "Goianira",
+  "Goianápolis",
+  "Goiânia",
+  "Guapó",
+  "Hidrolândia",
+  "Inhumas",
+  "Nerópolis",
+  "Nova Veneza",
+  "Santa Bárbara de Goiás",
+  "Santo Antônio de Goiás",
+  "Senador Canedo",
+  "Terezópolis de Goiás",
+  "Trindade"
+ ],
+ "fontes": [
+  {
+   "nome": "MTE, Novo CAGED (série com ajustes)",
+   "url": "ftp://ftp.mtps.gov.br/pdet"
+  },
+  {
+   "nome": "IBGE, municípios da Região Metropolitana de Goiânia",
+   "url": "https://servicodados.ibge.gov.br/api/v1/localidades/regioes-metropolitanas/07701"
+  },
+  {
+   "nome": "IBGE, Censo 2022: força de trabalho (SIDRA 9517)",
+   "url": "https://apisidra.ibge.gov.br/values/t/9517/n1/all/n3/52/n6/5209200,5208707/v/1641/p/2022/c629/32386,32446/c2/all/c86/95251/c1568/all"
+  },
+  {
+   "nome": "IBGE, Censo 2022: instrução (SIDRA 10061)",
+   "url": "https://apisidra.ibge.gov.br/values/t/10061/n1/all/n3/52/n6/5209200,5208707/v/2667/p/2022/c1568/all/c58/100052,100754/c2/6794/c86/95251"
+  },
+  {
+   "nome": "IBGE, Censo 2022: local de trabalho (SIDRA 10329)",
+   "url": "https://apisidra.ibge.gov.br/values/t/10329/n6/5209200/v/13373/p/2022/c469/79176,12167,12188,12190/c2/6794/c386/9680/c2087/79177"
+  }
+ ]
+}

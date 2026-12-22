@@ -1,0 +1,85 @@
+﻿bloco,grande_setor,codigo_grau,grau_instrucao,admissoes,desligamentos,admissoes_com_salario,soma_salarios
+2024-11 a 2025-10,Agropecuária,1,Analfabeto,2,0,2,6072.00
+2024-11 a 2025-10,Agropecuária,2,Até 5ª incompleto,4,3,4,8466.00
+2024-11 a 2025-10,Agropecuária,3,5ª completo fundamental,2,6,2,4400.00
+2024-11 a 2025-10,Agropecuária,4,6ª a 9ª fundamental,8,7,8,16917.00
+2024-11 a 2025-10,Agropecuária,5,Fundamental completo,9,9,9,17008.00
+2024-11 a 2025-10,Agropecuária,6,Médio incompleto,9,7,8,18814.00
+2024-11 a 2025-10,Agropecuária,7,Médio completo,38,22,38,79622.80
+2024-11 a 2025-10,Agropecuária,9,Superior completo,2,2,2,4342.00
+2024-11 a 2025-10,Comércio,2,Até 5ª incompleto,2,0,2,2108.00
+2024-11 a 2025-10,Comércio,3,5ª completo fundamental,2,2,2,4400.00
+2024-11 a 2025-10,Comércio,4,6ª a 9ª fundamental,3,3,3,5135.96
+2024-11 a 2025-10,Comércio,5,Fundamental completo,11,8,11,20498.88
+2024-11 a 2025-10,Comércio,6,Médio incompleto,10,6,10,15750.78
+2024-11 a 2025-10,Comércio,7,Médio completo,141,142,141,237699.80
+2024-11 a 2025-10,Comércio,8,Superior incompleto,2,2,2,3036.00
+2024-11 a 2025-10,Comércio,9,Superior completo,5,4,5,8895.00
+2024-11 a 2025-10,Construção,1,Analfabeto,1,0,1,2000.00
+2024-11 a 2025-10,Construção,2,Até 5ª incompleto,0,2,0,0.00
+2024-11 a 2025-10,Construção,3,5ª completo fundamental,1,4,1,2200.00
+2024-11 a 2025-10,Construção,4,6ª a 9ª fundamental,6,7,6,14938.60
+2024-11 a 2025-10,Construção,5,Fundamental completo,15,31,15,32676.20
+2024-11 a 2025-10,Construção,6,Médio incompleto,12,10,12,25423.40
+2024-11 a 2025-10,Construção,7,Médio completo,61,55,61,146621.87
+2024-11 a 2025-10,Construção,8,Superior incompleto,0,2,0,0.00
+2024-11 a 2025-10,Construção,9,Superior completo,5,1,5,12343.20
+2024-11 a 2025-10,Indústria,1,Analfabeto,2,1,2,3437.00
+2024-11 a 2025-10,Indústria,2,Até 5ª incompleto,3,3,3,8255.98
+2024-11 a 2025-10,Indústria,3,5ª completo fundamental,1,2,1,1560.00
+2024-11 a 2025-10,Indústria,4,6ª a 9ª fundamental,2,5,2,4118.02
+2024-11 a 2025-10,Indústria,5,Fundamental completo,15,19,15,31350.02
+2024-11 a 2025-10,Indústria,6,Médio incompleto,15,16,15,29156.06
+2024-11 a 2025-10,Indústria,7,Médio completo,165,151,165,314184.32
+2024-11 a 2025-10,Indústria,8,Superior incompleto,5,3,5,15786.83
+2024-11 a 2025-10,Indústria,80,Pós-graduação completa,1,0,1,9108.00
+2024-11 a 2025-10,Indústria,9,Superior completo,5,7,5,28839.00
+2024-11 a 2025-10,Serviços,2,Até 5ª incompleto,0,1,0,0.00
+2024-11 a 2025-10,Serviços,3,5ª completo fundamental,1,0,1,1617.96
+2024-11 a 2025-10,Serviços,4,6ª a 9ª fundamental,6,5,6,9836.00
+2024-11 a 2025-10,Serviços,5,Fundamental completo,20,10,20,34367.46
+2024-11 a 2025-10,Serviços,6,Médio incompleto,49,24,49,82386.36
+2024-11 a 2025-10,Serviços,7,Médio completo,186,174,186,326230.66
+2024-11 a 2025-10,Serviços,8,Superior incompleto,6,3,5,9648.60
+2024-11 a 2025-10,Serviços,9,Superior completo,12,6,11,27783.00
+2025-11 a 2026-10,Agropecuária,1,Analfabeto,12,7,12,43255.96
+2025-11 a 2026-10,Agropecuária,2,Até 5ª incompleto,5,1,5,11484.00
+2025-11 a 2026-10,Agropecuária,3,5ª completo fundamental,3,3,3,6521.00
+2025-11 a 2026-10,Agropecuária,4,6ª a 9ª fundamental,6,7,6,15944.50
+2025-11 a 2026-10,Agropecuária,5,Fundamental completo,6,9,5,9739.00
+2025-11 a 2026-10,Agropecuária,6,Médio incompleto,3,10,3,5673.50
+2025-11 a 2026-10,Agropecuária,7,Médio completo,46,33,46,108159.50
+2025-11 a 2026-10,Agropecuária,9,Superior completo,2,1,2,3321.00
+2025-11 a 2026-10,Comércio,2,Até 5ª incompleto,1,1,1,2800.00
+2025-11 a 2026-10,Comércio,3,5ª completo fundamental,0,1,0,0.00
+2025-11 a 2026-10,Comércio,4,6ª a 9ª fundamental,2,5,2,3700.00
+2025-11 a 2026-10,Comércio,5,Fundamental completo,6,5,6,10686.21
+2025-11 a 2026-10,Comércio,6,Médio incompleto,20,9,20,34500.97
+2025-11 a 2026-10,Comércio,7,Médio completo,223,183,223,390382.13
+2025-11 a 2026-10,Comércio,8,Superior incompleto,4,2,4,6428.70
+2025-11 a 2026-10,Comércio,9,Superior completo,5,3,5,9652.25
+2025-11 a 2026-10,Construção,1,Analfabeto,1,0,1,3000.00
+2025-11 a 2026-10,Construção,4,6ª a 9ª fundamental,1,4,1,3000.00
+2025-11 a 2026-10,Construção,5,Fundamental completo,1,7,1,1548.80
+2025-11 a 2026-10,Construção,6,Médio incompleto,6,10,6,20317.60
+2025-11 a 2026-10,Construção,7,Médio completo,24,40,24,61140.20
+2025-11 a 2026-10,Construção,80,Pós-graduação completa,0,1,0,0.00
+2025-11 a 2026-10,Construção,9,Superior completo,0,5,0,0.00
+2025-11 a 2026-10,Indústria,1,Analfabeto,2,1,2,3481.28
+2025-11 a 2026-10,Indústria,2,Até 5ª incompleto,5,5,5,11828.50
+2025-11 a 2026-10,Indústria,3,5ª completo fundamental,3,0,3,8869.22
+2025-11 a 2026-10,Indústria,4,6ª a 9ª fundamental,5,3,5,12831.50
+2025-11 a 2026-10,Indústria,5,Fundamental completo,10,13,10,17624.25
+2025-11 a 2026-10,Indústria,6,Médio incompleto,19,22,19,41274.35
+2025-11 a 2026-10,Indústria,7,Médio completo,148,138,148,302045.51
+2025-11 a 2026-10,Indústria,8,Superior incompleto,4,5,4,10790.00
+2025-11 a 2026-10,Indústria,9,Superior completo,8,7,8,47394.00
+2025-11 a 2026-10,Serviços,2,Até 5ª incompleto,1,0,1,1876.14
+2025-11 a 2026-10,Serviços,3,5ª completo fundamental,2,3,2,3544.70
+2025-11 a 2026-10,Serviços,4,6ª a 9ª fundamental,4,3,4,6873.00
+2025-11 a 2026-10,Serviços,5,Fundamental completo,9,12,8,13008.15
+2025-11 a 2026-10,Serviços,6,Médio incompleto,26,42,26,45264.37
+2025-11 a 2026-10,Serviços,7,Médio completo,224,196,224,428076.41
+2025-11 a 2026-10,Serviços,8,Superior incompleto,8,6,8,16593.98
+2025-11 a 2026-10,Serviços,80,Pós-graduação completa,1,1,1,1621.00
+2025-11 a 2026-10,Serviços,9,Superior completo,13,11,13,29267.00
