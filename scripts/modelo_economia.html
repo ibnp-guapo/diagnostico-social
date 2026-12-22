@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:">
+<meta name="description" content="Setores econômicos predominantes, crescimento e densidade de MEIs, PIB setorial e indicadores de informalidade em Guapó, Goiás.">
+<link rel="icon" href="data:image/png;base64,__ICONE__">
+<title>Setores econômicos e densidade de MEIs em Guapó</title>
+<style>
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 400; src: url(data:font/woff2;base64,__FONTE_400__) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; src: url(data:font/woff2;base64,__FONTE_700__) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 800; src: url(data:font/woff2;base64,__FONTE_800__) format("woff2"); }
+:root {
+  color-scheme: light;
+  --plano: #fbf8f3; --superficie: #fff; --tinta: #111c2d; --tinta2: #56657a;
+  --grade: #ece6dc; --eixo: #c9c0b2; --bairro: #f3ebdd; --areia: #f1d6a7;
+  --vermelho: #b61800; --ferrugem: #a83900; --ocre: #b7791f; --verde: #2f6f5e; --neutro: #94a3b8;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--plano); color: var(--tinta);
+  font: 16px/1.5 "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.largura { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+.topo { background: radial-gradient(circle at 100% 0, rgb(241 214 167 / .55), transparent 420px); }
+.topo header { padding-top: 24px; padding-bottom: 24px; }
+header p { margin: 12px 0 0; max-width: 68ch; color: var(--tinta2); }
+.marca-ibnp { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; margin-bottom: 24px; line-height: 1.25; }
+.marca-esq { display: flex; align-items: center; gap: 14px; }
+.marca-ibnp img { width: 132px; height: auto; padding: 18px; background: #fff; border-radius: 24px;
+  box-shadow: 0 8px 24px rgb(17 28 45 / .08); }
+.marca-ibnp strong { display: block; font-size: 1.25rem; font-weight: 800; }
+.marca-ibnp span { color: var(--tinta2); }
+.nav-topo { display: flex; gap: 14px; flex-wrap: wrap; font-size: .88rem; }
+.rotulo { margin: 0 0 8px; color: var(--ferrugem); font-size: .8rem; font-weight: 700;
+  letter-spacing: .12em; text-transform: uppercase; }
+h1 { margin: 0; max-width: 22ch; font-size: clamp(1.9rem, 5.5vw, 3rem); font-weight: 800; line-height: 1.08;
+  letter-spacing: -.02em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--vermelho); }
+h2 { margin: 0 0 6px; font-size: 1.5rem; font-weight: 800; line-height: 1.2; letter-spacing: -.01em; text-wrap: balance; }
+h3 { margin: 0 0 8px; font-size: 1rem; line-height: 1.4; }
+section { margin: 40px 0; }
+section > p { margin: 0 0 16px; max-width: 74ch; color: var(--tinta2); }
+a { color: var(--vermelho); }
+:focus-visible { outline: 2px solid var(--vermelho); outline-offset: 2px; }
+
+.aviso { margin-top: 20px; padding: 14px 18px; border-radius: 16px; background: #fff;
+  border: 1px solid var(--areia); border-left: 4px solid var(--vermelho); font-size: .9rem; color: var(--tinta); }
+.aviso strong { color: var(--vermelho); }
+
+.filtros { position: sticky; top: 0; z-index: 5; background: var(--plano); border-bottom: 1px solid var(--grade); }
+.filtros form { display: flex; flex-wrap: wrap; gap: 10px; padding: 12px 16px; align-items: end; }
+.filtros label { font-size: .78rem; color: var(--tinta2); flex: 1 1 170px; }
+select, input[type="search"] {
+  display: block; width: 100%; min-height: 42px; margin-top: 3px; padding: 8px 10px;
+  font: inherit; font-size: .92rem; color: var(--tinta); background: var(--superficie);
+  border: 1px solid var(--eixo); border-radius: 12px; }
+
+.grade { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.numeros { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); margin: 0; }
+.cartao { background: var(--superficie); border: 1px solid var(--grade); border-radius: 24px; padding: 20px; min-width: 0; }
+.numeros dt { font-size: .88rem; color: var(--tinta2); }
+.numeros dd { margin: 0; }
+.numeros .valor { font-size: 2.1rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.25; }
+.nota { font-size: .86rem; color: var(--tinta2); margin: 8px 0 0; }
+
+.barra-acoes { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin: 12px 0; }
+button {
+  display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 12px;
+  border: 1px solid var(--eixo); background: var(--superficie); color: var(--tinta);
+  font: inherit; font-size: .86rem; font-weight: 700; cursor: pointer;
+}
+button:hover { background: var(--bairro); }
+
+.legenda { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 10px; padding: 0;
+  list-style: none; font-size: .84rem; color: var(--tinta2); }
+.legenda li { display: flex; align-items: center; gap: 6px; }
+.amostra { display: inline-block; width: 14px; height: 14px; border-radius: 3px; border: 1px solid var(--eixo); }
+
+svg { display: block; width: 100%; overflow: visible; }
+svg text { font-size: 12px; fill: var(--tinta2); }
+svg .forte { fill: var(--tinta); font-weight: 700; }
+.mapa svg { overflow: hidden; border-radius: 12px; background: var(--plano); border: 1px solid var(--grade); }
+
+.rolagem { overflow-x: auto; margin-top: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: .85rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--grade); vertical-align: top; }
+th { font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--tinta2); background: var(--plano); }
+td.num, th.num { text-align: right; white-space: nowrap; }
+
+#dica { position: fixed; z-index: 10; pointer-events: none; max-width: 280px; padding: 8px 12px;
+  background: var(--superficie); border: 1px solid var(--eixo); border-radius: 12px;
+  box-shadow: 0 8px 24px rgb(17 28 45 / .16); font-size: .84rem; }
+#dica[hidden] { display: none; }
+footer { border-top: 1px solid var(--grade); padding: 24px 0 48px; font-size: .88rem; color: var(--tinta2); }
+footer li { margin-bottom: 6px; max-width: 82ch; }
+@media (max-width: 560px) { .cartao { padding: 16px; } }
+@media print { .filtros, .sem-impressao { display: none; } }
+</style>
+</head>
+<body>
+<div class="topo"><header class="largura">
+  <div class="marca-ibnp">
+    <div class="marca-esq">
+      <img src="data:image/png;base64,__LOGO__" width="__LOGO_L__" height="__LOGO_A__" alt="Logo da IBNP: Esta igreja ama você">
+      <div><strong>IBNP</strong><span>Guapó-GO</span></div>
+    </div>
+    <nav class="nav-topo" aria-label="Outros painéis">
+      <a href="index.html">Educação</a>
+      <a href="terceiro_setor.html">Terceiro setor</a>
+      <a href="#secao-renda">PIB &amp; Renda</a>
+      <a href="#secao-informalidade">Informalidade</a>
+    </nav>
+  </div>
+  <p class="rotulo">Monitor de profissão, empregabilidade &amp; renda</p>
+  <h1><em>Vocação econômica</em> e densidade de MEIs em Guapó</h1>
+  <p>Mapeamento agregado das empresas ativas e microempreendedores individuais (MEIs) por atividade econômica (CNAE), evolução das aberturas, geração de renda setorial (PIB/VAB e RAIS) e indicadores secundários de informalidade.</p>
+  <div class="aviso" role="note">
+    <strong>Privacidade (LGPD) e limites:</strong> nenhum CNPJ, nome pessoal, CPF ou endereço individual é armazenado — o painel usa apenas contagens agregadas da Receita Federal. CNPJ ativo não comprova operação efetiva; indicadores da PNAD Contínua referem-se ao estado de Goiás (referência estadual).
+  </div>
+</header></div>
+
+<div class="filtros"><form class="largura" aria-label="Filtros por segmento econômico">
+  <label>Grande setor<select id="f-setor"><option value="">Todos os setores</option></select></label>
+  <label>Enquadramento<select id="f-porte">
+    <option value="todas">Todas as empresas ativas</option>
+    <option value="mei">Somente MEIs ativos</option>
+    <option value="nao_mei">Somente não MEIs ativos</option>
+  </select></label>
+  <label>Buscar atividade (CNAE)<input type="search" id="f-busca" placeholder="Ex.: vestuário, cabeleireiro, transporte..."></label>
+</form></div>
+
+<main class="largura">
+  <noscript><p>Este painel precisa de JavaScript para desenhar os gráficos e mapas.</p></noscript>
+
+  <section aria-labelledby="t-resumo">
+    <h2 id="t-resumo">Resumo econômico</h2>
+    <p id="resumo-recorte" aria-live="polite"></p>
+    <dl class="numeros" id="kpis-eco"></dl>
+  </section>
+
+  <section aria-labelledby="t-setores">
+    <h2 id="t-setores">Empresas ativas e crescimento do MEI</h2>
+    <p>Distribuição por grande setor econômico e evolução histórica anual das aberturas de MEIs versus demais empresas em Guapó (desde 2010).</p>
+    <div class="grade">
+      <div class="cartao"><h3>Distribuição por grande setor</h3><div id="g-setores"></div></div>
+      <div class="cartao"><h3>Aberturas anuais de MEIs (2010–2026)</h3><div id="g-evolucao"></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-cnaes">
+    <div class="barra-acoes">
+      <div>
+        <h2 id="t-cnaes">Principais atividades econômicas (CNAE)</h2>
+        <p class="nota" style="margin:0">Ranking filtrado pelo segmento e enquadramento selecionados acima.</p>
+      </div>
+      <button type="button" id="btn-exportar-cnae" class="sem-impressao">Exportar CNAEs (CSV)</button>
+    </div>
+    <div class="cartao">
+      <div id="g-cnaes"></div>
+      <div class="rolagem" tabindex="0" role="region" aria-label="Tabela de CNAEs em Guapó">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">CNAE</th>
+              <th scope="col">Grande setor</th>
+              <th scope="col" class="num">Ativas</th>
+              <th scope="col" class="num">MEIs ativas</th>
+              <th scope="col" class="num">ME / EPP / Demais</th>
+              <th scope="col" class="num">MEIs inaptas/susp.</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-cnaes"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="secao-renda" aria-labelledby="t-renda">
+    <h2 id="t-renda">Atividades geradoras de renda (PIB/VAB e RAIS)</h2>
+    <p>Composição oficial do Valor Adicionado Bruto (IBGE PIB dos Municípios) combinada com o estoque formal e remuneração média setorial da RAIS em Guapó.</p>
+    <div class="grade">
+      <div class="cartao"><h3 id="h-pib">PIB de Guapó (R$ milhões)</h3><div id="g-pib"></div></div>
+      <div class="cartao"><h3 id="h-vab">Composição do VAB setorial</h3><div id="g-vab"></div></div>
+    </div>
+    <div class="cartao" style="margin-top:16px">
+      <h3 id="h-rais">Emprego formal e remuneração média por setor (RAIS)</h3>
+      <div class="rolagem" id="tab-rais"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-mapa-mei">
+    <h2 id="t-mapa-mei">Densidade territorial de MEIs por bairro</h2>
+    <p>Distribuição agregada de MEIs ativos cadastrados nos dois núcleos urbanos (contornos aproximados IBGE CNEFE 2022). Passe o mouse ou foque no bairro para ver a densidade por 100 endereços.</p>
+    <div class="cartao mapa">
+      <ul class="legenda" aria-label="Legenda de MEIs por bairro">
+        <li><span class="amostra" style="background:#f3ebdd"></span>0 MEIs</li>
+        <li><span class="amostra" style="background:#f1d6a7"></span>1 a 29</li>
+        <li><span class="amostra" style="background:#d99a4e"></span>30 a 99</li>
+        <li><span class="amostra" style="background:#b61800"></span>100 ou mais</li>
+      </ul>
+      <div class="grade" id="mapas-mei"></div>
+      <p class="nota" id="nota-bairros-mei"></p>
+    </div>
+  </section>
+
+  <section id="secao-informalidade" aria-labelledby="t-informalidade">
+    <h2 id="t-informalidade">Informalidade e vulnerabilidade de microempreendedores</h2>
+    <p>Triangulação de dados secundários oficiais: densidade de formalização local (Censo 2022 × RAIS × MEIs ativos), vulnerabilidade cadastral de MEIs (inaptos/suspensos na Receita) e referência estadual da PNAD Contínua em Goiás.</p>
+    <dl class="numeros" id="kpis-informalidade"></dl>
+    <div class="grade" style="margin-top:16px">
+      <div class="cartao">
+        <h3>Vulnerabilidade cadastral de MEIs por setor</h3>
+        <p class="nota" style="margin-top:0">MEIs em situação Inapta ou Suspensa na Receita Federal (frequentemente associada a inadimplência DAS ou omissão de declaração).</p>
+        <div class="rolagem" id="tab-vuln"></div>
+      </div>
+      <div class="cartao">
+        <h3>Referência estadual: informalidade em Goiás (PNAD Contínua)</h3>
+        <p class="nota" id="nota-pnad" style="margin-top:0"></p>
+        <div id="g-pnad"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="largura">
+  <h2>Fontes e notas metodológicas</h2>
+  <ul>
+    <li>Receita Federal (CNPJ) via Minha Receita — consulta em <span id="f-consulta"></span> (base <span id="f-base"></span>). Todos os números são agregados em memória; nenhum registro individual é publicado.</li>
+    <li>IBGE: PIB dos Municípios (SIDRA 5938), Censo Demográfico 2022 (SIDRA 9514) e PNAD Contínua Trimestral — UF Goiás (SIDRA 8529 e 4097).</li>
+    <li>MTE: RAIS Vínculos (estoque ativo em 31/12) ingerida em <code>dados/profissao/rais_estoque.csv</code>.</li>
+  </ul>
+  <p>Igreja Batista Nacional da Paz, Guapó-GO · <a href="https://ibnpguapo.org.br/">ibnpguapo.org.br</a></p>
+</footer>
+<div id="dica" role="status" hidden></div>
+
+<script type="application/json" id="dados">__DADOS__</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("dados").textContent);
+const $ = id => document.getElementById(id);
+const estado = { setor: "", porte: "todas", busca: "" };
+
+const fmtInt = n => Number(n || 0).toLocaleString("pt-BR");
+const fmtDec = (n, d = 1) => n == null ? "N/D" : Number(n).toLocaleString("pt-BR", { minimumFractionDigits: d, maximumFractionDigits: d });
+
+function el(tag, attrs = {}, ...filhos) {
+  const no = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) if (v != null) no.setAttribute(k, v);
+  no.append(...filhos);
+  return no;
+}
+function svg(tag, attrs = {}, texto) {
+  const no = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [k, v] of Object.entries(attrs)) no.setAttribute(k, v);
+  if (texto != null) no.textContent = texto;
+  return no;
+}
+
+const dica = $("dica");
+function mostrarDica(x, y, titulo, linhas) {
+  dica.replaceChildren(el("strong", {}, titulo), ...linhas.map(l => el("div", {}, l)));
+  dica.hidden = false;
+  const r = dica.getBoundingClientRect();
+  dica.style.left = Math.max(8, Math.min(x + 12, innerWidth - r.width - 8)) + "px";
+  dica.style.top = (y - r.height - 12 < 8 ? y + 16 : y - r.height - 12) + "px";
+}
+const esconderDica = () => { dica.hidden = true; };
+function ligarDica(no, titulo, linhas) {
+  no.addEventListener("pointermove", e => mostrarDica(e.clientX, e.clientY, titulo, linhas));
+  no.addEventListener("pointerleave", esconderDica);
+  no.addEventListener("focus", () => { const r = no.getBoundingClientRect(); mostrarDica(r.left + r.width / 2, r.top, titulo, linhas); });
+  no.addEventListener("blur", esconderDica);
+}
+
+function valorMetrica(c) {
+  if (estado.porte === "mei") return c.mei;
+  if (estado.porte === "nao_mei") return c.ativas - c.mei;
+  return c.ativas;
+}
+
+function filtrarCnaes() {
+  const b = estado.busca.trim().toLowerCase();
+  return D.cnaes.filter(c => {
+    if (estado.setor && c.setor !== estado.setor) return false;
+    if (valorMetrica(c) <= 0 && !b) return false;
+    if (b && !`${c.codigo} ${c.descricao} ${c.setor}`.toLowerCase().includes(b)) return false;
+    return true;
+  }).sort((a, b2) => valorMetrica(b2) - valorMetrica(a) || a.codigo.localeCompare(b2.codigo));
+}
+
+function barrasHorizontais(alvo, itens, cor = "var(--tinta)", sufixo = "", limite = 10) {
+  alvo.replaceChildren();
+  if (!itens.length) {
+    alvo.append(el("p", { class: "nota" }, "Sem registros no recorte selecionado."));
+    return;
+  }
+  const vis = itens.slice(0, limite);
+  const max = Math.max(1, ...vis.map(x => x[1]));
+  const L = Math.max(260, alvo.clientWidth || 380);
+  const passo = 38, A = vis.length * passo + 6;
+  const s = svg("svg", { viewBox: `0 0 ${L} ${A}`, role: "img", "aria-label": "Gráfico de barras" });
+  vis.forEach(([rotulo, val], i) => {
+    const y = i * passo;
+    const curto = rotulo.length > 52 ? rotulo.slice(0, 51) + "…" : rotulo;
+    s.append(svg("text", { x: 0, y: y + 12, class: "forte" }, curto));
+    const wMax = Math.max(40, L - 78);
+    const w = Math.max(4, (val / max) * wMax);
+    const r = svg("rect", { x: 0, y: y + 18, width: w.toFixed(1), height: 12, rx: 4, fill: cor });
+    s.append(r);
+    const labelVal = sufixo ? `${fmtDec(val, 1)}${sufixo}` : fmtInt(val);
+    s.append(svg("text", { x: (w + 6).toFixed(1), y: y + 28, class: "forte" }, labelVal));
+    ligarDica(r, rotulo, [labelVal]);
+  });
+  alvo.append(s);
+}
+
+function desenharEvolucao() {
+  const porAno = new Map();
+  for (const e of D.evolucao) {
+    if (estado.setor && e.setor !== estado.setor) continue;
+    const atual = porAno.get(e.ano) || { total: 0, mei: 0 };
+    atual.total += e.aberturas;
+    atual.mei += e.aberturas_mei;
+    porAno.set(e.ano, atual);
+  }
+  const anos = [...porAno.keys()].sort();
+  const alvo = $("g-evolucao");
+  alvo.replaceChildren();
+  if (!anos.length) return;
+  const max = Math.max(1, ...anos.map(a => porAno.get(a).total));
+  const L = 440, A = 210, base = 180;
+  const passo = (L - 36) / anos.length;
+  const s = svg("svg", { viewBox: `0 0 ${L} ${A}`, role: "img", "aria-label": "Evolução anual de aberturas de empresas e MEIs" });
+  anos.forEach((ano, idx) => {
+    const v = porAno.get(ano);
+    const x = 18 + idx * passo;
+    const w = Math.max(6, passo * 0.68);
+    const hTot = (v.total / max) * (base - 24);
+    const hMei = (v.mei / max) * (base - 24);
+    const rTot = svg("rect", { x: x.toFixed(1), y: (base - hTot).toFixed(1), width: w.toFixed(1), height: hTot.toFixed(1), rx: 3, fill: "#d9cfc0" });
+    const rMei = svg("rect", { x: x.toFixed(1), y: (base - hMei).toFixed(1), width: w.toFixed(1), height: hMei.toFixed(1), rx: 3, fill: "var(--tinta)" });
+    ligarDica(rTot, `Ano ${ano}`, [`Total aberturas: ${fmtInt(v.total)}`, `MEIs abertos: ${fmtInt(v.mei)}`]);
+    ligarDica(rMei, `Ano ${ano}`, [`MEIs abertos: ${fmtInt(v.mei)}`, `Total aberturas: ${fmtInt(v.total)}`]);
+    s.append(rTot, rMei);
+    if (idx % 2 === 0 || idx === anos.length - 1) {
+      s.append(svg("text", { x: (x + w / 2).toFixed(1), y: base + 15, "text-anchor": "middle", style: "font-size:10px" }, ano.slice(2)));
+    }
+  });
+  alvo.append(s, el("p", { class: "nota" }, "Barra escura: MEIs abertos no ano · Barra clara: total de aberturas (inclui empresas que depois baixaram)."));
+}
+
+function desenharDinamico() {
+  const cnaes = filtrarCnaes();
+  const ativas = cnaes.reduce((a, c) => a + c.ativas, 0);
+  const meis = cnaes.reduce((a, c) => a + c.mei, 0);
+  const naoMeis = ativas - meis;
+  const pctMei = ativas ? (100 * meis / ativas) : 0;
+  const ultimoPib = D.pib[D.pib.length - 1];
+
+  $("resumo-recorte").textContent = estado.setor
+    ? `Recorte filtrado: setor ${estado.setor} (${fmtInt(cnaes.length)} atividades CNAE).`
+    : `Panorama completo de Guapó - GO (${fmtInt(D.contexto.empresas_ativas)} empresas ativas na base Receita ${D.contexto.base_receita}).`;
+
+  const kpis = [
+    ["Empresas ativas", fmtInt(ativas), `${fmtInt(naoMeis)} não MEIs no recorte`],
+    ["MEIs ativos", fmtInt(meis), `${fmtDec(pctMei)}% das empresas ativas`],
+    ["Densidade de MEIs", fmtDec(D.contexto.mei_por_1000_hab), `MEIs por 1.000 hab. (${fmtDec(D.contexto.mei_por_1000_idade_ativa)} / mil 15–64a)`],
+    ["PIB de Guapó (" + (ultimoPib ? ultimoPib.ano : "-") + ")", ultimoPib ? `R$ ${fmtDec(ultimoPib.pib / 1000, 1)} mi` : "N/D", "IBGE PIB dos Municípios"],
+  ];
+  $("kpis-eco").replaceChildren(...kpis.map(([t, v, n]) =>
+    el("div", { class: "cartao" }, el("dt", {}, t), el("dd", { class: "valor" }, v), el("dd", { class: "nota" }, n))
+  ));
+
+  const porSetor = new Map();
+  for (const c of cnaes) porSetor.set(c.setor, (porSetor.get(c.setor) || 0) + valorMetrica(c));
+  const itensSetor = [...porSetor.entries()].sort((a, b) => b[1] - a[1]);
+  barrasHorizontais($("g-setores"), itensSetor, "var(--ocre)");
+  desenharEvolucao();
+
+  barrasHorizontais($("g-cnaes"), cnaes.slice(0, 10).map(c => [`${c.descricao} (${c.codigo})`, valorMetrica(c)]), "var(--tinta)", "", 10);
+
+  const tbody = $("tbody-cnaes");
+  const topTabela = cnaes.slice(0, 60);
+  if (!topTabela.length) {
+    tbody.replaceChildren(el("tr", {}, el("td", { colspan: 6 }, "Nenhuma atividade encontrada para os filtros.")));
+    return;
+  }
+  tbody.replaceChildren(...topTabela.map(c => el("tr", {},
+    el("td", {}, el("strong", {}, c.descricao), el("div", { class: "nota", style: "margin:2px 0 0" }, `CNAE ${c.codigo}`)),
+    el("td", {}, c.setor),
+    el("td", { class: "num" }, fmtInt(c.ativas)),
+    el("td", { class: "num" }, fmtInt(c.mei)),
+    el("td", { class: "num" }, fmtInt(c.ativas - c.mei)),
+    el("td", { class: "num" }, fmtInt(c.mei_inaptas))
+  )));
+}
+
+function desenharRendaEPIB() {
+  if (D.pib.length) {
+    const ult = D.pib[D.pib.length - 1];
+    $("h-pib").textContent = `Evolução do PIB de Guapó (${D.pib[0].ano}–${ult.ano}, R$ milhões)`;
+    barrasHorizontais($("g-pib"), D.pib.map(p => [String(p.ano), p.pib / 1000]), "var(--verde)", " mi", 10);
+
+    const ultVab = [...D.pib].reverse().find(p => p.serv_priv != null);
+    if (ultVab) {
+      $("h-vab").textContent = `Composição do Valor Adicionado Bruto (${ultVab.ano}, R$ milhões)`;
+      const vabs = [
+        ["Serviços privados (comércio, transportes, etc.)", ultVab.serv_priv / 1000],
+        ["Administração, saúde e educação públicas", ultVab.adm_pub / 1000],
+        ["Indústria e construção", ultVab.ind / 1000],
+        ["Agropecuária", ultVab.agro / 1000],
+        ["Impostos líquidos sobre produtos", ultVab.impostos / 1000],
+      ].sort((a, b) => b[1] - a[1]);
+      barrasHorizontais($("g-vab"), vabs, "var(--ferrugem)", " mi", 6);
+      if (ultVab.ano < ult.ano) {
+        $("g-vab").append(el("p", { class: "nota" }, `O IBGE ainda publica apenas o PIB total para ${ultVab.ano + 1}–${ult.ano}; ${ultVab.ano} é o último ano com VAB setorial aberto na tabela SIDRA 5938.`));
+      }
+    }
+  }
+
+  const tabRais = $("tab-rais");
+  if (!D.rais_setores.length) {
+    tabRais.replaceChildren(el("p", { class: "nota" }, "Base RAIS não carregada."));
+    return;
+  }
+  $("h-rais").textContent = `Emprego formal e remuneração média por setor (RAIS ${D.rais_setores[0].ano})`;
+  tabRais.replaceChildren(el("table", {},
+    el("thead", {}, el("tr", {},
+      el("th", { scope: "col" }, "Grande setor"),
+      el("th", { scope: "col", class: "num" }, "Vínculos ativos (31/12)"),
+      el("th", { scope: "col", class: "num" }, "Remuneração média (R$)"),
+      el("th", { scope: "col", class: "num" }, "Média (SM)")
+    )),
+    el("tbody", {}, ...D.rais_setores.map(r => el("tr", {},
+      el("td", {}, el("strong", {}, r.setor)),
+      el("td", { class: "num" }, fmtInt(r.vinculos)),
+      el("td", { class: "num" }, r.rem_nom != null ? `R$ ${fmtDec(r.rem_nom, 2)}` : "N/D"),
+      el("td", { class: "num" }, r.rem_sm != null ? `${fmtDec(r.rem_sm, 2)} SM` : "N/D")
+    )))
+  ));
+}
+
+function corMei(qtd) {
+  if (qtd >= 100) return "#b61800";
+  if (qtd >= 30) return "#d99a4e";
+  if (qtd >= 1) return "#f1d6a7";
+  return "#f3ebdd";
+}
+
+function desenharMapasBairros() {
+  const alvo = $("mapas-mei");
+  alvo.replaceChildren();
+  const porBairro = new Map(D.bairros.map(b => [b.bairro, b]));
+
+  for (const nucleo of D.nucleos) {
+    const pts = nucleo.bairros.flatMap(b => b.aneis.flat());
+    if (!pts.length) continue;
+    const fator = Math.cos(pts[0][1] * Math.PI / 180);
+    const xs = pts.map(p => p[0] * fator), ys = pts.map(p => -p[1]);
+    const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
+    const L = 440, A = nucleo.nome.startsWith("Sede") ? 310 : 190;
+    const k = Math.min((L - 32) / Math.max(maxX - minX, 0.004), (A - 32) / Math.max(maxY - minY, 0.004));
+    const cx = (minX + maxX) / 2, cy = (minY + maxY) / 2;
+    const proj = ([lon, lat]) => [L / 2 + (lon * fator - cx) * k, A / 2 + (-lat - cy) * k];
+
+    const s = svg("svg", { viewBox: `0 0 ${L} ${A}`, role: "group", "aria-label": `Mapa de MEIs: ${nucleo.nome}` });
+    for (const b of nucleo.bairros) {
+      const info = porBairro.get(b.nome) || { mei: 0, ativas: 0, densidade: null, mei_inaptas: 0 };
+      const d = b.aneis.map(a => "M" + a.map(p => proj(p).map(v => v.toFixed(1)).join(" ")).join("L") + "Z").join("");
+      const path = svg("path", {
+        d, fill: corMei(info.mei), stroke: "var(--superficie)", "stroke-width": 1.5,
+        tabindex: 0, role: "img",
+        "aria-label": `${b.nome}: ${info.mei} MEIs ativos`
+      });
+      ligarDica(path, b.nome, [
+        `${fmtInt(info.mei)} MEIs ativos (${fmtInt(info.ativas)} empresas totais)`,
+        info.densidade != null ? `Densidade: ${fmtDec(info.densidade, 1)} MEIs / 100 endereços` : "",
+        `MEIs inaptos/suspensos: ${fmtInt(info.mei_inaptas)}`
+      ].filter(Boolean));
+      s.append(path);
+      if (info.mei >= 10) {
+        const anel = b.aneis[0].map(proj);
+        const mx = anel.reduce((acc, p) => acc + p[0], 0) / anel.length;
+        const my = anel.reduce((acc, p) => acc + p[1], 0) / anel.length;
+        s.append(svg("text", {
+          x: mx.toFixed(1), y: (my + 4).toFixed(1), "text-anchor": "middle",
+          style: `fill:${info.mei >= 100 ? "#fff" : "#111c2d"};font-weight:800;pointer-events:none;font-size:11px`
+        }, String(info.mei)));
+      }
+    }
+    alvo.append(el("div", {}, el("h3", {}, nucleo.nome), s));
+  }
+
+  const rural = porBairro.get("Zona Rural");
+  const outros = porBairro.get("Não padronizado / Outros");
+  $("nota-bairros-mei").textContent =
+    `Fora dos contornos urbanos: Zona Rural (${fmtInt(rural ? rural.mei : 0)} MEIs ativos) e endereços com bairro não padronizado na Receita (${fmtInt(outros ? outros.mei : 0)} MEIs ativos).`;
+}
+
+function desenharInformalidade() {
+  const c = D.contexto;
+  const pnad = c.pnad_goias;
+  const kpis = [
+    ["Formalizados (RAIS + MEI)", c.formalizados_rais_mais_mei != null ? fmtInt(c.formalizados_rais_mais_mei) : "N/D",
+      c.razao_formalizados_por_idade_ativa_pct != null ? `${fmtDec(c.razao_formalizados_por_idade_ativa_pct)}% da pop. de 15–64 anos (${fmtInt(c.populacao_15_64)})` : ""],
+    ["MEIs inaptos / suspensos", fmtInt(c.mei_inaptas_suspensas), `${fmtDec(c.taxa_inaptidao_mei_pct)}% dos MEIs não baixados (sinal de vulnerabilidade)`],
+    ["MEIs já baixados", fmtInt(c.mei_baixadas), "Histórico de encerramento de microempreendedores"],
+    ["Informalidade em Goiás (PNAD)", `${fmtDec(pnad.taxa_informalidade_pct)}%`, `${pnad.ultimo_trimestre} · referência estadual`],
+  ];
+  $("kpis-informalidade").replaceChildren(...kpis.map(([t, v, n]) =>
+    el("div", { class: "cartao" }, el("dt", {}, t), el("dd", { class: "valor" }, v), el("dd", { class: "nota" }, n))
+  ));
+
+  $("tab-vuln").replaceChildren(el("table", {},
+    el("thead", {}, el("tr", {},
+      el("th", { scope: "col" }, "Grande setor"),
+      el("th", { scope: "col", class: "num" }, "MEIs ativos"),
+      el("th", { scope: "col", class: "num" }, "Inaptos / susp."),
+      el("th", { scope: "col", class: "num" }, "% inaptidão"),
+      el("th", { scope: "col", class: "num" }, "Baixados")
+    )),
+    el("tbody", {}, ...c.vulnerabilidade_por_setor.map(v => el("tr", {},
+      el("td", {}, el("strong", {}, v.grande_setor)),
+      el("td", { class: "num" }, fmtInt(v.mei_ativas)),
+      el("td", { class: "num" }, fmtInt(v.mei_inaptas_suspensas)),
+      el("td", { class: "num" }, `${fmtDec(v.taxa_inaptidao_pct)}%`),
+      el("td", { class: "num" }, fmtInt(v.mei_baixadas))
+    )))
+  ));
+
+  $("nota-pnad").textContent = `${pnad.abrangencia}. Em ${pnad.ultimo_trimestre}, Goiás registrou ${fmtInt(pnad.conta_propria_mil)} mil trabalhadores por conta própria (${fmtDec(pnad.conta_propria_pct)}% dos ocupados) e ${fmtInt(pnad.privado_sem_carteira_mil)} mil no setor privado sem carteira.`;
+  barrasHorizontais(
+    $("g-pnad"),
+    pnad.serie_informalidade.map(s => [s.trimestre, s.taxa_informalidade_pct]),
+    "var(--vermelho)",
+    "%",
+    4
+  );
+}
+
+function escaparCsv(v) {
+  const s = String(v == null ? "" : v);
+  return /[",\n;]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+}
+
+function iniciar() {
+  $("f-consulta").textContent = (D.contexto.data_da_consulta || "").split("-").reverse().join("/");
+  $("f-base").textContent = D.contexto.base_receita || "";
+
+  const setores = [...new Set(D.cnaes.map(c => c.setor))].sort();
+  for (const s of setores) $("f-setor").append(el("option", { value: s }, s));
+
+  $("f-setor").onchange = e => { estado.setor = e.target.value; desenharDinamico(); };
+  $("f-porte").onchange = e => { estado.porte = e.target.value; desenharDinamico(); };
+  $("f-busca").oninput = e => { estado.busca = e.target.value; desenharDinamico(); };
+
+  $("btn-exportar-cnae").onclick = () => {
+    const cols = ["CNAE", "Descrição", "Grande setor", "Ativas", "MEIs ativas", "Não MEIs ativas", "MEIs inaptas/suspensas", "MEIs baixadas"];
+    const linhas = filtrarCnaes().map(c => [c.codigo, c.descricao, c.setor, c.ativas, c.mei, c.ativas - c.mei, c.mei_inaptas, c.mei_baixadas]);
+    const csv = "\uFEFF" + [cols, ...linhas].map(l => l.map(escaparCsv).join(",")).join("\n") + "\n";
+    const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
+    const a = el("a", { download: "empresas-cnae-guapo.csv" });
+    const u = URL.createObjectURL(blob);
+    a.href = u; document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(u), 1000);
+  };
+
+  desenharDinamico();
+  desenharRendaEPIB();
+  desenharMapasBairros();
+  desenharInformalidade();
+  addEventListener("scroll", esconderDica, { passive: true });
+}
+
+iniciar();
+</script>
+</body>
+</html>
