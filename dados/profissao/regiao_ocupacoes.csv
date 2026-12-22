@@ -1,0 +1,711 @@
+﻿bloco,codigo_cbo,ocupacao,admissoes,desligamentos,pedidos_demissao,salario_mediano_admissao,admissoes_guapo
+2024-11 a 2025-10,141205,Gerente de Producao e Operacoes,480,658,125,2857.15,0
+2024-11 a 2025-10,141410,Comerciante Varejista,184,207,68,1588.26,0
+2024-11 a 2025-10,141415,Gerente de Loja e Supermercado,819,1111,276,2354.62,0
+2024-11 a 2025-10,141510,Gerente de Restaurante,249,392,140,2348.98,0
+2024-11 a 2025-10,141615,Gerente de Logistica (Armazenagem e Distribuicao),161,237,52,3000.00,0
+2024-11 a 2025-10,142105,Gerente Administrativo,1601,2029,325,2600.00,7
+2024-11 a 2025-10,142115,Gerente Financeiro,237,298,54,3100.00,1
+2024-11 a 2025-10,142205,Gerente de Recursos Humanos,163,189,49,4000.00,0
+2024-11 a 2025-10,142210,Gerente de Departamento Pessoal,147,220,51,3200.00,0
+2024-11 a 2025-10,142305,Gerente Comercial,1069,1455,313,2642.21,4
+2024-11 a 2025-10,142315,Gerente de Marketing,162,191,47,4000.00,0
+2024-11 a 2025-10,142320,Gerente de Vendas,571,807,171,2500.00,2
+2024-11 a 2025-10,142330,Analista de Negocios (A),643,709,332,3000.00,1
+2024-11 a 2025-10,142335,Analista de Pesquisa de Mercado (A),662,705,275,3000.00,0
+2024-11 a 2025-10,142355,Analista De E-Commerce,88,60,30,2250.00,0
+2024-11 a 2025-10,142360,CBO 142360,46,32,13,2697.40,0
+2024-11 a 2025-10,212405,Analista de Desenvolvimento de Sistemas,563,620,320,4500.00,0
+2024-11 a 2025-10,212410,Analista de Redes e de Comunicacao de Dados,185,210,75,3289.65,0
+2024-11 a 2025-10,212420,Analista de Suporte Computacional,576,491,225,2500.00,0
+2024-11 a 2025-10,214205,Engenheiro Civil,242,302,83,6000.00,0
+2024-11 a 2025-10,221205,Biomédico,418,391,175,3126.38,2
+2024-11 a 2025-10,223405,Farmaceutico,1358,1298,460,4628.11,0
+2024-11 a 2025-10,223505,Enfermeiro,2019,1652,656,3727.43,0
+2024-11 a 2025-10,223605,Fisioterapeuta Geral,418,351,122,3125.48,0
+2024-11 a 2025-10,223710,Nutricionista,290,258,117,3905.67,0
+2024-11 a 2025-10,224105,Avaliador Fisico,106,77,48,2932.60,0
+2024-11 a 2025-10,224120,Preparador Fisico,521,491,259,2250.00,1
+2024-11 a 2025-10,224140,Profissional De Educação Física Na Saúde,217,132,69,2761.60,0
+2024-11 a 2025-10,231105,Professor de Nivel Superior na Educacao Infantil (Quatro a Seis Anos),427,450,179,2238.00,0
+2024-11 a 2025-10,231110,Professor de Nivel Superior na Educacao Infantil (Zero a Tres Anos),150,142,65,2331.25,4
+2024-11 a 2025-10,231205,Professor da Educacao de Jovens e Adultos do Ensino Fundamental (Primeira a Quarta Serie),437,439,186,2043.00,1
+2024-11 a 2025-10,231210,Professor de Nivel Superior do Ensino Fundamental (Primeira a Quarta Serie),548,586,245,2125.00,0
+2024-11 a 2025-10,232115,Professor de Disciplinas Pedagogicas no Ensino Medio,142,142,69,1875.00,0
+2024-11 a 2025-10,233210,Instrutor de Aprendizagem e Treinamento Industrial,265,157,74,5216.00,0
+2024-11 a 2025-10,233215,Professor de Aprendizagem e Treinamento Comercial,90,99,33,3337.39,0
+2024-11 a 2025-10,234505,Professor de Ensino Superior na Area de Didatica,511,460,202,2230.29,0
+2024-11 a 2025-10,234510,Professor de Ensino Superior na Area de Orientacao Educacional,452,340,163,958.25,0
+2024-11 a 2025-10,234520,Professor de Ensino Superior na Area de Pratica de Ensino,94,198,65,2312.35,0
+2024-11 a 2025-10,234616,Professor de Lingua Inglesa,175,162,84,2267.85,0
+2024-11 a 2025-10,239405,Coordenador Pedagogico,293,313,127,2514.25,1
+2024-11 a 2025-10,239410,Orientador Educacional,213,216,99,2500.00,0
+2024-11 a 2025-10,239415,Pedagogo,278,255,98,2235.96,0
+2024-11 a 2025-10,241005,Advogado,366,483,191,3000.00,0
+2024-11 a 2025-10,241040,Consultor Juridico,197,210,78,2500.00,0
+2024-11 a 2025-10,251215,Economista Financeiro,149,139,56,3306.29,0
+2024-11 a 2025-10,251510,Psicologo Clinico,129,124,45,3193.71,0
+2024-11 a 2025-10,251530,Psicologo Social,25,20,9,3977.25,0
+2024-11 a 2025-10,251605,Assistente Social,182,158,57,2995.76,0
+2024-11 a 2025-10,252105,Administrador,1412,1288,478,3041.63,1
+2024-11 a 2025-10,252205,Auditor (Contadores e Afins),114,140,73,3459.16,0
+2024-11 a 2025-10,252210,Contador,1004,1208,479,3600.00,0
+2024-11 a 2025-10,252305,Secretaria Executiva,1271,1256,359,1700.00,3
+2024-11 a 2025-10,252405,Analista de Recursos Humanos,1049,1016,380,3300.00,0
+2024-11 a 2025-10,252545,Analista Financeiro (Instituicoes Financeiras),637,641,227,3000.00,0
+2024-11 a 2025-10,252705,Analista de Pcp (Programacao e Controle da Producao),101,82,36,3600.00,0
+2024-11 a 2025-10,252715,Analista de Logistica,198,192,69,2748.43,0
+2024-11 a 2025-10,253110,Redator de Publicidade,105,105,51,2200.00,0
+2024-11 a 2025-10,253215,Gerente de Contas - Pessoa Fisica e Juridica,184,219,92,6553.84,0
+2024-11 a 2025-10,253405,Analista De Mídias Sociais,288,306,122,2180.09,1
+2024-11 a 2025-10,262410,Desenhista Industrial Grafico (Designer Grafico),322,338,118,2619.00,0
+2024-11 a 2025-10,271105,Chefe de Cozinha (Desativado em 2010),225,308,98,2500.00,0
+2024-11 a 2025-10,300305,Tecnico em Eletromecanica,138,138,53,2200.00,1
+2024-11 a 2025-10,301110,Tecnico de Laboratorio de Analises Fisico-Quimicas (Materiais de Construcao),323,319,71,2459.63,0
+2024-11 a 2025-10,312105,Tecnico de Obras Civis,600,599,217,2800.00,0
+2024-11 a 2025-10,312320,Topografo,296,334,53,2500.00,0
+2024-11 a 2025-10,313105,Eletrotecnico,208,255,86,2768.08,0
+2024-11 a 2025-10,313130,Tecnico Eletricista,94,82,31,2641.36,0
+2024-11 a 2025-10,313205,Tecnico de Manutencao Eletronica,125,138,41,2368.31,0
+2024-11 a 2025-10,313215,Tecnico Eletronico,262,218,88,1800.00,0
+2024-11 a 2025-10,313220,Tecnico em Manutencao de Equipamentos de Informatica,235,264,90,2000.00,0
+2024-11 a 2025-10,313310,Tecnico de Rede (Telecomunicacoes),198,196,56,1858.39,0
+2024-11 a 2025-10,313315,Tecnico de Telecomunicacoes (Telefonia),99,108,39,1665.36,0
+2024-11 a 2025-10,314110,Tecnico Mecanico,153,147,65,2195.49,0
+2024-11 a 2025-10,314115,"Tecnico Mecanico (Calefacao, Ventilacao e Refrigeracao)",210,177,63,1821.60,0
+2024-11 a 2025-10,314410,Tecnico em Manutencao de Maquinas,164,169,55,2204.34,1
+2024-11 a 2025-10,317110,Programador de Sistemas de Informacao,394,409,190,3000.00,0
+2024-11 a 2025-10,317205,Operador de Computador (Inclusive Microcomputador),255,192,76,1650.00,0
+2024-11 a 2025-10,317210,Tecnico de Apoio ao Usuario de Informatica (Helpdesk),879,705,314,1937.91,0
+2024-11 a 2025-10,318405,Desenhista Tecnico (Artes Graficas),134,131,40,2000.00,0
+2024-11 a 2025-10,322130,Esteticista,253,214,98,2212.00,0
+2024-11 a 2025-10,322205,Tecnico de Enfermagem,5178,4425,1728,1839.60,0
+2024-11 a 2025-10,322225,Instrumentador Cirurgico,126,89,37,2322.20,0
+2024-11 a 2025-10,322230,Auxiliar de Enfermagem,400,339,186,1800.00,0
+2024-11 a 2025-10,322405,Tecnico em Saude Bucal,128,140,58,1699.78,0
+2024-11 a 2025-10,322415,Auxiliar em Saude Bucal,785,773,261,1592.00,2
+2024-11 a 2025-10,324205,Tecnico em Patologia Clinica,399,398,209,2269.23,1
+2024-11 a 2025-10,325105,Auxiliar Tecnico em Laboratorio de Farmacia,192,153,85,1518.00,0
+2024-11 a 2025-10,331105,Professor de Nivel Medio na Educacao Infantil,230,209,83,1992.60,0
+2024-11 a 2025-10,331110,Auxiliar de Desenvolvimento Infantil,1020,817,441,1800.00,1
+2024-11 a 2025-10,331205,Professor de Nivel Medio no Ensino Fundamental,223,195,96,1878.15,0
+2024-11 a 2025-10,333110,Instrutor de Cursos Livres,273,252,137,1902.51,1
+2024-11 a 2025-10,333115,Professores de Cursos Livres,411,209,112,504.00,0
+2024-11 a 2025-10,334105,Inspetor de Alunos de Escola Privada,420,324,173,1843.91,0
+2024-11 a 2025-10,342125,Tecnólogo em Logistica de Transporte,360,399,155,2287.30,0
+2024-11 a 2025-10,342305,Chefe de Servico de Transporte Rodoviario (Passageiros e Cargas),72,102,39,2169.72,0
+2024-11 a 2025-10,342310,Inspetor de Servicos de Transportes Rodoviarios (Passageiros e Cargas),114,77,27,1808.42,0
+2024-11 a 2025-10,342315,Supervisor de Carga e Descarga,108,162,46,2533.14,0
+2024-11 a 2025-10,351405,Escrevente,194,192,49,3007.53,0
+2024-11 a 2025-10,351430,Auxiliar de Servicos Juridicos,598,578,296,1975.08,0
+2024-11 a 2025-10,351505,Tecnico em Secretariado,232,232,66,1801.62,0
+2024-11 a 2025-10,351605,Tecnico em Seguranca no Trabalho,1361,1353,418,3500.00,4
+2024-11 a 2025-10,352205,Agente de Defesa Ambiental,152,124,47,2814.00,0
+2024-11 a 2025-10,354120,Agente de Vendas de Servicos,1606,1517,682,1700.00,2
+2024-11 a 2025-10,354125,Assistente de Vendas,3575,3286,1483,1612.82,5
+2024-11 a 2025-10,354130,Promotor de Vendas Especializado,560,508,247,1742.40,0
+2024-11 a 2025-10,354135,Tecnico de Vendas,256,274,139,3054.00,0
+2024-11 a 2025-10,354140,Tecnico em Atendimento e Vendas,301,240,111,1949.00,0
+2024-11 a 2025-10,354145,Vendedor Pracista,830,810,314,1518.00,0
+2024-11 a 2025-10,354150,Propagandista de Produtos Famaceuticos,288,231,110,7282.00,0
+2024-11 a 2025-10,354205,Comprador,572,626,228,3200.00,0
+2024-11 a 2025-10,354815,Agente de Viagem,103,102,48,1633.97,0
+2024-11 a 2025-10,354820,Organizador de Evento,140,72,19,1600.00,0
+2024-11 a 2025-10,371410,Recreador,580,578,224,1631.00,0
+2024-11 a 2025-10,377110,Atleta Profissional de Futebol,339,273,59,2000.00,25
+2024-11 a 2025-10,391115,Controlador de Entrada e Saida,182,206,89,1710.86,0
+2024-11 a 2025-10,391125,Tecnico de Planejamento de Producao,153,200,82,2529.54,0
+2024-11 a 2025-10,391205,Inspetor de Qualidade,488,491,170,2294.53,0
+2024-11 a 2025-10,391210,Tecnico de Garantia da Qualidade,390,414,175,2856.19,1
+2024-11 a 2025-10,391215,Operador de Inspecao de Qualidade,217,221,91,1841.67,0
+2024-11 a 2025-10,410105,Supervisor Administrativo,1602,2573,742,2737.64,0
+2024-11 a 2025-10,410205,Supervisor de Almoxarifado,176,219,61,3000.00,0
+2024-11 a 2025-10,410240,Supervisor de Logistica,217,307,90,3284.04,1
+2024-11 a 2025-10,411005,"Auxiliar de Escritorio, em Geral",19174,16620,7121,1518.00,12
+2024-11 a 2025-10,411010,Assistente Administrativo,18578,16405,6228,1780.00,15
+2024-11 a 2025-10,411025,Auxiliar de Cartorio,349,281,113,2000.00,5
+2024-11 a 2025-10,411030,Auxiliar de Pessoal,971,909,366,1859.53,1
+2024-11 a 2025-10,412205,Continuo,1308,1243,604,1518.00,0
+2024-11 a 2025-10,413105,Analista de Folha de Pagamento,524,522,221,3344.38,0
+2024-11 a 2025-10,413110,Auxiliar de Contabilidade,2622,2408,1002,2000.00,1
+2024-11 a 2025-10,413115,Auxiliar de Faturamento,669,738,277,2032.47,0
+2024-11 a 2025-10,413205,Atendente de Agencia,330,238,105,1595.30,0
+2024-11 a 2025-10,413210,Caixa de Banco,170,144,48,2282.20,0
+2024-11 a 2025-10,414105,Almoxarife,5763,5442,2071,1728.65,10
+2024-11 a 2025-10,414110,Armazenista,2253,2012,923,1663.00,2
+2024-11 a 2025-10,414115,Balanceiro,115,110,48,1874.91,2
+2024-11 a 2025-10,414120,Conferente Mercadoria (Exceto Carga e Descarga),391,561,189,1800.00,1
+2024-11 a 2025-10,414125,Estoquista,6129,5186,2194,1612.86,2
+2024-11 a 2025-10,414135,Expedidor de Mercadorias,1449,1404,558,1648.95,0
+2024-11 a 2025-10,414140,Auxiliar de Logistica,5520,4634,2171,1683.20,0
+2024-11 a 2025-10,414205,Apontador de Mao-De-Obra,502,439,79,2148.77,0
+2024-11 a 2025-10,414210,Apontador de Producao,415,445,139,1821.60,0
+2024-11 a 2025-10,414215,Conferente de Carga e Descarga,1311,1775,550,1831.49,0
+2024-11 a 2025-10,420135,Supervisor de Telemarketing e Atendimento,209,336,88,2401.20,0
+2024-11 a 2025-10,421105,Atendente Comercial (Agencia Postal),777,703,363,1550.00,0
+2024-11 a 2025-10,421115,Bilheteiro no Servico de Diversoes,74,75,34,1600.00,0
+2024-11 a 2025-10,421125,Operador de Caixa,16947,16225,7841,1575.00,20
+2024-11 a 2025-10,421305,Cobrador Externo,137,143,44,1579.76,0
+2024-11 a 2025-10,421310,Cobrador Interno,481,503,173,1703.35,0
+2024-11 a 2025-10,422105,"Recepcionista, em Geral",9069,8224,3550,1601.55,16
+2024-11 a 2025-10,422110,Recepcionista de Consultorio Medico ou Dentario,1890,1666,761,1591.93,0
+2024-11 a 2025-10,422120,Recepcionista de Hotel,389,382,126,1658.00,0
+2024-11 a 2025-10,422205,Telefonista,381,389,126,1700.00,0
+2024-11 a 2025-10,422305,Operador de Telemarketing Ativo,782,612,301,1520.00,0
+2024-11 a 2025-10,422310,Operador de Telemarketing Ativo e Receptivo,2807,3022,1942,1518.00,0
+2024-11 a 2025-10,422315,Operador de Telemarketing Receptivo,903,817,320,1612.11,0
+2024-11 a 2025-10,422320,Operador de Telemarketing Tecnico,103,132,45,1812.60,0
+2024-11 a 2025-10,423115,CBO 423115,131,99,51,1600.00,0
+2024-11 a 2025-10,511205,Fiscal de Transportes Coletivos (Exceto Trem),253,194,103,1518.00,0
+2024-11 a 2025-10,512105,Empregado Domestico nos Servicos Gerais,426,353,127,1600.00,3
+2024-11 a 2025-10,513205,Cozinheiro Geral,3543,3666,1389,1762.00,8
+2024-11 a 2025-10,513215,Cozinheiro Industrial,115,119,42,1843.87,0
+2024-11 a 2025-10,513315,Camareiro de Hotel,1038,947,350,1600.00,2
+2024-11 a 2025-10,513405,Garcom,3735,3620,1107,1635.87,2
+2024-11 a 2025-10,513415,Cumim,970,733,351,1635.87,0
+2024-11 a 2025-10,513420,Barman,764,749,324,1635.87,0
+2024-11 a 2025-10,513425,Copeiro,1421,1395,550,1601.55,11
+2024-11 a 2025-10,513430,Copeiro de Hospital,270,285,148,1562.91,0
+2024-11 a 2025-10,513435,Atendente de Lanchonete,10341,9611,4953,1576.26,20
+2024-11 a 2025-10,513440,Barista,185,163,77,1607.00,0
+2024-11 a 2025-10,513505,Auxiliar nos Serviços de Alimentação,10159,9251,4029,1635.87,9
+2024-11 a 2025-10,513605,Churrasqueiro,548,569,203,1800.00,1
+2024-11 a 2025-10,513610,Pizzaiolo,210,220,85,1850.12,0
+2024-11 a 2025-10,513615,Sushiman,245,255,110,2000.00,0
+2024-11 a 2025-10,514110,Garagista,559,547,249,1635.00,0
+2024-11 a 2025-10,514120,Zelador de Edificio,982,973,366,1964.57,0
+2024-11 a 2025-10,514205,Coletor de Lixo Domiciliar,1566,1404,431,1840.00,0
+2024-11 a 2025-10,514215,Varredor de Rua,772,596,145,1601.55,0
+2024-11 a 2025-10,514225,Trabalhador de Servicos de Limpeza e Conservacao de Areas Publicas,5164,5217,2152,1601.55,4
+2024-11 a 2025-10,514310,Auxiliar de Manutenção Predial,1194,1136,392,1720.40,0
+2024-11 a 2025-10,514320,Faxineiro (Desativado em 2010),30004,26937,11740,1601.55,38
+2024-11 a 2025-10,514325,Trabalhador da Manutenção de Edificações,2238,2134,702,1619.27,5
+2024-11 a 2025-10,515110,Atendente de Enfermagem,536,438,162,1800.00,0
+2024-11 a 2025-10,515205,Auxiliar de Banco de Sangue,94,71,22,1994.95,0
+2024-11 a 2025-10,515210,Auxiliar de Farmacia de Manipulacao,791,613,324,1890.96,2
+2024-11 a 2025-10,515215,Auxiliar de Laboratorio de Analises Clinicas,525,438,225,1862.42,0
+2024-11 a 2025-10,515225,Auxiliar de Producao Farmaceutica,777,656,294,1650.88,0
+2024-11 a 2025-10,515305,Educador Social,94,60,25,1971.17,0
+2024-11 a 2025-10,516210,Cuidador de Idosos,580,500,247,1604.70,0
+2024-11 a 2025-10,516220,Cuidador em Saúde,241,155,94,1609.13,0
+2024-11 a 2025-10,516310,Lavador de Roupas a Maquina,67,80,35,1563.00,0
+2024-11 a 2025-10,516345,Auxiliar de Lavanderia,654,672,251,1545.00,1
+2024-11 a 2025-10,516505,Agente Funerario,130,107,33,1667.00,0
+2024-11 a 2025-10,517110,Bombeiro Civil,152,152,32,2144.55,0
+2024-11 a 2025-10,517330,Vigilante,6285,5881,2251,2000.00,3
+2024-11 a 2025-10,517410,Porteiro de Edificios,6184,6084,3042,1768.08,3
+2024-11 a 2025-10,517415,Porteiro de Locais de Diversao,210,222,67,1606.00,0
+2024-11 a 2025-10,517420,Vigia,1472,1545,422,1768.08,3
+2024-11 a 2025-10,517425,Fiscal de Loja,1161,1191,625,1750.00,0
+2024-11 a 2025-10,519105,Ciclista Mensageiro,110,124,36,1518.00,0
+2024-11 a 2025-10,519110,Motociclista no Transporte de Documentos e Pequenos Volumes,4689,4633,1646,1518.00,5
+2024-11 a 2025-10,519115,Mototaxista,105,103,44,1518.00,0
+2024-11 a 2025-10,519315,Banhista de Animais Domesticos,188,187,87,1612.82,0
+2024-11 a 2025-10,519320,Tosador de Animais Domesticos,193,210,75,1612.82,0
+2024-11 a 2025-10,519910,Controlador de Pragas,169,161,60,1749.32,0
+2024-11 a 2025-10,519925,Guardador de Veiculos,128,110,32,1627.50,0
+2024-11 a 2025-10,519935,Lavador de Veiculos,1439,1330,538,1587.00,0
+2024-11 a 2025-10,519940,Leiturista,592,561,189,1794.54,0
+2024-11 a 2025-10,520110,Supervisor de Vendas Comercial,802,1102,303,2684.60,1
+2024-11 a 2025-10,521105,Vendedor em Comercio Atacadista,2416,2489,990,1518.00,0
+2024-11 a 2025-10,521110,Vendedor de Comercio Varejista,23021,23084,9468,1518.00,7
+2024-11 a 2025-10,521115,Promotor de Vendas,3345,3013,1389,1613.00,0
+2024-11 a 2025-10,521120,Demonstrador de Mercadorias,239,219,108,1612.73,0
+2024-11 a 2025-10,521125,Repositor de Mercadorias,9234,8434,4203,1600.00,28
+2024-11 a 2025-10,521130,Atendente de Farmacia - Balconista,2272,1981,1121,1706.10,7
+2024-11 a 2025-10,521135,Frentista,5720,5193,2008,1518.00,35
+2024-11 a 2025-10,521140,Atendente de Lojas e Mercados,11753,10725,5178,1600.00,32
+2024-11 a 2025-10,523110,Instalador de Som e Acessorios de Veiculos,137,132,35,1612.82,0
+2024-11 a 2025-10,524105,Vendedor em Domicilio,939,873,344,1520.00,1
+2024-11 a 2025-10,621005,Trabalhador Agropecuario em Geral,1074,1153,345,1670.00,29
+2024-11 a 2025-10,622005,Caseiro (Agricultura),170,176,44,2000.00,4
+2024-11 a 2025-10,622010,Jardineiro,1023,1056,320,1805.59,5
+2024-11 a 2025-10,622015,Trabalhador na Producao de Mudas e Sementes,125,123,37,1700.00,0
+2024-11 a 2025-10,622020,Trabalhador Volante da Agricultura,323,316,58,2117.55,1
+2024-11 a 2025-10,622505,Trabalhador no Cultivo de Arvores Frutiferas,213,197,85,6.90,0
+2024-11 a 2025-10,623110,Trabalhador da Pecuaria (Bovinos Corte),234,229,59,2151.20,10
+2024-11 a 2025-10,623115,Trabalhador da Pecuaria (Bovinos Leite),118,131,43,2012.00,4
+2024-11 a 2025-10,623310,Trabalhador da Avicultura de Postura,392,378,170,1518.00,0
+2024-11 a 2025-10,641010,Operador de Maquinas de Beneficiamento de Produtos Agricolas,175,207,69,2300.00,0
+2024-11 a 2025-10,641015,Tratorista Agricola,233,318,82,2315.56,4
+2024-11 a 2025-10,710205,Mestre (Construcao Civil),1396,1591,245,4000.00,4
+2024-11 a 2025-10,711105,Amostrador de Minerios,228,170,41,2133.00,0
+2024-11 a 2025-10,711320,Sondador de Pocos (Exceto de Petroleo e Gas),128,118,49,1891.97,0
+2024-11 a 2025-10,715110,Operador de Compactadora de Solos,382,424,60,2305.60,0
+2024-11 a 2025-10,715115,Operador de Escavadeira,628,671,133,3500.00,13
+2024-11 a 2025-10,715125,Operador de Maquinas de Construcao Civil e Mineracao,994,974,207,2524.28,3
+2024-11 a 2025-10,715130,Operador de Motoniveladora,253,288,51,4700.00,0
+2024-11 a 2025-10,715135,Operador de Pa Carregadeira,250,219,59,2616.84,1
+2024-11 a 2025-10,715140,"Operador de Pavimentadora (Asfalto, Concreto e Materiais Similares)",190,174,19,2600.00,0
+2024-11 a 2025-10,715205,Calceteiro,100,102,11,2305.60,0
+2024-11 a 2025-10,715210,Pedreiro,8977,8742,2425,2369.40,23
+2024-11 a 2025-10,715230,Pedreiro de Edificacoes,895,778,343,2369.40,1
+2024-11 a 2025-10,715305,Armador de Estrutura de Concreto,620,650,113,2369.40,0
+2024-11 a 2025-10,715315,Armador de Estrutura de Concreto Armado,1299,1351,252,2369.40,0
+2024-11 a 2025-10,715405,Operador de Betoneira,129,222,35,1795.30,0
+2024-11 a 2025-10,715505,Carpinteiro,1915,2109,488,2369.40,2
+2024-11 a 2025-10,715525,Carpinteiro de Obras,830,779,160,2369.40,0
+2024-11 a 2025-10,715545,Montador de Andaimes (Edificacoes),249,229,56,2542.84,0
+2024-11 a 2025-10,715610,Eletricista de Instalacoes (Edificios),424,485,111,2369.40,0
+2024-11 a 2025-10,715615,Eletricista de Instalacoes,1972,1929,569,2335.00,5
+2024-11 a 2025-10,715705,Aplicador de Asfalto Impermeabilizante (Coberturas),179,151,40,2000.00,0
+2024-11 a 2025-10,716305,Vidraceiro,124,109,27,1700.00,1
+2024-11 a 2025-10,716405,Gesseiro,1222,999,448,2369.40,0
+2024-11 a 2025-10,716510,Ladrilheiro,552,469,288,2369.40,2
+2024-11 a 2025-10,716610,Pintor de Obras,2824,2536,834,2369.40,14
+2024-11 a 2025-10,717020,Servente de Obras,20640,18011,5356,1548.80,34
+2024-11 a 2025-10,721215,Operador de Maquinas-Ferramenta Convencionais,385,376,118,1939.50,5
+2024-11 a 2025-10,723315,Pintor de Estruturas Metalicas,226,209,48,2400.00,0
+2024-11 a 2025-10,723330,"Pintor, a Pistola (Exceto Obras e Estruturas Metalicas)",103,98,33,2315.00,0
+2024-11 a 2025-10,724110,Encanador,1157,1049,209,2369.40,0
+2024-11 a 2025-10,724115,Instalador de Tubulacoes,307,263,80,2031.00,0
+2024-11 a 2025-10,724205,Montador de Estruturas Metalicas,1267,1315,344,2369.40,9
+2024-11 a 2025-10,724220,Preparador de Estruturas Metalicas,795,680,245,1821.60,1
+2024-11 a 2025-10,724315,Soldador,1553,1564,481,2575.75,2
+2024-11 a 2025-10,724410,Caldeireiro (Chapas de Ferro e Aco),129,126,27,2839.29,0
+2024-11 a 2025-10,724440,Serralheiro,1082,1042,343,1915.69,0
+2024-11 a 2025-10,724510,Operador de Maquina de Dobrar Chapas,101,128,40,1944.00,0
+2024-11 a 2025-10,725010,Ajustador Mecanico,133,113,42,1905.11,0
+2024-11 a 2025-10,725105,"Montador de Maquinas, Motores e Acessorios (Montagem em Serie)",312,290,96,1821.60,0
+2024-11 a 2025-10,725205,Montador de Maquinas,210,215,61,1859.00,0
+2024-11 a 2025-10,725705,Mecanico de Refrigeracao,258,225,83,1821.60,0
+2024-11 a 2025-10,731115,Montador de Equipamentos Eletricos (Instrumentos de Medicao),101,81,21,2650.00,0
+2024-11 a 2025-10,731135,Montador de Equipamentos Eletricos,227,191,50,1876.25,0
+2024-11 a 2025-10,731205,"Montador de Equipamentos Eletronicos (Estacao de Radio, Tv e Equipamentos de Radar)",222,156,71,1726.23,0
+2024-11 a 2025-10,731320,Instalador-Reparador de Linhas e Aparelhos de Telecomunicacoes,130,163,48,1622.54,1
+2024-11 a 2025-10,731325,Instalador-Reparador de Redes e Cabos Telefonicos,218,164,85,1600.00,0
+2024-11 a 2025-10,732120,Instalador de Linhas Eletricas de Alta e Baixa - Tensao (Rede Aerea e Subterranea),2432,2579,637,2357.39,0
+2024-11 a 2025-10,732130,Instalador-Reparador de Redes Telefonicas e de Comunicacao de Dados,418,523,142,1700.00,0
+2024-11 a 2025-10,762005,Trabalhador Polivalente do Curtimento de Couros e Peles,222,209,101,1528.27,0
+2024-11 a 2025-10,762205,Curtidor (Couros e Peles),261,204,82,1518.00,0
+2024-11 a 2025-10,763010,Costureira de Pecas Sob Encomenda,313,308,100,1698.08,0
+2024-11 a 2025-10,763015,Costureira de Reparacao de Roupas,175,169,52,1654.00,0
+2024-11 a 2025-10,763105,Auxiliar de Corte (Preparacao da Confeccao de Roupas),500,430,154,1556.00,1
+2024-11 a 2025-10,763110,Cortador de Roupas,228,231,52,2000.00,0
+2024-11 a 2025-10,763125,Ajudante de Confecção,1324,1179,454,1547.50,1
+2024-11 a 2025-10,763210,Costureiro na Confeccao em Serie,1165,1286,413,1665.00,5
+2024-11 a 2025-10,763215,"Costureiro, a Maquina na Confeccao em Serie",759,755,298,1700.47,0
+2024-11 a 2025-10,763310,"Bordador, À Maquina",135,124,45,1750.00,0
+2024-11 a 2025-10,763320,Operador de Maquina de Costura de Acabamento,157,156,56,1518.00,0
+2024-11 a 2025-10,765235,Estofador de Moveis,119,145,51,1811.78,0
+2024-11 a 2025-10,766205,Impressor (Serigrafia),146,188,42,1613.49,0
+2024-11 a 2025-10,766230,Impressor Digital,66,51,12,1892.99,0
+2024-11 a 2025-10,766315,Operador de Acabamento (Industria Grafica),166,181,60,1624.65,1
+2024-11 a 2025-10,771105,Marceneiro,768,742,250,1869.00,4
+2024-11 a 2025-10,774105,Montador de Moveis e Artefatos de Madeira,372,432,129,1915.00,1
+2024-11 a 2025-10,782145,Sinaleiro (Ponte-Rolante),139,167,41,1674.20,0
+2024-11 a 2025-10,782205,Guincheiro (Construcao Civil),113,166,25,1715.87,0
+2024-11 a 2025-10,782210,Operador de Docagem,160,93,51,1519.70,0
+2024-11 a 2025-10,782220,Operador de Empilhadeira,982,1235,372,2182.29,3
+2024-11 a 2025-10,782305,Motorista de Carro de Passeio,1706,1508,396,2000.00,2
+2024-11 a 2025-10,782310,Motorista de Furgao ou Veiculo Similar,2641,2231,655,2000.00,5
+2024-11 a 2025-10,782405,Motorista de Onibus Rodoviario,862,967,297,2450.00,0
+2024-11 a 2025-10,782410,Motorista de Onibus Urbano,1220,1131,519,1841.77,0
+2024-11 a 2025-10,782510,Motorista de Caminhao (Rotas Regionais e Internacionais),10747,10391,3554,1985.36,41
+2024-11 a 2025-10,782515,Motorista Operacional de Guincho,423,460,124,2382.89,3
+2024-11 a 2025-10,783105,Agente de Patio,197,139,52,1635.44,0
+2024-11 a 2025-10,783210,Carregador (Armazem),2303,2076,955,1613.00,0
+2024-11 a 2025-10,783215,Carregador (Veiculos de Transportes Terrestres),2640,2255,916,1600.00,0
+2024-11 a 2025-10,783225,Ajudante de Motorista,4695,4236,1594,1538.00,12
+2024-11 a 2025-10,784105,"Embalador, a Mao",1345,1137,531,1540.48,0
+2024-11 a 2025-10,784125,Operador de Prensa de Enfardamento,155,110,44,1750.00,0
+2024-11 a 2025-10,784205,Alimentador de Linha de Producao,19759,17286,7572,1636.30,44
+2024-11 a 2025-10,813115,"Operador de Extrusora (Quimica, Petroquimica e Afins)",128,114,42,1818.18,0
+2024-11 a 2025-10,813125,"Operador de Producao (Quimica, Petroquimica e Afins)",183,170,67,1976.55,0
+2024-11 a 2025-10,818110,Auxiliar de Laboratorio de Analises Fisico-Quimicas,208,185,75,1650.00,0
+2024-11 a 2025-10,823320,Trabalhador da Elaboracao de Pre-Fabricados (Cimento Amianto),129,168,72,1610.00,0
+2024-11 a 2025-10,823325,Trabalhador da Elaboracao de Pre-Fabricados (Concreto Armado),176,111,38,1908.22,3
+2024-11 a 2025-10,828110,Oleiro (Fabricacao de Tijolos),173,158,43,1600.00,45
+2024-11 a 2025-10,840105,Supervisor de Producao da Industria Alimenticia,120,201,48,3000.00,0
+2024-11 a 2025-10,841408,Cozinhador (Conservacao de Alimentos),215,193,96,1636.80,0
+2024-11 a 2025-10,841505,Trabalhador de Tratamento do Leite e Fabricacao de Laticinios e Afins,431,352,181,1891.00,0
+2024-11 a 2025-10,841805,"Operador de Forno (Fabricacao de Paes, Biscoitos e Similares)",99,107,45,1576.26,0
+2024-11 a 2025-10,848305,Padeiro,1304,1281,426,2087.64,1
+2024-11 a 2025-10,848310,Confeiteiro,296,369,118,2000.00,1
+2024-11 a 2025-10,848325,Trabalhador de Fabricacao de Sorvete,100,93,32,1669.80,0
+2024-11 a 2025-10,848505,Abatedor,382,397,213,1560.00,0
+2024-11 a 2025-10,848510,Acougueiro,3743,3720,1305,1890.00,14
+2024-11 a 2025-10,848515,Desossador,406,386,198,1831.26,2
+2024-11 a 2025-10,848520,Magarefe,267,267,133,1715.00,7
+2024-11 a 2025-10,848525,Retalhador de Carne,511,575,324,1518.00,0
+2024-11 a 2025-10,862120,Operador de Caldeira,81,106,40,2306.70,1
+2024-11 a 2025-10,862150,"Operador de Maquinas Fixas, em Geral",878,1118,404,1903.28,5
+2024-11 a 2025-10,911120,Mecanico de Manutencao de Motores Diesel (Exceto de Veiculos Automotores),97,75,28,1821.60,0
+2024-11 a 2025-10,911205,Mecanico de Manutencao e Instalacao de Aparelhos de Climatizacao e Refrigeracao,496,469,187,1821.60,0
+2024-11 a 2025-10,911305,"Mecanico de Manutencao de Maquinas, em Geral",737,734,250,2369.40,4
+2024-11 a 2025-10,914105,"Mecanico de Manutencao de Aeronaves, em Geral",122,112,47,2450.00,0
+2024-11 a 2025-10,914405,"Mecanico de Manutencao de Automoveis, Motocicletas e Veiculos Similares",2085,2002,682,1821.60,1
+2024-11 a 2025-10,914415,Mecanico de Manutencao de Motocicletas,164,160,38,1821.60,0
+2024-11 a 2025-10,914425,Mecanico de Veiculos Automotores a Diesel (Exceto Tratores),434,453,147,1982.89,0
+2024-11 a 2025-10,915305,Tecnico em Manutencao de Equipamentos e Instrumentos Medico-Hospitalares,89,124,51,2647.94,0
+2024-11 a 2025-10,919110,Lubrificador de Veiculos Automotores (Exceto Embarcacoes),146,171,49,1895.51,1
+2024-11 a 2025-10,919205,"Mecanico de Manutencao de Maquinas Cortadoras de Grama, Rocadeiras, Motosserras e Similares",222,159,39,1775.00,1
+2024-11 a 2025-10,950105,Supervisor de Manutencao Eletrica de Alta Tensao Industrial,237,318,82,3244.85,0
+2024-11 a 2025-10,951105,Eletricista de Manutencao Eletroeletronica,440,502,135,2543.20,2
+2024-11 a 2025-10,951315,Monitor de Sistemas Eletronicos de Seguranca Interno,492,440,239,1524.66,0
+2024-11 a 2025-10,951320,Monitor de Sistemas Eletronicos de Seguranca Externo,138,136,58,1822.69,0
+2024-11 a 2025-10,953115,"Eletricista de Instalacoes (Veiculos Automotores e Maquinas Operatrizes, Exceto Aeronaves e Embarcacoes)",174,170,46,2482.50,0
+2024-11 a 2025-10,991305,Funileiro de Veiculos (Reparacao),140,113,32,1952.61,0
+2024-11 a 2025-10,991310,Montador de Veiculos (Reparacao),147,161,46,1821.60,0
+2024-11 a 2025-10,991315,Pintor de Veiculos (Reparacao),126,127,35,1908.15,0
+2024-11 a 2025-10,992115,Borracheiro,446,463,154,1821.60,0
+2024-11 a 2025-10,992120,Lavador de Pecas,122,110,45,1694.40,0
+2024-11 a 2025-10,992205,Encarregado Geral de Operacoes de Conservacao de Vias Permanentes (Exceto Trilhos),324,271,121,1800.00,0
+2024-11 a 2025-10,992210,Encarregado de Equipe de Conservacao de Vias Permanentes (Exceto Trilhos),184,204,46,2619.36,0
+2024-11 a 2025-10,992225,Auxiliar Geral de Conservacao de Vias Permanentes (Exceto Trilhos),1553,1295,361,1601.55,0
+2024-11 a 2025-10,total,Todas as ocupações,489753,467182,181763,1651.37,845
+2025-11 a 2026-10,141205,Gerente de Producao e Operacoes,464,691,131,3000.00,1
+2025-11 a 2026-10,141410,Comerciante Varejista,190,242,77,1702.36,0
+2025-11 a 2026-10,141415,Gerente de Loja e Supermercado,821,1141,316,2500.00,5
+2025-11 a 2026-10,141510,Gerente de Restaurante,258,381,117,2500.00,0
+2025-11 a 2026-10,141615,Gerente de Logistica (Armazenagem e Distribuicao),176,284,68,3179.80,0
+2025-11 a 2026-10,142105,Gerente Administrativo,1492,2140,395,2857.14,6
+2025-11 a 2026-10,142115,Gerente Financeiro,217,331,49,3470.86,1
+2025-11 a 2026-10,142205,Gerente de Recursos Humanos,136,201,44,3800.00,0
+2025-11 a 2026-10,142210,Gerente de Departamento Pessoal,125,180,40,3797.70,0
+2025-11 a 2026-10,142305,Gerente Comercial,1004,1385,347,2937.44,0
+2025-11 a 2026-10,142315,Gerente de Marketing,130,189,62,4000.00,0
+2025-11 a 2026-10,142320,Gerente de Vendas,524,760,175,2500.00,1
+2025-11 a 2026-10,142330,Analista de Negocios (A),597,768,302,3250.00,0
+2025-11 a 2026-10,142335,Analista de Pesquisa de Mercado (A),632,747,292,3145.60,0
+2025-11 a 2026-10,142355,Analista De E-Commerce,107,100,32,2100.00,0
+2025-11 a 2026-10,142360,CBO 142360,101,80,28,2630.00,0
+2025-11 a 2026-10,212405,Analista de Desenvolvimento de Sistemas,566,554,258,4500.00,0
+2025-11 a 2026-10,212410,Analista de Redes e de Comunicacao de Dados,173,200,73,3104.20,0
+2025-11 a 2026-10,212420,Analista de Suporte Computacional,457,471,188,2870.00,0
+2025-11 a 2026-10,214205,Engenheiro Civil,184,223,50,6000.00,0
+2025-11 a 2026-10,221205,Biomédico,316,323,116,3300.00,0
+2025-11 a 2026-10,223405,Farmaceutico,1287,1317,464,4900.97,0
+2025-11 a 2026-10,223505,Enfermeiro,1519,1369,580,3988.15,0
+2025-11 a 2026-10,223605,Fisioterapeuta Geral,280,258,110,3125.48,0
+2025-11 a 2026-10,223710,Nutricionista,270,257,98,3989.53,0
+2025-11 a 2026-10,224105,Avaliador Fisico,163,132,79,3240.60,0
+2025-11 a 2026-10,224120,Preparador Fisico,578,465,206,2268.00,0
+2025-11 a 2026-10,224140,Profissional De Educação Física Na Saúde,336,243,128,2610.00,3
+2025-11 a 2026-10,231105,Professor de Nivel Superior na Educacao Infantil (Quatro a Seis Anos),382,442,164,2395.75,0
+2025-11 a 2026-10,231110,Professor de Nivel Superior na Educacao Infantil (Zero a Tres Anos),149,133,58,2503.20,9
+2025-11 a 2026-10,231205,Professor da Educacao de Jovens e Adultos do Ensino Fundamental (Primeira a Quarta Serie),400,407,200,2154.85,0
+2025-11 a 2026-10,231210,Professor de Nivel Superior do Ensino Fundamental (Primeira a Quarta Serie),564,657,279,2346.75,0
+2025-11 a 2026-10,232115,Professor de Disciplinas Pedagogicas no Ensino Medio,137,149,66,2541.60,0
+2025-11 a 2026-10,233210,Instrutor de Aprendizagem e Treinamento Industrial,194,141,67,5509.00,0
+2025-11 a 2026-10,233215,Professor de Aprendizagem e Treinamento Comercial,136,98,40,3362.00,0
+2025-11 a 2026-10,234505,Professor de Ensino Superior na Area de Didatica,537,471,241,2469.97,0
+2025-11 a 2026-10,234510,Professor de Ensino Superior na Area de Orientacao Educacional,380,320,193,1197.12,0
+2025-11 a 2026-10,234520,Professor de Ensino Superior na Area de Pratica de Ensino,101,88,60,2290.50,0
+2025-11 a 2026-10,234616,Professor de Lingua Inglesa,180,162,89,2001.00,0
+2025-11 a 2026-10,239405,Coordenador Pedagogico,252,347,114,2698.80,0
+2025-11 a 2026-10,239410,Orientador Educacional,233,186,95,2500.00,0
+2025-11 a 2026-10,239415,Pedagogo,298,254,112,2442.85,0
+2025-11 a 2026-10,241005,Advogado,369,447,166,2600.00,0
+2025-11 a 2026-10,241040,Consultor Juridico,195,203,81,2500.00,0
+2025-11 a 2026-10,251215,Economista Financeiro,156,155,59,3642.00,0
+2025-11 a 2026-10,251510,Psicologo Clinico,109,123,53,4000.00,1
+2025-11 a 2026-10,251530,Psicologo Social,146,28,13,5554.28,0
+2025-11 a 2026-10,251605,Assistente Social,144,109,48,3120.36,0
+2025-11 a 2026-10,252105,Administrador,1515,1406,469,3500.00,1
+2025-11 a 2026-10,252205,Auditor (Contadores e Afins),101,144,61,3400.00,0
+2025-11 a 2026-10,252210,Contador,992,1244,527,4000.00,0
+2025-11 a 2026-10,252305,Secretaria Executiva,1199,1278,343,1800.00,2
+2025-11 a 2026-10,252405,Analista de Recursos Humanos,1004,1140,411,3500.00,1
+2025-11 a 2026-10,252545,Analista Financeiro (Instituicoes Financeiras),618,772,270,3200.00,0
+2025-11 a 2026-10,252705,Analista de Pcp (Programacao e Controle da Producao),137,122,59,4000.00,0
+2025-11 a 2026-10,252715,Analista de Logistica,201,251,106,3000.00,0
+2025-11 a 2026-10,253110,Redator de Publicidade,179,140,43,2003.17,0
+2025-11 a 2026-10,253215,Gerente de Contas - Pessoa Fisica e Juridica,170,265,99,7400.00,0
+2025-11 a 2026-10,253405,Analista De Mídias Sociais,332,297,98,2200.00,0
+2025-11 a 2026-10,262410,Desenhista Industrial Grafico (Designer Grafico),268,294,109,3000.00,0
+2025-11 a 2026-10,271105,Chefe de Cozinha (Desativado em 2010),267,349,122,2500.00,0
+2025-11 a 2026-10,300305,Tecnico em Eletromecanica,121,98,46,3465.00,0
+2025-11 a 2026-10,301110,Tecnico de Laboratorio de Analises Fisico-Quimicas (Materiais de Construcao),225,263,57,2808.94,0
+2025-11 a 2026-10,312105,Tecnico de Obras Civis,605,523,180,3000.00,0
+2025-11 a 2026-10,312320,Topografo,450,268,43,2750.00,0
+2025-11 a 2026-10,313105,Eletrotecnico,163,187,57,2544.00,0
+2025-11 a 2026-10,313130,Tecnico Eletricista,142,119,36,3101.82,0
+2025-11 a 2026-10,313205,Tecnico de Manutencao Eletronica,101,98,34,2541.67,0
+2025-11 a 2026-10,313215,Tecnico Eletronico,239,243,91,1899.00,0
+2025-11 a 2026-10,313220,Tecnico em Manutencao de Equipamentos de Informatica,216,239,78,2150.32,0
+2025-11 a 2026-10,313310,Tecnico de Rede (Telecomunicacoes),222,269,65,1957.26,1
+2025-11 a 2026-10,313315,Tecnico de Telecomunicacoes (Telefonia),157,135,39,1881.82,0
+2025-11 a 2026-10,314110,Tecnico Mecanico,133,152,59,2177.64,0
+2025-11 a 2026-10,314115,"Tecnico Mecanico (Calefacao, Ventilacao e Refrigeracao)",222,180,61,1821.60,0
+2025-11 a 2026-10,314410,Tecnico em Manutencao de Maquinas,140,151,44,2307.80,0
+2025-11 a 2026-10,317110,Programador de Sistemas de Informacao,340,466,184,3139.29,1
+2025-11 a 2026-10,317205,Operador de Computador (Inclusive Microcomputador),174,215,67,1714.53,0
+2025-11 a 2026-10,317210,Tecnico de Apoio ao Usuario de Informatica (Helpdesk),987,776,323,2000.00,2
+2025-11 a 2026-10,318405,Desenhista Tecnico (Artes Graficas),112,117,34,2000.00,0
+2025-11 a 2026-10,322130,Esteticista,254,254,112,2302.32,1
+2025-11 a 2026-10,322205,Tecnico de Enfermagem,4197,3851,1795,2318.00,1
+2025-11 a 2026-10,322225,Instrumentador Cirurgico,100,101,30,2574.00,0
+2025-11 a 2026-10,322230,Auxiliar de Enfermagem,358,278,161,1826.18,0
+2025-11 a 2026-10,322405,Tecnico em Saude Bucal,119,132,67,1801.77,0
+2025-11 a 2026-10,322415,Auxiliar em Saude Bucal,677,763,259,1694.93,1
+2025-11 a 2026-10,324205,Tecnico em Patologia Clinica,363,340,181,2360.00,0
+2025-11 a 2026-10,325105,Auxiliar Tecnico em Laboratorio de Farmacia,175,176,97,1621.00,0
+2025-11 a 2026-10,331105,Professor de Nivel Medio na Educacao Infantil,198,205,85,2151.11,0
+2025-11 a 2026-10,331110,Auxiliar de Desenvolvimento Infantil,950,797,398,1915.32,4
+2025-11 a 2026-10,331205,Professor de Nivel Medio no Ensino Fundamental,223,250,107,2390.65,0
+2025-11 a 2026-10,333110,Instrutor de Cursos Livres,265,281,151,2287.27,0
+2025-11 a 2026-10,333115,Professores de Cursos Livres,161,349,43,2346.00,0
+2025-11 a 2026-10,334105,Inspetor de Alunos de Escola Privada,441,327,161,2000.00,0
+2025-11 a 2026-10,342125,Tecnólogo em Logistica de Transporte,439,505,197,2256.38,0
+2025-11 a 2026-10,342305,Chefe de Servico de Transporte Rodoviario (Passageiros e Cargas),117,161,49,1879.69,0
+2025-11 a 2026-10,342310,Inspetor de Servicos de Transportes Rodoviarios (Passageiros e Cargas),139,146,75,1800.00,0
+2025-11 a 2026-10,342315,Supervisor de Carga e Descarga,128,176,47,2225.00,0
+2025-11 a 2026-10,351405,Escrevente,173,185,61,3007.53,0
+2025-11 a 2026-10,351430,Auxiliar de Servicos Juridicos,528,497,227,2000.00,0
+2025-11 a 2026-10,351505,Tecnico em Secretariado,258,230,65,1924.74,2
+2025-11 a 2026-10,351605,Tecnico em Seguranca no Trabalho,1366,1349,442,3636.36,1
+2025-11 a 2026-10,352205,Agente de Defesa Ambiental,165,147,60,3000.00,2
+2025-11 a 2026-10,354120,Agente de Vendas de Servicos,1792,1725,781,1856.50,1
+2025-11 a 2026-10,354125,Assistente de Vendas,3321,3284,1427,1723.00,4
+2025-11 a 2026-10,354130,Promotor de Vendas Especializado,546,438,202,1789.50,0
+2025-11 a 2026-10,354135,Tecnico de Vendas,260,278,127,3217.00,0
+2025-11 a 2026-10,354140,Tecnico em Atendimento e Vendas,382,328,136,2000.00,0
+2025-11 a 2026-10,354145,Vendedor Pracista,760,813,342,1621.00,0
+2025-11 a 2026-10,354150,Propagandista de Produtos Famaceuticos,257,199,83,7661.00,0
+2025-11 a 2026-10,354205,Comprador,507,606,212,3500.00,1
+2025-11 a 2026-10,354815,Agente de Viagem,104,108,34,1875.91,0
+2025-11 a 2026-10,354820,Organizador de Evento,137,109,52,761.55,0
+2025-11 a 2026-10,371410,Recreador,580,548,223,1722.25,0
+2025-11 a 2026-10,377110,Atleta Profissional de Futebol,250,317,44,2000.00,0
+2025-11 a 2026-10,391115,Controlador de Entrada e Saida,182,189,79,1924.74,0
+2025-11 a 2026-10,391125,Tecnico de Planejamento de Producao,158,174,69,2861.61,0
+2025-11 a 2026-10,391205,Inspetor de Qualidade,474,535,213,2340.02,0
+2025-11 a 2026-10,391210,Tecnico de Garantia da Qualidade,363,430,169,2982.00,0
+2025-11 a 2026-10,391215,Operador de Inspecao de Qualidade,224,232,97,2000.00,0
+2025-11 a 2026-10,410105,Supervisor Administrativo,1666,2522,745,2642.92,1
+2025-11 a 2026-10,410205,Supervisor de Almoxarifado,138,237,72,3000.00,0
+2025-11 a 2026-10,410240,Supervisor de Logistica,240,347,109,3500.00,1
+2025-11 a 2026-10,411005,"Auxiliar de Escritorio, em Geral",17575,20795,6655,1621.00,17
+2025-11 a 2026-10,411010,Assistente Administrativo,19193,17972,7356,1944.00,14
+2025-11 a 2026-10,411025,Auxiliar de Cartorio,345,238,118,2200.00,2
+2025-11 a 2026-10,411030,Auxiliar de Pessoal,975,920,335,2000.00,1
+2025-11 a 2026-10,412205,Continuo,1184,1278,624,1621.00,3
+2025-11 a 2026-10,413105,Analista de Folha de Pagamento,543,562,250,3517.19,0
+2025-11 a 2026-10,413110,Auxiliar de Contabilidade,2595,2400,980,2200.00,1
+2025-11 a 2026-10,413115,Auxiliar de Faturamento,647,733,268,2300.00,0
+2025-11 a 2026-10,413205,Atendente de Agencia,304,281,124,1752.32,0
+2025-11 a 2026-10,413210,Caixa de Banco,109,156,49,2000.00,2
+2025-11 a 2026-10,414105,Almoxarife,5503,5299,2055,1810.00,5
+2025-11 a 2026-10,414110,Armazenista,2264,1986,945,1723.00,2
+2025-11 a 2026-10,414115,Balanceiro,108,136,38,2086.04,0
+2025-11 a 2026-10,414120,Conferente Mercadoria (Exceto Carga e Descarga),523,717,287,2000.00,1
+2025-11 a 2026-10,414125,Estoquista,6487,5657,2317,1760.80,0
+2025-11 a 2026-10,414135,Expedidor de Mercadorias,1618,1463,581,1800.00,0
+2025-11 a 2026-10,414140,Auxiliar de Logistica,5523,4810,2014,1945.20,0
+2025-11 a 2026-10,414205,Apontador de Mao-De-Obra,446,527,100,2440.97,0
+2025-11 a 2026-10,414210,Apontador de Producao,354,421,146,1972.43,0
+2025-11 a 2026-10,414215,Conferente de Carga e Descarga,1528,1864,665,1996.95,0
+2025-11 a 2026-10,420135,Supervisor de Telemarketing e Atendimento,178,307,105,2476.59,0
+2025-11 a 2026-10,421105,Atendente Comercial (Agencia Postal),676,655,318,1665.55,3
+2025-11 a 2026-10,421115,Bilheteiro no Servico de Diversoes,184,163,86,1621.40,0
+2025-11 a 2026-10,421125,Operador de Caixa,17163,16397,8122,1673.62,62
+2025-11 a 2026-10,421305,Cobrador Externo,151,142,49,1621.00,0
+2025-11 a 2026-10,421310,Cobrador Interno,583,543,221,1800.00,0
+2025-11 a 2026-10,422105,"Recepcionista, em Geral",9282,8608,3671,1711.00,6
+2025-11 a 2026-10,422110,Recepcionista de Consultorio Medico ou Dentario,1857,1671,754,1694.83,0
+2025-11 a 2026-10,422120,Recepcionista de Hotel,321,357,133,1800.00,0
+2025-11 a 2026-10,422205,Telefonista,373,476,131,1788.00,0
+2025-11 a 2026-10,422305,Operador de Telemarketing Ativo,606,614,287,1650.75,0
+2025-11 a 2026-10,422310,Operador de Telemarketing Ativo e Receptivo,2082,2916,1845,1621.00,0
+2025-11 a 2026-10,422315,Operador de Telemarketing Receptivo,773,868,313,1702.05,0
+2025-11 a 2026-10,422320,Operador de Telemarketing Tecnico,130,166,70,1832.08,0
+2025-11 a 2026-10,423115,CBO 423115,191,166,98,1800.00,0
+2025-11 a 2026-10,511205,Fiscal de Transportes Coletivos (Exceto Trem),248,216,125,1621.00,0
+2025-11 a 2026-10,512105,Empregado Domestico nos Servicos Gerais,422,355,130,1711.50,1
+2025-11 a 2026-10,513205,Cozinheiro Geral,3375,3641,1391,1855.04,5
+2025-11 a 2026-10,513215,Cozinheiro Industrial,101,118,34,2000.00,0
+2025-11 a 2026-10,513315,Camareiro de Hotel,774,718,315,1710.00,1
+2025-11 a 2026-10,513405,Garcom,3439,3516,1222,1750.00,2
+2025-11 a 2026-10,513415,Cumim,1038,779,380,1750.00,3
+2025-11 a 2026-10,513420,Barman,808,774,357,1750.00,2
+2025-11 a 2026-10,513425,Copeiro,1422,1393,558,1711.00,7
+2025-11 a 2026-10,513430,Copeiro de Hospital,256,245,138,1670.00,0
+2025-11 a 2026-10,513435,Atendente de Lanchonete,10736,10144,5255,1702.36,12
+2025-11 a 2026-10,513440,Barista,165,152,72,1702.36,0
+2025-11 a 2026-10,513505,Auxiliar nos Serviços de Alimentação,10238,9422,4221,1750.00,17
+2025-11 a 2026-10,513605,Churrasqueiro,616,594,243,2000.00,4
+2025-11 a 2026-10,513610,Pizzaiolo,219,237,72,2000.00,0
+2025-11 a 2026-10,513615,Sushiman,266,258,108,2202.50,0
+2025-11 a 2026-10,514110,Garagista,608,640,273,1800.00,0
+2025-11 a 2026-10,514120,Zelador de Edificio,965,973,366,2224.26,1
+2025-11 a 2026-10,514205,Coletor de Lixo Domiciliar,1616,1391,456,2005.60,0
+2025-11 a 2026-10,514215,Varredor de Rua,784,557,175,1711.00,0
+2025-11 a 2026-10,514225,Trabalhador de Servicos de Limpeza e Conservacao de Areas Publicas,4762,5077,1890,1711.00,8
+2025-11 a 2026-10,514310,Auxiliar de Manutenção Predial,1069,1055,381,1855.05,4
+2025-11 a 2026-10,514320,Faxineiro (Desativado em 2010),29429,27476,12155,1711.00,43
+2025-11 a 2026-10,514325,Trabalhador da Manutenção de Edificações,2066,1957,661,1800.00,3
+2025-11 a 2026-10,515110,Atendente de Enfermagem,517,413,190,1790.00,0
+2025-11 a 2026-10,515205,Auxiliar de Banco de Sangue,161,142,82,2074.75,0
+2025-11 a 2026-10,515210,Auxiliar de Farmacia de Manipulacao,666,599,336,1989.94,0
+2025-11 a 2026-10,515215,Auxiliar de Laboratorio de Analises Clinicas,430,371,185,1850.00,0
+2025-11 a 2026-10,515225,Auxiliar de Producao Farmaceutica,577,561,278,1746.14,0
+2025-11 a 2026-10,515305,Educador Social,137,77,29,2900.00,2
+2025-11 a 2026-10,516210,Cuidador de Idosos,554,513,258,1708.65,0
+2025-11 a 2026-10,516220,Cuidador em Saúde,191,164,107,1631.85,1
+2025-11 a 2026-10,516310,Lavador de Roupas a Maquina,123,114,51,1631.00,0
+2025-11 a 2026-10,516345,Auxiliar de Lavanderia,506,500,192,1690.00,0
+2025-11 a 2026-10,516505,Agente Funerario,119,106,23,1770.00,1
+2025-11 a 2026-10,517110,Bombeiro Civil,150,131,30,2262.50,0
+2025-11 a 2026-10,517330,Vigilante,6489,6747,2310,2120.00,1
+2025-11 a 2026-10,517410,Porteiro de Edificios,6227,5669,2889,1888.91,3
+2025-11 a 2026-10,517415,Porteiro de Locais de Diversao,220,228,66,1800.00,0
+2025-11 a 2026-10,517420,Vigia,1550,1512,457,1888.91,3
+2025-11 a 2026-10,517425,Fiscal de Loja,1184,1175,612,1868.00,0
+2025-11 a 2026-10,519105,Ciclista Mensageiro,118,120,45,1621.00,0
+2025-11 a 2026-10,519110,Motociclista no Transporte de Documentos e Pequenos Volumes,4348,4338,1606,1621.00,18
+2025-11 a 2026-10,519115,Mototaxista,111,108,42,1621.00,2
+2025-11 a 2026-10,519315,Banhista de Animais Domesticos,181,156,60,1722.25,0
+2025-11 a 2026-10,519320,Tosador de Animais Domesticos,167,190,67,1722.25,0
+2025-11 a 2026-10,519910,Controlador de Pragas,172,160,65,1923.08,0
+2025-11 a 2026-10,519925,Guardador de Veiculos,156,113,52,1800.00,0
+2025-11 a 2026-10,519935,Lavador de Veiculos,1563,1449,604,1700.00,0
+2025-11 a 2026-10,519940,Leiturista,417,563,196,1878.67,0
+2025-11 a 2026-10,520110,Supervisor de Vendas Comercial,744,1075,336,2824.00,0
+2025-11 a 2026-10,521105,Vendedor em Comercio Atacadista,2168,2410,934,1621.00,1
+2025-11 a 2026-10,521110,Vendedor de Comercio Varejista,22782,23706,9712,1621.00,12
+2025-11 a 2026-10,521115,Promotor de Vendas,3034,2916,1258,1722.25,0
+2025-11 a 2026-10,521120,Demonstrador de Mercadorias,205,184,80,1675.00,0
+2025-11 a 2026-10,521125,Repositor de Mercadorias,10243,9189,4580,1700.00,62
+2025-11 a 2026-10,521130,Atendente de Farmacia - Balconista,2200,2078,1203,1797.00,4
+2025-11 a 2026-10,521135,Frentista,6475,5703,2184,1731.21,48
+2025-11 a 2026-10,521140,Atendente de Lojas e Mercados,12559,11312,5342,1708.64,27
+2025-11 a 2026-10,523110,Instalador de Som e Acessorios de Veiculos,137,137,43,1725.00,0
+2025-11 a 2026-10,524105,Vendedor em Domicilio,806,744,311,1650.75,0
+2025-11 a 2026-10,621005,Trabalhador Agropecuario em Geral,995,1055,300,1900.00,30
+2025-11 a 2026-10,622005,Caseiro (Agricultura),174,164,43,2000.00,6
+2025-11 a 2026-10,622010,Jardineiro,965,896,278,2041.19,6
+2025-11 a 2026-10,622015,Trabalhador na Producao de Mudas e Sementes,173,162,60,1621.00,0
+2025-11 a 2026-10,622020,Trabalhador Volante da Agricultura,710,674,172,1621.40,2
+2025-11 a 2026-10,622505,Trabalhador no Cultivo de Arvores Frutiferas,151,180,28,7.37,0
+2025-11 a 2026-10,623110,Trabalhador da Pecuaria (Bovinos Corte),249,257,67,2431.50,13
+2025-11 a 2026-10,623115,Trabalhador da Pecuaria (Bovinos Leite),110,130,42,2431.50,2
+2025-11 a 2026-10,623310,Trabalhador da Avicultura de Postura,360,354,184,1621.00,0
+2025-11 a 2026-10,641010,Operador de Maquinas de Beneficiamento de Produtos Agricolas,178,209,78,2448.38,1
+2025-11 a 2026-10,641015,Tratorista Agricola,230,283,58,2538.28,5
+2025-11 a 2026-10,710205,Mestre (Construcao Civil),1190,1565,242,4392.29,1
+2025-11 a 2026-10,711105,Amostrador de Minerios,143,164,66,2248.00,0
+2025-11 a 2026-10,711320,Sondador de Pocos (Exceto de Petroleo e Gas),174,182,55,2002.74,0
+2025-11 a 2026-10,715110,Operador de Compactadora de Solos,557,488,79,2500.00,0
+2025-11 a 2026-10,715115,Operador de Escavadeira,691,683,155,3500.00,7
+2025-11 a 2026-10,715125,Operador de Maquinas de Construcao Civil e Mineracao,933,1025,200,2500.00,8
+2025-11 a 2026-10,715130,Operador de Motoniveladora,263,271,31,5000.00,0
+2025-11 a 2026-10,715135,Operador de Pa Carregadeira,310,279,74,2795.67,0
+2025-11 a 2026-10,715140,"Operador de Pavimentadora (Asfalto, Concreto e Materiais Similares)",219,229,36,2769.00,0
+2025-11 a 2026-10,715205,Calceteiro,205,170,30,2311.00,0
+2025-11 a 2026-10,715210,Pedreiro,8429,9092,2433,2543.20,6
+2025-11 a 2026-10,715230,Pedreiro de Edificacoes,563,663,245,2543.20,0
+2025-11 a 2026-10,715305,Armador de Estrutura de Concreto,500,569,74,2543.20,1
+2025-11 a 2026-10,715315,Armador de Estrutura de Concreto Armado,1101,1174,186,2543.20,0
+2025-11 a 2026-10,715405,Operador de Betoneira,167,277,62,1931.52,0
+2025-11 a 2026-10,715505,Carpinteiro,1600,1662,343,2543.20,0
+2025-11 a 2026-10,715525,Carpinteiro de Obras,904,910,175,2543.20,0
+2025-11 a 2026-10,715545,Montador de Andaimes (Edificacoes),325,278,62,2595.15,0
+2025-11 a 2026-10,715610,Eletricista de Instalacoes (Edificios),387,420,78,2543.20,0
+2025-11 a 2026-10,715615,Eletricista de Instalacoes,1666,1756,463,2487.75,2
+2025-11 a 2026-10,715705,Aplicador de Asfalto Impermeabilizante (Coberturas),214,203,75,2500.00,0
+2025-11 a 2026-10,716305,Vidraceiro,118,120,29,1800.00,0
+2025-11 a 2026-10,716405,Gesseiro,973,1003,386,2543.20,0
+2025-11 a 2026-10,716510,Ladrilheiro,561,536,296,2543.20,0
+2025-11 a 2026-10,716610,Pintor de Obras,3155,3016,958,2543.20,8
+2025-11 a 2026-10,717020,Servente de Obras,18640,17523,5159,1654.40,12
+2025-11 a 2026-10,721215,Operador de Maquinas-Ferramenta Convencionais,406,401,125,2107.30,6
+2025-11 a 2026-10,723315,Pintor de Estruturas Metalicas,184,268,58,2467.85,0
+2025-11 a 2026-10,723330,"Pintor, a Pistola (Exceto Obras e Estruturas Metalicas)",119,129,30,2315.00,0
+2025-11 a 2026-10,724110,Encanador,1016,1212,237,2543.20,0
+2025-11 a 2026-10,724115,Instalador de Tubulacoes,233,288,94,2173.00,0
+2025-11 a 2026-10,724205,Montador de Estruturas Metalicas,1413,1383,347,2543.20,8
+2025-11 a 2026-10,724220,Preparador de Estruturas Metalicas,798,705,234,2000.00,0
+2025-11 a 2026-10,724315,Soldador,1412,1571,482,2770.33,1
+2025-11 a 2026-10,724410,Caldeireiro (Chapas de Ferro e Aco),122,124,32,3448.00,0
+2025-11 a 2026-10,724440,Serralheiro,1129,1123,381,2000.00,1
+2025-11 a 2026-10,724510,Operador de Maquina de Dobrar Chapas,125,171,50,2129.00,2
+2025-11 a 2026-10,725010,Ajustador Mecanico,121,104,34,2026.41,0
+2025-11 a 2026-10,725105,"Montador de Maquinas, Motores e Acessorios (Montagem em Serie)",293,282,82,2000.00,0
+2025-11 a 2026-10,725205,Montador de Maquinas,222,225,66,2200.00,0
+2025-11 a 2026-10,725705,Mecanico de Refrigeracao,219,217,63,1945.20,0
+2025-11 a 2026-10,731115,Montador de Equipamentos Eletricos (Instrumentos de Medicao),126,90,20,2775.46,0
+2025-11 a 2026-10,731135,Montador de Equipamentos Eletricos,294,215,81,1972.43,1
+2025-11 a 2026-10,731205,"Montador de Equipamentos Eletronicos (Estacao de Radio, Tv e Equipamentos de Radar)",113,184,50,1818.07,0
+2025-11 a 2026-10,731320,Instalador-Reparador de Linhas e Aparelhos de Telecomunicacoes,137,183,48,1750.00,0
+2025-11 a 2026-10,731325,Instalador-Reparador de Redes e Cabos Telefonicos,190,184,75,1695.05,0
+2025-11 a 2026-10,732120,Instalador de Linhas Eletricas de Alta e Baixa - Tensao (Rede Aerea e Subterranea),999,1895,359,2487.75,0
+2025-11 a 2026-10,732130,Instalador-Reparador de Redes Telefonicas e de Comunicacao de Dados,520,473,159,1818.07,0
+2025-11 a 2026-10,762005,Trabalhador Polivalente do Curtimento de Couros e Peles,204,210,103,1621.00,0
+2025-11 a 2026-10,762205,Curtidor (Couros e Peles),264,259,105,1621.00,0
+2025-11 a 2026-10,763010,Costureira de Pecas Sob Encomenda,283,313,110,1788.15,0
+2025-11 a 2026-10,763015,Costureira de Reparacao de Roupas,132,158,56,1703.00,0
+2025-11 a 2026-10,763105,Auxiliar de Corte (Preparacao da Confeccao de Roupas),457,433,160,1633.80,1
+2025-11 a 2026-10,763110,Cortador de Roupas,191,261,51,2155.65,0
+2025-11 a 2026-10,763125,Ajudante de Confecção,1273,1177,426,1633.80,0
+2025-11 a 2026-10,763210,Costureiro na Confeccao em Serie,1198,1216,367,1788.15,4
+2025-11 a 2026-10,763215,"Costureiro, a Maquina na Confeccao em Serie",580,674,186,1762.54,0
+2025-11 a 2026-10,763310,"Bordador, À Maquina",101,125,31,1846.00,0
+2025-11 a 2026-10,763320,Operador de Maquina de Costura de Acabamento,107,121,41,1633.96,0
+2025-11 a 2026-10,765235,Estofador de Moveis,102,112,23,2063.82,0
+2025-11 a 2026-10,766205,Impressor (Serigrafia),129,181,35,1722.25,0
+2025-11 a 2026-10,766230,Impressor Digital,101,73,18,2436.37,0
+2025-11 a 2026-10,766315,Operador de Acabamento (Industria Grafica),128,121,45,1795.50,5
+2025-11 a 2026-10,771105,Marceneiro,628,653,221,2000.00,0
+2025-11 a 2026-10,774105,Montador de Moveis e Artefatos de Madeira,385,440,126,2011.00,1
+2025-11 a 2026-10,782145,Sinaleiro (Ponte-Rolante),131,153,37,1674.20,0
+2025-11 a 2026-10,782205,Guincheiro (Construcao Civil),119,188,30,1858.56,0
+2025-11 a 2026-10,782210,Operador de Docagem,666,572,287,1621.00,0
+2025-11 a 2026-10,782220,Operador de Empilhadeira,1122,1559,458,2300.00,0
+2025-11 a 2026-10,782305,Motorista de Carro de Passeio,1667,1637,412,2100.00,4
+2025-11 a 2026-10,782310,Motorista de Furgao ou Veiculo Similar,2439,2277,728,2000.00,19
+2025-11 a 2026-10,782405,Motorista de Onibus Rodoviario,759,812,271,2578.63,0
+2025-11 a 2026-10,782410,Motorista de Onibus Urbano,1250,1178,587,1952.28,0
+2025-11 a 2026-10,782510,Motorista de Caminhao (Rotas Regionais e Internacionais),10626,10581,3439,2075.05,33
+2025-11 a 2026-10,782515,Motorista Operacional de Guincho,362,409,111,2600.36,2
+2025-11 a 2026-10,783105,Agente de Patio,208,195,64,1810.80,0
+2025-11 a 2026-10,783210,Carregador (Armazem),3023,2609,1111,1722.25,0
+2025-11 a 2026-10,783215,Carregador (Veiculos de Transportes Terrestres),2012,1866,783,1722.33,2
+2025-11 a 2026-10,783225,Ajudante de Motorista,4740,4354,1633,1669.80,14
+2025-11 a 2026-10,784105,"Embalador, a Mao",1353,1105,540,1665.55,0
+2025-11 a 2026-10,784125,Operador de Prensa de Enfardamento,171,141,59,1768.00,0
+2025-11 a 2026-10,784205,Alimentador de Linha de Producao,19029,17025,7406,1740.00,21
+2025-11 a 2026-10,813115,"Operador de Extrusora (Quimica, Petroquimica e Afins)",100,95,36,1928.76,0
+2025-11 a 2026-10,813125,"Operador de Producao (Quimica, Petroquimica e Afins)",148,159,48,2000.00,0
+2025-11 a 2026-10,818110,Auxiliar de Laboratorio de Analises Fisico-Quimicas,196,190,105,1871.00,0
+2025-11 a 2026-10,823320,Trabalhador da Elaboracao de Pre-Fabricados (Cimento Amianto),135,147,41,1950.00,0
+2025-11 a 2026-10,823325,Trabalhador da Elaboracao de Pre-Fabricados (Concreto Armado),171,160,42,2128.30,5
+2025-11 a 2026-10,828110,Oleiro (Fabricacao de Tijolos),179,160,66,1724.00,41
+2025-11 a 2026-10,840105,Supervisor de Producao da Industria Alimenticia,119,190,48,3036.00,0
+2025-11 a 2026-10,841408,Cozinhador (Conservacao de Alimentos),229,229,102,1751.20,0
+2025-11 a 2026-10,841505,Trabalhador de Tratamento do Leite e Fabricacao de Laticinios e Afins,436,353,161,2086.00,0
+2025-11 a 2026-10,841805,"Operador de Forno (Fabricacao de Paes, Biscoitos e Similares)",118,140,54,1935.18,0
+2025-11 a 2026-10,848305,Padeiro,1338,1398,515,2213.20,3
+2025-11 a 2026-10,848310,Confeiteiro,331,372,133,2100.00,1
+2025-11 a 2026-10,848325,Trabalhador de Fabricacao de Sorvete,122,125,38,1783.10,0
+2025-11 a 2026-10,848505,Abatedor,563,601,255,1665.00,0
+2025-11 a 2026-10,848510,Acougueiro,3778,3825,1361,1997.87,23
+2025-11 a 2026-10,848515,Desossador,324,461,205,2178.95,1
+2025-11 a 2026-10,848520,Magarefe,330,371,125,1905.00,1
+2025-11 a 2026-10,848525,Retalhador de Carne,427,538,291,1635.22,0
+2025-11 a 2026-10,862120,Operador de Caldeira,109,126,33,2387.00,2
+2025-11 a 2026-10,862150,"Operador de Maquinas Fixas, em Geral",852,1148,386,2000.00,0
+2025-11 a 2026-10,911120,Mecanico de Manutencao de Motores Diesel (Exceto de Veiculos Automotores),101,97,38,1821.60,0
+2025-11 a 2026-10,911205,Mecanico de Manutencao e Instalacao de Aparelhos de Climatizacao e Refrigeracao,572,531,220,1945.20,0
+2025-11 a 2026-10,911305,"Mecanico de Manutencao de Maquinas, em Geral",695,683,238,2500.00,5
+2025-11 a 2026-10,914105,"Mecanico de Manutencao de Aeronaves, em Geral",107,97,37,2107.30,0
+2025-11 a 2026-10,914405,"Mecanico de Manutencao de Automoveis, Motocicletas e Veiculos Similares",2071,1989,704,1945.20,3
+2025-11 a 2026-10,914415,Mecanico de Manutencao de Motocicletas,201,183,52,1835.60,1
+2025-11 a 2026-10,914425,Mecanico de Veiculos Automotores a Diesel (Exceto Tratores),406,431,131,2107.30,0
+2025-11 a 2026-10,915305,Tecnico em Manutencao de Equipamentos e Instrumentos Medico-Hospitalares,126,118,63,2806.82,0
+2025-11 a 2026-10,919110,Lubrificador de Veiculos Automotores (Exceto Embarcacoes),141,183,42,1980.00,3
+2025-11 a 2026-10,919205,"Mecanico de Manutencao de Maquinas Cortadoras de Grama, Rocadeiras, Motosserras e Similares",244,162,48,1829.19,0
+2025-11 a 2026-10,950105,Supervisor de Manutencao Eletrica de Alta Tensao Industrial,137,219,49,3542.00,0
+2025-11 a 2026-10,951105,Eletricista de Manutencao Eletroeletronica,476,469,125,2572.11,1
+2025-11 a 2026-10,951315,Monitor de Sistemas Eletronicos de Seguranca Interno,476,407,222,1697.02,0
+2025-11 a 2026-10,951320,Monitor de Sistemas Eletronicos de Seguranca Externo,146,135,60,1852.64,0
+2025-11 a 2026-10,953115,"Eletricista de Instalacoes (Veiculos Automotores e Maquinas Operatrizes, Exceto Aeronaves e Embarcacoes)",154,176,55,2552.49,0
+2025-11 a 2026-10,991305,Funileiro de Veiculos (Reparacao),104,128,40,2031.25,0
+2025-11 a 2026-10,991310,Montador de Veiculos (Reparacao),166,155,53,1945.20,0
+2025-11 a 2026-10,991315,Pintor de Veiculos (Reparacao),113,125,32,2176.69,0
+2025-11 a 2026-10,992115,Borracheiro,414,455,143,1945.20,0
+2025-11 a 2026-10,992120,Lavador de Pecas,100,92,35,1800.00,0
+2025-11 a 2026-10,992205,Encarregado Geral de Operacoes de Conservacao de Vias Permanentes (Exceto Trilhos),106,189,51,2224.27,0
+2025-11 a 2026-10,992210,Encarregado de Equipe de Conservacao de Vias Permanentes (Exceto Trilhos),136,227,43,2619.36,0
+2025-11 a 2026-10,992225,Auxiliar Geral de Conservacao de Vias Permanentes (Exceto Trilhos),1415,1274,369,1675.00,0
+2025-11 a 2026-10,total,Todas as ocupações,476835,477087,183509,1788.15,869

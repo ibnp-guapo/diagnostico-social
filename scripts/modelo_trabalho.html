@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; font-src data:">
+<meta name="description" content="Emprego, salário, escolaridade e profissões com sinais de falta de gente em Guapó, Goiás, e na região.">
+<link rel="icon" href="data:image/png;base64,__ICONE__">
+<title>Trabalho e qualificação em Guapó</title>
+<style>
+/* Identidade da IBNP: creme, vermelho institucional e Plus Jakarta Sans. */
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 400; src: url(data:font/woff2;base64,__FONTE_400__) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 700; src: url(data:font/woff2;base64,__FONTE_700__) format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 800; src: url(data:font/woff2;base64,__FONTE_800__) format("woff2"); }
+:root {
+  color-scheme: light;
+  --plano: #fbf8f3; --superficie: #fff; --tinta: #111c2d; --tinta2: #56657a;
+  --grade: #ece6dc; --eixo: #c9c0b2; --bairro: #f3ebdd; --areia: #f1d6a7;
+  --vermelho: #b61800; --ferrugem: #a83900; --neutro: #94a3b8;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--plano); color: var(--tinta);
+  font: 16px/1.5 "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.largura { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+.topo { background: radial-gradient(circle at 100% 0, rgb(241 214 167 / .55), transparent 420px); }
+.topo header { padding-top: 24px; padding-bottom: 24px; }
+header p { margin: 12px 0 0; max-width: 62ch; color: var(--tinta2); }
+.marca-ibnp { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-bottom: 28px; line-height: 1.25; }
+.marca-ibnp img { width: 132px; height: auto; padding: 18px; background: #fff; border-radius: 24px;
+  box-shadow: 0 8px 24px rgb(17 28 45 / .08); }
+.marca-ibnp strong { display: block; font-size: 1.25rem; font-weight: 800; }
+.marca-ibnp span { color: var(--tinta2); }
+.nav-topo { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-left: auto; font-size: .88rem; }
+.nav-topo a { padding: 4px 0; }
+.rotulo { margin: 0 0 8px; color: var(--ferrugem); font-size: .8rem; font-weight: 700;
+  letter-spacing: .12em; text-transform: uppercase; }
+h1 { margin: 0; max-width: 18ch; font-size: clamp(2rem, 6vw, 3.2rem); font-weight: 800; line-height: 1.08;
+  letter-spacing: -.02em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--vermelho); }
+h2 { margin: 0 0 4px; font-size: 1.5rem; font-weight: 800; line-height: 1.2; letter-spacing: -.01em; text-wrap: balance; }
+h3 { margin: 0 0 8px; font-size: 1rem; line-height: 1.4; }
+section { margin: 40px 0; }
+section > p { margin: 0 0 16px; max-width: 72ch; color: var(--tinta2); }
+a { color: var(--vermelho); }
+:focus-visible { outline: 2px solid var(--vermelho); outline-offset: 2px; }
+.filtros { position: sticky; top: 0; z-index: 5; background: var(--plano);
+  border-bottom: 1px solid var(--grade); }
+.filtros form { display: flex; flex-wrap: wrap; gap: 12px; padding: 12px 16px; }
+.filtros label { font-size: .8rem; color: var(--tinta2); flex: 1 1 90px; max-width: 220px; }
+select { display: block; width: 100%; min-height: 44px; margin-top: 2px; padding: 0 8px;
+  font: inherit; color: var(--tinta); background: var(--superficie);
+  border: 1px solid var(--eixo); border-radius: 12px; }
+.grade { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.numeros { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.cartao { background: var(--superficie); border: 1px solid var(--grade); border-radius: 24px;
+  padding: 20px; min-width: 0; }
+.numeros dt { font-size: .9rem; }
+.numeros dd { margin: 0; }
+.numeros .valor { font-size: 2.25rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.3; }
+.nota { font-size: .875rem; color: var(--tinta2); margin: 8px 0 0; }
+.legenda { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 8px; padding: 0;
+  list-style: none; font-size: .875rem; color: var(--tinta2); }
+.legenda li { display: flex; align-items: center; gap: 6px; }
+svg { display: block; width: 100%; overflow: visible; }
+svg text { font-size: 12px; fill: var(--tinta2); }
+svg .forte { fill: var(--tinta); font-weight: 700; }
+svg .nome { fill: var(--tinta); font-size: 13px; }
+svg .nome, svg .forte { paint-order: stroke; stroke: var(--superficie); stroke-width: 4px; stroke-linejoin: round; }
+svg [tabindex]:focus-visible { outline-offset: 0; }
+details { margin-top: 12px; }
+summary { cursor: pointer; font-size: .875rem; color: var(--vermelho); padding: 8px 0; }
+.rolagem { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .875rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 6px 10px; border-bottom: 1px solid var(--grade); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; white-space: normal; min-width: 9em; }
+.selo { font-weight: 700; }
+#dica { position: fixed; z-index: 10; pointer-events: none; max-width: 260px; padding: 8px 10px;
+  background: var(--superficie); border: 1px solid var(--eixo); border-radius: 12px;
+  box-shadow: 0 8px 24px rgb(17 28 45 / .16); font-size: .85rem; }
+#dica[hidden] { display: none; }
+#dica div { display: flex; align-items: center; gap: 6px; }
+#dica span { color: var(--tinta2); }
+footer { border-top: 1px solid var(--grade); padding: 24px 0 48px; font-size: .9rem; color: var(--tinta2); }
+footer li { margin-bottom: 6px; max-width: 80ch; }
+@media (max-width: 520px) { .cartao { padding: 16px; } .filtros form { gap: 8px; } select { padding: 0 4px; } }
+@media print { .filtros { position: static; } }
+.profissoes { list-style: none; margin: 0; padding: 0; }
+.profissoes li { padding: 12px 0; border-bottom: 1px solid var(--grade); }
+.profissoes li:last-child { border-bottom: 0; }
+.profissoes .linha { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; }
+.profissoes .nota { margin: 2px 0 0; }
+.sinais { display: flex; flex-wrap: wrap; gap: 0 16px; margin: 4px 0 0; padding: 0; list-style: none; font-size: .875rem; }
+.sinais li { padding: 0; border: 0; }
+.sinais .nao { color: var(--tinta2); }
+</style>
+</head>
+<body>
+<div class="topo"><header class="largura">
+  <div class="marca-ibnp"><img src="data:image/png;base64,__LOGO__" width="__LOGO_L__" height="__LOGO_A__" alt="Logo da IBNP: Esta igreja ama você">
+    <div><strong>IBNP</strong><span>Guapó-GO</span></div>
+    <nav class="nav-topo" aria-label="Outros painéis"><a href="index.html">Educação</a><a href="terceiro_setor.html">Terceiro setor</a><a href="juventude.html">Juventude</a><a href="economia.html">Economia</a></nav></div>
+  <p class="rotulo">Monitor de profissão e renda</p>
+  <h1><em>Trabalho</em> e qualificação em Guapó</h1>
+  <p>Quem está sendo contratado, com que salário e estudo, e quais profissões dão sinais de falta de gente na região de Goiânia. Um estudo da Igreja Batista Nacional da Paz de Guapó para escolher cursos.</p>
+</header></div>
+
+<div class="filtros"><form class="largura" aria-label="Filtros do painel">
+  <label>Período<select id="f-periodo"></select></label>
+  <label>Setor<select id="f-setor"><option value="">Todos</option></select></label>
+  <label>Formação<select id="f-formacao"><option value="">Todas</option><option value="nenhuma">Sem exigência</option><option value="curto">Curso curto</option><option value="tecnico">Curso técnico</option><option value="superior">Superior</option></select></label>
+</form></div>
+
+<main class="largura">
+  <noscript><p>Este painel precisa de JavaScript para desenhar os gráficos.</p></noscript>
+
+  <section aria-labelledby="t-resumo">
+    <h2 id="t-resumo">Resumo</h2>
+    <p id="recorte" aria-live="polite"></p>
+    <dl class="numeros" id="numeros"></dl>
+  </section>
+
+  <section aria-labelledby="t-saldo">
+    <h2 id="t-saldo">Empregos com carteira, mês a mês</h2>
+    <p>O saldo é a diferença entre contratações e desligamentos em Guapó. Acima de zero, a cidade ganhou empregos com carteira.</p>
+    <div class="cartao"><h3 id="h-saldo"></h3><div id="g-saldo"></div></div>
+  </section>
+
+  <section aria-labelledby="t-salario">
+    <h2 id="t-salario">Salário de quem entra</h2>
+    <p>Média do salário de contratação em Guapó, sem descontar a inflação.</p>
+    <div class="grade">
+      <div class="cartao"><h3>Por setor</h3><div id="g-setor"></div></div>
+      <div class="cartao"><h3 id="h-grau"></h3><div id="g-grau"></div>
+        <p class="nota">Quem não terminou o fundamental pode aparecer com média maior: são poucos contratados, muitos na agropecuária, que paga mais.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-estudo">
+    <h2 id="t-estudo">Estudo de quem mora e de quem é contratado</h2>
+    <p id="texto-estudo"></p>
+    <div class="grade">
+      <div class="cartao"><h3 id="h-estudo"></h3><div id="g-estudo"></div>
+        <p class="nota">Não há fonte pública com o estudo exigido pelas vagas. O gráfico mostra o de quem foi contratado.</p></div>
+      <div class="cartao"><h3>Desemprego em Guapó em 2022</h3><div id="g-desemprego"></div>
+        <p class="nota" id="nota-desemprego"></p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-profissoes">
+    <h2 id="t-profissoes">Profissões com sinais de falta</h2>
+    <p id="regra"></p>
+    <div class="cartao">
+      <h3 id="h-profissoes"></h3>
+      <div id="profissoes"></div>
+      <p class="nota">A formação de cada profissão é uma leitura da IBNP, não um dado oficial. Os sinais usam sempre os últimos 12 meses da região; os filtros de período e setor não mudam esta lista.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="largura">
+  <h2>Fontes e limites</h2>
+  <ul>
+    <li>Ministério do Trabalho, Novo CAGED, série com ajustes. Dados consultados em <span id="consulta"></span>.</li>
+    <li>IBGE, Censo 2022: desemprego, escolaridade e local de trabalho. É um retrato de 2022 e não muda com os filtros.</li>
+    <li>O CAGED só registra emprego com carteira. Trabalho informal, por conta própria e MEI ficam de fora.</li>
+    <li>Não existe dado público de vagas abertas em Guapó. Por isso o painel mostra sinais de falta, não um déficit medido.</li>
+    <li>Muitos pedidos de demissão podem indicar que há outras vagas, mas também trabalho ruim ou mal pago. Antes de abrir um curso, converse com empresas da cidade.</li>
+    <li>O CAGED registra o emprego pelo município da empresa, não pelo de quem trabalha.</li>
+    <li>Médias com menos de 10 contratações não são mostradas.</li>
+  </ul>
+  <p>Igreja Batista Nacional da Paz, Guapó-GO · <a href="https://ibnpguapo.org.br/">ibnpguapo.org.br</a></p>
+</footer>
+<div id="dica" role="status" hidden></div>
+
+<script type="application/json" id="dados">__DADOS__</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("dados").textContent);
+const $ = id => document.getElementById(id);
+const estado = { periodo: "24", setor: "", formacao: "curto" };
+const SETORES = ["Agropecuária", "Indústria", "Construção", "Comércio", "Serviços"];
+const NIVEL_CURTO = ["Sem fundamental completo", "Fundamental completo", "Médio completo", "Superior completo"];
+const FORMACAO = { nenhuma: "sem exigência", curto: "curso curto", tecnico: "curso técnico", superior: "superior" };
+const SITUACAO = { forte: "▲ Procura forte", observar: "○ Observar" };
+const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+const MINIMO_MEDIA = 10;
+
+const inteiro = v => Math.round(v).toLocaleString("pt-BR");
+const sinal = v => v > 0 ? `+${inteiro(v)}` : v < 0 ? `−${inteiro(-v)}` : "0";
+const reais = v => v == null ? "sem dado" : `R$\u00a0${inteiro(v)}`;
+const pct = v => v == null ? "sem dado" : `${v.toLocaleString("pt-BR", { maximumFractionDigits: 1, minimumFractionDigits: 1 })}%`;
+const pctInteiro = v => `${inteiro(v)}%`;
+const mes = c => `${MESES[c.slice(5) - 1]}/${c.slice(2, 4)}`;
+const intervalo = b => b.split(" a ").map(mes).join(" a ");
+const doPeriodo = bloco => estado.periodo === "24" || D.blocos[estado.periodo] === D.blocos[bloco];
+const doSetor = setor => !estado.setor || estado.setor === setor;
+
+function el(tag, atributos = {}, ...filhos) {
+  const no = document.createElement(tag);
+  for (const [k, v] of Object.entries(atributos)) no.setAttribute(k, v);
+  no.append(...filhos);
+  return no;
+}
+function svg(tag, atributos = {}, texto) {
+  const no = document.createElementNS("http://www.w3.org/2000/svg", tag);
+  for (const [k, v] of Object.entries(atributos)) no.setAttribute(k, v);
+  if (texto != null) no.textContent = texto;
+  return no;
+}
+function amostra(cor) {
+  const s = svg("svg", { width: 14, height: 14, "aria-hidden": "true", style: "width:14px;flex:none" });
+  s.append(svg("rect", { width: 14, height: 14, rx: 2, fill: cor }));
+  return s;
+}
+function legenda(itens) {
+  return el("ul", { class: "legenda" }, ...itens.map(([cor, nome]) => el("li", {}, amostra(cor), nome)));
+}
+function tabela(titulo, colunas, linhas) {
+  const t = el("table", {}, el("caption", { class: "nota", style: "text-align:left" }, titulo),
+    el("thead", {}, el("tr", {}, ...colunas.map(c => el("th", { scope: "col" }, c)))),
+    el("tbody", {}, ...linhas.map(l => el("tr", {}, ...l.map(v => el("td", {}, v))))));
+  return el("details", {}, el("summary", {}, "Ver em tabela"),
+    el("div", { class: "rolagem", tabindex: "0", role: "region", "aria-label": titulo }, t));
+}
+// troca o conteúdo sem fechar as listas que a pessoa abriu
+function trocar(alvo, ...filhos) {
+  const abertos = [...alvo.querySelectorAll("details")].map(d => d.open);
+  alvo.replaceChildren(...filhos);
+  alvo.querySelectorAll("details").forEach((d, i) => { d.open = !!abertos[i]; });
+}
+
+const dica = $("dica");
+function mostrarDica(x, y, titulo, linhas) {
+  dica.replaceChildren(el("strong", {}, titulo), ...linhas.map(l => el("div", {}, el("span", {}, l))));
+  dica.hidden = false;
+  const r = dica.getBoundingClientRect();
+  dica.style.left = Math.max(8, Math.min(x + 12, innerWidth - r.width - 8)) + "px";
+  dica.style.top = (y - r.height - 12 < 8 ? y + 16 : y - r.height - 12) + "px";
+}
+const esconderDica = () => { dica.hidden = true; };
+function ligarDica(no, titulo, linhas) {
+  no.addEventListener("pointermove", e => mostrarDica(e.clientX, e.clientY, titulo, linhas));
+  no.addEventListener("pointerleave", esconderDica);
+}
+
+// barras deitadas: nome acima, valor na ponta de cada barra
+function barras(alvo, { linhas, formato, rotulo, teto }) {
+  const L = Math.max(240, alvo.clientWidth), dir = 74;
+  const maior = teto || Math.max(1, ...linhas.flatMap(l => l.barras.map(b => b.valor || 0)));
+  const s = svg("svg", { role: "img", "aria-label": `${rotulo}. Os números estão na tabela abaixo.` });
+  let y = 0;
+  for (const l of linhas) {
+    const g = svg("g"), grossura = l.barras.length > 1 ? 12 : 14, passo = grossura + 3, altura = 22 + l.barras.length * passo + 10;
+    g.append(svg("rect", { x: 0, y, width: L, height: altura, fill: "transparent" }), svg("text", { x: 0, y: y + 14, class: "nome" }, l.nome));
+    l.barras.forEach((b, i) => {
+      const w = (b.valor || 0) / maior * (L - dir), yb = y + 22 + i * passo, r = Math.min(4, w);
+      if (w > 0) g.append(svg("path", { fill: b.cor, d: `M0 ${yb}h${w - r}q${r} 0 ${r} ${r}v${grossura - 2 * r}q0 ${r} ${-r} ${r}h${-(w - r)}z` }));
+      g.append(svg("text", { x: w ? w + 6 : 0, y: yb + grossura / 2 + 4, class: b.valor == null ? "" : "forte" }, formato(b.valor)));
+    });
+    ligarDica(g, l.nome, l.dica);
+    s.append(g);
+    y += altura;
+  }
+  s.setAttribute("viewBox", `0 0 ${L} ${y}`);
+  return s;
+}
+
+function serieMensal() {
+  const meses = new Map();
+  for (const [c, setor, entrou, saiu] of D.serie) {
+    const bloco = c <= D.blocos[0].slice(-7) ? 0 : 1;
+    if (!doPeriodo(bloco)) continue;
+    const m = meses.get(c) || { c, entrou: 0, saiu: 0 };
+    if (doSetor(setor)) { m.entrou += entrou; m.saiu += saiu; }
+    meses.set(c, m);
+  }
+  return [...meses.values()].sort((a, b) => a.c < b.c ? -1 : 1);
+}
+// soma os contratados que passam no teste: { total, comSalario, media }
+function contratados(teste) {
+  const t = { total: 0, comSalario: 0, soma: 0 };
+  for (const [bloco, setor, nivel, total, comSalario, soma] of D.contratados) {
+    if (doPeriodo(bloco) && teste(setor, nivel)) { t.total += total; t.comSalario += comSalario; t.soma += soma; }
+  }
+  return { ...t, media: t.comSalario >= MINIMO_MEDIA ? t.soma / t.comSalario : null };
+}
+
+const adultos = D.niveis.map(n => D.censo.escolaridade_adultos.find(e => e.local === "Guapó (GO)" && e.nivel === n).pessoas);
+const totalAdultos = adultos.reduce((a, b) => a + b, 0);
+const desemprego = (recorte, local = "Guapó (GO)") => {
+  const d = D.censo.desemprego.find(x => x.local === local && x.recorte === recorte);
+  return { ...d, taxa: 100 * d.desocupados / d.forca_de_trabalho };
+};
+function estudoDosContratados() {
+  const n = D.niveis.map((_, i) => contratados((s, k) => doSetor(s) && k === i).total), total = n.reduce((a, b) => a + b, 0);
+  return { n, total, parte: n.map(v => total ? 100 * v / total : 0) };
+}
+
+function desenharResumo(serie, estudo) {
+  const entrou = serie.reduce((t, m) => t + m.entrou, 0), saiu = serie.reduce((t, m) => t + m.saiu, 0);
+  const salario = contratados(doSetor), geral = desemprego("Total");
+  const medioAdultos = 100 * (adultos[2] + adultos[3]) / totalAdultos;
+  $("recorte").textContent = `${estado.setor || "Todos os setores"}, de ${mes(serie[0].c)} a ${mes(serie.at(-1).c)}.`;
+  $("numeros").replaceChildren(...[
+    ["Saldo de empregos", sinal(entrou - saiu), `${inteiro(entrou)} contratações e ${inteiro(saiu)} desligamentos`],
+    ["Salário de entrada", reais(salario.media), "média de quem foi contratado"],
+    ["Desemprego em 2022", pct(geral.taxa), `${inteiro(geral.desocupados)} pessoas; em Goiás, ${pct(desemprego("Total", "Goiás").taxa)}`],
+    ["Com ensino médio", `${pctInteiro(medioAdultos)} e ${pctInteiro(estudo.parte[2] + estudo.parte[3])}`, "dos moradores de 18 a 64 anos e dos contratados"],
+  ].map(([t, v, n]) => el("div", { class: "cartao" }, el("dt", {}, t),
+    el("dd", { class: "valor" }, v), el("dd", { class: "nota", style: "margin:0" }, n))));
+}
+
+function desenharSaldo(serie) {
+  const alvo = $("g-saldo"), L = Math.max(240, alvo.clientWidth), esq = 34, alto = 200, topo = 12;
+  $("h-saldo").textContent = `Saldo por mês: ${estado.setor || "todos os setores"}`;
+  const saldos = serie.map(m => m.entrou - m.saiu), maior = Math.max(1, ...saldos.map(Math.abs));
+  const passo = [1, 2, 5, 10, 20, 50, 100].find(p => maior / p <= 3) || 200;
+  const cima = Math.max(passo, Math.ceil(Math.max(...saldos, 0) / passo) * passo), baixo = Math.min(-passo, Math.floor(Math.min(...saldos, 0) / passo) * passo);
+  const Y = v => topo + (cima - v) / (cima - baixo) * alto, largura = (L - esq) / serie.length;
+  const s = svg("svg", { viewBox: `0 0 ${L} ${topo + alto + 24}`, role: "img", "aria-label": "Saldo de empregos por mês. Os números estão na tabela abaixo." });
+  for (let v = baixo; v <= cima; v += passo) {
+    s.append(svg("line", { x1: esq, x2: L, y1: Y(v), y2: Y(v), stroke: v ? "var(--grade)" : "var(--eixo)", "stroke-width": v ? 1 : 1.5 }),
+      svg("text", { x: esq - 6, y: Y(v) + 4, "text-anchor": "end" }, sinal(v)));
+  }
+  const pulo = Math.ceil(60 / largura);
+  serie.forEach((m, i) => {
+    const x = esq + i * largura, w = Math.min(24, largura - 2), saldo = saldos[i], g = svg("g");
+    const h = Math.abs(Y(saldo) - Y(0)), r = Math.min(4, h, w / 2), xb = x + (largura - w) / 2, d = saldo > 0 ? -1 : 1;
+    g.append(svg("rect", { x, y: topo, width: largura, height: alto, fill: "transparent" }));
+    if (h) g.append(svg("path", { fill: saldo > 0 ? "var(--tinta)" : "var(--vermelho)",
+      d: `M${xb} ${Y(0)}v${d * (h - r)}q0 ${d * r} ${r} ${d * r}h${w - 2 * r}q${r} 0 ${r} ${-d * r}v${-d * (h - r)}z` }));
+    ligarDica(g, `${mes(m.c)}: ${sinal(saldo)}`, [`${inteiro(m.entrou)} contratações`, `${inteiro(m.saiu)} desligamentos`]);
+    s.append(g);
+    if ((serie.length - 1 - i) % pulo === 0) s.append(svg("text", { x: Math.min(x + largura / 2, L - 20), y: topo + alto + 18, "text-anchor": "middle" }, mes(m.c)));
+  });
+  trocar(alvo, legenda([["var(--tinta)", "Ganhou empregos"], ["var(--vermelho)", "Perdeu empregos"]]), s,
+    tabela("Empregos com carteira em Guapó, por mês", ["Mês", "Contratações", "Desligamentos", "Saldo"],
+      serie.map((m, i) => [mes(m.c), inteiro(m.entrou), inteiro(m.saiu), sinal(saldos[i])])));
+}
+
+function desenharSalario() {
+  const porSetor = SETORES.map(nome => ({ nome, ...contratados(s => s === nome) }))
+    .sort((a, b) => (b.media || 0) - (a.media || 0));
+  const quantos = c => `${inteiro(c.total)} contratações`;
+  trocar($("g-setor"), barras($("g-setor"), { formato: reais, rotulo: "Salário médio de entrada por setor",
+    linhas: porSetor.map(c => ({ nome: c.nome, dica: [reais(c.media), quantos(c)],
+      barras: [{ valor: c.media, cor: doSetor(c.nome) ? "var(--vermelho)" : "var(--neutro)" }] })) }),
+    tabela("Salário médio de entrada por setor", ["Setor", "Salário", "Contratações"], porSetor.map(c => [c.nome, reais(c.media), inteiro(c.total)])));
+  $("h-grau").textContent = `Por escolaridade: ${estado.setor || "todos os setores"}`;
+  const porNivel = NIVEL_CURTO.map((nome, i) => ({ nome, ...contratados((s, k) => doSetor(s) && k === i) }));
+  trocar($("g-grau"), barras($("g-grau"), { formato: reais, rotulo: "Salário médio de entrada por escolaridade",
+    linhas: porNivel.map(c => ({ nome: `${c.nome} (${quantos(c)})`, dica: [reais(c.media)], barras: [{ valor: c.media, cor: "var(--vermelho)" }] })) }),
+    tabela("Salário médio de entrada por escolaridade", ["Escolaridade", "Salário", "Contratações"], porNivel.map(c => [c.nome, reais(c.media), inteiro(c.total)])));
+}
+
+function desenharEstudo(estudo) {
+  const parte = adultos.map(v => 100 * v / totalAdultos), lugar = D.censo.local_de_trabalho;
+  $("texto-estudo").textContent = `Em 2022, ${pctInteiro(parte[0])} dos moradores de Guapó de 18 a 64 anos não tinham concluído o ensino fundamental. Entre os contratados no período, são ${pctInteiro(estudo.parte[0])}. Outro ponto: ${pctInteiro(100 * lugar["Outro município"] / lugar.Total)} dos trabalhadores da cidade trabalham em outro município.`;
+  $("h-estudo").textContent = `Escolaridade: ${estado.setor ? `contratados em ${estado.setor}` : "moradores e contratados"}`;
+  trocar($("g-estudo"), legenda([["var(--neutro)", "Moradores de 18 a 64 anos (2022)"], ["var(--vermelho)", "Contratados no período"]]),
+    barras($("g-estudo"), { formato: pctInteiro, rotulo: "Escolaridade dos moradores e dos contratados", teto: 100,
+      linhas: NIVEL_CURTO.map((nome, i) => ({ nome, dica: [`${pctInteiro(parte[i])} dos moradores de 18 a 64 anos`, `${pctInteiro(estudo.parte[i])} dos contratados`],
+        barras: [{ valor: parte[i], cor: "var(--neutro)" }, { valor: estudo.parte[i], cor: "var(--vermelho)" }] })) }),
+    tabela("Escolaridade dos moradores de 18 a 64 anos (2022) e dos contratados", ["Maior escolaridade", "Moradores", "Contratados"],
+      NIVEL_CURTO.map((nome, i) => [nome, `${inteiro(adultos[i])} (${pctInteiro(parte[i])})`, `${inteiro(estudo.n[i])} (${pctInteiro(estudo.parte[i])})`])));
+}
+
+function desenharDesemprego() {
+  const grupos = [["Total", "Todos"], ["Homens", "Homens"], ["Mulheres", "Mulheres"], ...D.niveis.map((n, i) => [n, NIVEL_CURTO[i]])]
+    .map(([recorte, nome]) => ({ nome, ...desemprego(recorte) }));
+  $("nota-desemprego").textContent = `Parcela de quem trabalha ou procura trabalho e não achou. No Censo, a taxa era de ${pct(desemprego("Total", "Goiás").taxa)} em Goiás e ${pct(desemprego("Total", "Brasil").taxa)} no Brasil.`;
+  trocar($("g-desemprego"), barras($("g-desemprego"), { formato: pct, rotulo: "Desemprego em Guapó em 2022",
+    linhas: grupos.map(g => ({ nome: g.nome, dica: [`${inteiro(g.desocupados)} de ${inteiro(g.forca_de_trabalho)} pessoas`], barras: [{ valor: g.taxa, cor: g.nome === "Todos" ? "var(--tinta)" : "var(--vermelho)" }] })) }),
+    tabela("Desemprego em Guapó em 2022", ["Grupo", "Taxa", "Sem trabalho", "Força de trabalho"], grupos.map(g => [g.nome, pct(g.taxa), inteiro(g.desocupados), inteiro(g.forca_de_trabalho)])));
+}
+
+function desenharProfissoes() {
+  const lista = D.ocupacoes.filter(o => !estado.formacao || o.formacao === estado.formacao), m = D.media;
+  const item = o => el("li", {},
+    el("div", { class: "linha" }, el("strong", {}, o.nome), el("span", { class: "selo" }, SITUACAO[o.situacao])),
+    el("ul", { class: "sinais" }, ...[
+      `${pctInteiro(o.pedidos)} das saídas a pedido`,
+      o.alta == null ? "salário sem comparação" : `salário ${o.alta < 0 ? "−" : "+"}${pct(Math.abs(o.alta))}`,
+      `saldo de ${sinal(o.saldo)}`,
+    ].map((t, i) => el("li", { class: o.sinais[i] ? "" : "nao" }, `${o.sinais[i] ? "✓" : "✗"} ${t}`))),
+    el("p", { class: "nota" }, `Entrada de ${reais(o.salario)}. ${inteiro(o.contratacoes)} contratações na região, ${inteiro(o.guapo)} em Guapó. Formação: ${FORMACAO[o.formacao]}.`));
+  const fortes = lista.filter(o => o.situacao === "forte"), resto = lista.filter(o => o.situacao !== "forte");
+  $("h-profissoes").textContent = `${fortes.length} com procura forte e ${resto.length} para observar${estado.formacao ? `: ${FORMACAO[estado.formacao]}` : ""}`;
+  const partes = [fortes.length ? el("ul", { class: "profissoes" }, ...fortes.map(item)) : el("p", {}, "Nenhuma profissão com os três sinais nesta formação.")];
+  if (resto.length) partes.push(el("details", {}, el("summary", {}, `Ver as ${resto.length} para observar`), el("ul", { class: "profissoes" }, ...resto.map(item))));
+  trocar($("profissoes"), ...partes);
+  $("regra").textContent = `Avaliamos as ${D.avaliadas} profissões com pelo menos ${inteiro(D.minimo)} contratações em 12 meses nos ${D.municipios} municípios da região metropolitana. São três sinais: mais pedidos de demissão que a média (${pctInteiro(m.pedidos)} dos desligamentos), salário de entrada subindo mais que a média (${pct(m.alta)}) e mais contratações do que desligamentos. Com os três, a procura é forte; com dois, vale observar.`;
+}
+
+function desenhar() {
+  esconderDica();
+  const serie = serieMensal(), estudo = estudoDosContratados();
+  desenharResumo(serie, estudo); desenharSaldo(serie); desenharSalario();
+  desenharEstudo(estudo); desenharDesemprego(); desenharProfissoes();
+}
+
+$("consulta").textContent = D.consulta.split("-").reverse().join("/");
+$("f-periodo").append(el("option", { value: "24" }, "24 meses"), ...[1, 0].map(i => el("option", { value: i }, intervalo(D.blocos[i]))));
+$("f-setor").append(...SETORES.map(s => el("option", {}, s)));
+for (const campo of ["periodo", "setor", "formacao"]) {
+  const s = $("f-" + campo);
+  s.value = estado[campo];
+  s.addEventListener("change", () => { estado[campo] = s.value; desenhar(); });
+}
+addEventListener("scroll", esconderDica, { passive: true });
+let largura = 0;
+new ResizeObserver(([e]) => {
+  if (Math.abs(e.contentRect.width - largura) > 1) { largura = e.contentRect.width; desenhar(); }
+}).observe(document.querySelector("main"));
+</script>
+</body>
+</html>

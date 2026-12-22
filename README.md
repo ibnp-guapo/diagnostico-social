@@ -202,6 +202,25 @@ Saídas agregadas em `dados/profissao/` e `painel/` (**LGPD:** nenhum CNPJ, nome
 
 ---
 
+## 🧰 Painel do trabalho e da qualificação
+
+Saldo de empregos com carteira, salário de entrada, escolaridade, desemprego e profissões com sinais de falta de gente:
+
+```bash
+python scripts/baixar_profissao.py        # atualiza antes o CAGED de Guapó
+python scripts/baixar_trabalho.py         # lê 24 meses do CAGED da região (cerca de 1,2 GB) e o Censo 2022
+python scripts/gerar_painel_trabalho.py   # gera painel/trabalho.html, sem rede
+```
+
+O cálculo grava `regiao_ocupacoes.csv`, `guapo_escolaridade.csv`, `forca_trabalho.json` e `fontes_trabalho.json` em `dados/profissao/`, só com totais. Ele para sem gravar se Guapó não bater com `caged_mensal_setor.csv`.
+
+- **Sinais de falta**, para profissões com pelo menos 500 contratações em 12 meses nos 21 municípios da Região Metropolitana de Goiânia: pedidos de demissão acima da média, salário de entrada subindo mais que a média e mais contratações do que desligamentos. Três sinais: **procura forte**. Dois: **observar**.
+- São **sinais, não um déficit medido**: não existe dado público de vagas abertas. Pedidos de demissão também podem indicar trabalho ruim.
+- A **formação** de cada profissão, em `scripts/curadoria_trabalho.py`, é uma leitura da IBNP. O gerador para quando aparece uma profissão sem classificação.
+- A escolaridade é a de **quem foi contratado**, comparada à dos moradores de 18 a 64 anos, porque a exigida pelas vagas não é publicada. O desemprego é do Censo 2022.
+
+---
+
 ## 📌 Épicos no GitHub
 
 - [#1 - [Epic] Monitor de Educação & Infância](https://github.com/ibnp-guapo/diagnostico-social/issues/1)

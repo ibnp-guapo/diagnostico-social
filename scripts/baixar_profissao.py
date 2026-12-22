@@ -355,7 +355,9 @@ def _comando_extrator_7z():
         caminho = shutil.which(cmd)
         if caminho:
             return lambda arq: [caminho, "x", "-so", arq]
-    tar = shutil.which("tar")
+    # no Git Bash, o tar do PATH é o GNU, que não abre .7z; o do Windows abre
+    tar_do_windows = Path(os.environ.get("SystemRoot", "")) / "System32" / "tar.exe"
+    tar = str(tar_do_windows) if tar_do_windows.is_file() else shutil.which("tar")
     if tar:
         return lambda arq: [tar, "-xOf", arq]
     raise RuntimeError(

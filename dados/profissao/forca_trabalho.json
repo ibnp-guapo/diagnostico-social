@@ -1,0 +1,281 @@
+{
+ "ano": 2022,
+ "desemprego": [
+  {
+   "local": "Brasil",
+   "recorte": "Total",
+   "forca_de_trabalho": 94007817,
+   "desocupados": 5328323
+  },
+  {
+   "local": "Brasil",
+   "recorte": "Sem instrução e fundamental incompleto",
+   "forca_de_trabalho": 20640943,
+   "desocupados": 1161731
+  },
+  {
+   "local": "Brasil",
+   "recorte": "Fundamental completo e médio incompleto",
+   "forca_de_trabalho": 15119525,
+   "desocupados": 1204836
+  },
+  {
+   "local": "Brasil",
+   "recorte": "Médio completo e superior incompleto",
+   "forca_de_trabalho": 37816256,
+   "desocupados": 2393682
+  },
+  {
+   "local": "Brasil",
+   "recorte": "Superior completo",
+   "forca_de_trabalho": 20431092,
+   "desocupados": 568074
+  },
+  {
+   "local": "Brasil",
+   "recorte": "Homens",
+   "forca_de_trabalho": 52281247,
+   "desocupados": 2281578
+  },
+  {
+   "local": "Brasil",
+   "recorte": "Mulheres",
+   "forca_de_trabalho": 41726570,
+   "desocupados": 3046745
+  },
+  {
+   "local": "Goiás",
+   "recorte": "Total",
+   "forca_de_trabalho": 3538027,
+   "desocupados": 138491
+  },
+  {
+   "local": "Goiás",
+   "recorte": "Sem instrução e fundamental incompleto",
+   "forca_de_trabalho": 835565,
+   "desocupados": 30329
+  },
+  {
+   "local": "Goiás",
+   "recorte": "Fundamental completo e médio incompleto",
+   "forca_de_trabalho": 614559,
+   "desocupados": 35693
+  },
+  {
+   "local": "Goiás",
+   "recorte": "Médio completo e superior incompleto",
+   "forca_de_trabalho": 1383296,
+   "desocupados": 57197
+  },
+  {
+   "local": "Goiás",
+   "recorte": "Superior completo",
+   "forca_de_trabalho": 704607,
+   "desocupados": 15274
+  },
+  {
+   "local": "Goiás",
+   "recorte": "Homens",
+   "forca_de_trabalho": 2009998,
+   "desocupados": 54854
+  },
+  {
+   "local": "Goiás",
+   "recorte": "Mulheres",
+   "forca_de_trabalho": 1528028,
+   "desocupados": 83637
+  },
+  {
+   "local": "Guapó (GO)",
+   "recorte": "Total",
+   "forca_de_trabalho": 8866,
+   "desocupados": 298
+  },
+  {
+   "local": "Guapó (GO)",
+   "recorte": "Sem instrução e fundamental incompleto",
+   "forca_de_trabalho": 2908,
+   "desocupados": 68
+  },
+  {
+   "local": "Guapó (GO)",
+   "recorte": "Fundamental completo e médio incompleto",
+   "forca_de_trabalho": 1637,
+   "desocupados": 57
+  },
+  {
+   "local": "Guapó (GO)",
+   "recorte": "Médio completo e superior incompleto",
+   "forca_de_trabalho": 3215,
+   "desocupados": 136
+  },
+  {
+   "local": "Guapó (GO)",
+   "recorte": "Superior completo",
+   "forca_de_trabalho": 1107,
+   "desocupados": 36
+  },
+  {
+   "local": "Guapó (GO)",
+   "recorte": "Homens",
+   "forca_de_trabalho": 5156,
+   "desocupados": 105
+  },
+  {
+   "local": "Guapó (GO)",
+   "recorte": "Mulheres",
+   "forca_de_trabalho": 3710,
+   "desocupados": 193
+  },
+  {
+   "local": "Goiânia (GO)",
+   "recorte": "Total",
+   "forca_de_trabalho": 770311,
+   "desocupados": 25549
+  },
+  {
+   "local": "Goiânia (GO)",
+   "recorte": "Sem instrução e fundamental incompleto",
+   "forca_de_trabalho": 112763,
+   "desocupados": 3973
+  },
+  {
+   "local": "Goiânia (GO)",
+   "recorte": "Fundamental completo e médio incompleto",
+   "forca_de_trabalho": 109313,
+   "desocupados": 5873
+  },
+  {
+   "local": "Goiânia (GO)",
+   "recorte": "Médio completo e superior incompleto",
+   "forca_de_trabalho": 302005,
+   "desocupados": 10951
+  },
+  {
+   "local": "Goiânia (GO)",
+   "recorte": "Superior completo",
+   "forca_de_trabalho": 246229,
+   "desocupados": 4752
+  },
+  {
+   "local": "Goiânia (GO)",
+   "recorte": "Homens",
+   "forca_de_trabalho": 409419,
+   "desocupados": 10398
+  },
+  {
+   "local": "Goiânia (GO)",
+   "recorte": "Mulheres",
+   "forca_de_trabalho": 360892,
+   "desocupados": 15150
+  }
+ ],
+ "escolaridade_adultos": [
+  {
+   "local": "Brasil",
+   "nivel": "Total",
+   "pessoas": 132042953
+  },
+  {
+   "local": "Brasil",
+   "nivel": "Sem instrução e fundamental incompleto",
+   "pessoas": 35050173
+  },
+  {
+   "local": "Brasil",
+   "nivel": "Fundamental completo e médio incompleto",
+   "pessoas": 21532980
+  },
+  {
+   "local": "Brasil",
+   "nivel": "Médio completo e superior incompleto",
+   "pessoas": 52041316
+  },
+  {
+   "local": "Brasil",
+   "nivel": "Superior completo",
+   "pessoas": 23418483
+  },
+  {
+   "local": "Goiás",
+   "nivel": "Total",
+   "pessoas": 4671497
+  },
+  {
+   "local": "Goiás",
+   "nivel": "Sem instrução e fundamental incompleto",
+   "pessoas": 1225674
+  },
+  {
+   "local": "Goiás",
+   "nivel": "Fundamental completo e médio incompleto",
+   "pessoas": 790657
+  },
+  {
+   "local": "Goiás",
+   "nivel": "Médio completo e superior incompleto",
+   "pessoas": 1836013
+  },
+  {
+   "local": "Goiás",
+   "nivel": "Superior completo",
+   "pessoas": 819153
+  },
+  {
+   "local": "Guapó (GO)",
+   "nivel": "Total",
+   "pessoas": 12656
+  },
+  {
+   "local": "Guapó (GO)",
+   "nivel": "Sem instrução e fundamental incompleto",
+   "pessoas": 4577
+  },
+  {
+   "local": "Guapó (GO)",
+   "nivel": "Fundamental completo e médio incompleto",
+   "pessoas": 2301
+  },
+  {
+   "local": "Guapó (GO)",
+   "nivel": "Médio completo e superior incompleto",
+   "pessoas": 4481
+  },
+  {
+   "local": "Guapó (GO)",
+   "nivel": "Superior completo",
+   "pessoas": 1296
+  },
+  {
+   "local": "Goiânia (GO)",
+   "nivel": "Total",
+   "pessoas": 974899
+  },
+  {
+   "local": "Goiânia (GO)",
+   "nivel": "Sem instrução e fundamental incompleto",
+   "pessoas": 156748
+  },
+  {
+   "local": "Goiânia (GO)",
+   "nivel": "Fundamental completo e médio incompleto",
+   "pessoas": 138214
+  },
+  {
+   "local": "Goiânia (GO)",
+   "nivel": "Médio completo e superior incompleto",
+   "pessoas": 399526
+  },
+  {
+   "local": "Goiânia (GO)",
+   "nivel": "Superior completo",
+   "pessoas": 280410
+  }
+ ],
+ "local_de_trabalho": {
+  "Total": 8585,
+  "Município de residência": 6103,
+  "Outro município": 2238,
+  "Mais de um município ou país": 189
+ }
+}
