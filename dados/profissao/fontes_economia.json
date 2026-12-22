@@ -1,0 +1,39 @@
+{
+  "municipio": "Guapó - GO",
+  "codigo_ibge": "5209200",
+  "data_da_consulta": "2026-12-22",
+  "base_receita": "2026-12",
+  "resumo": {
+    "total_cadastrados": 5431,
+    "ativas_total": 2118,
+    "mei_ativas": 1177,
+    "me_nao_mei_ativas": 673,
+    "epp_ativas": 45,
+    "demais_ativas": 223,
+    "mei_inaptas_suspensas": 300,
+    "mei_baixadas": 1056,
+    "bairros_padronizados_ativas": 1882
+  },
+  "fontes": [
+    {
+      "nome": "Receita Federal (CNPJ) via Minha Receita",
+      "url": "https://minhareceita.org/?municipio=5209200"
+    },
+    {
+      "nome": "IBGE — PIB dos Municípios (SIDRA 5938)",
+      "url": "https://apisidra.ibge.gov.br/values/t/5938/n6/5209200/v/37,513,517,525,6575,543/p/last%2010"
+    },
+    {
+      "nome": "IBGE — Censo 2022 População (SIDRA 9514)",
+      "url": "https://apisidra.ibge.gov.br/values/t/9514/n6/5209200/v/93/p/2022/c2/6794/c287/all/c286/113635"
+    },
+    {
+      "nome": "IBGE — PNAD Contínua Informalidade GO (SIDRA 8529)",
+      "url": "https://apisidra.ibge.gov.br/values/t/8529/n3/52/v/12466/p/last%204"
+    },
+    {
+      "nome": "IBGE — PNAD Contínua Posição na Ocupação GO (SIDRA 4097)",
+      "url": "https://apisidra.ibge.gov.br/values/t/4097/n3/52/v/4090/p/last%204/c11913/all"
+    }
+  ]
+}

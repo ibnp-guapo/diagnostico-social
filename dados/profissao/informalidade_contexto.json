@@ -1,0 +1,91 @@
+{
+  "codigo_ibge": "5209200",
+  "municipio": "Guapó - GO",
+  "data_da_consulta": "2026-12-22",
+  "base_receita": "2026-12",
+  "populacao_total": 19545,
+  "populacao_15_64": 13381,
+  "empresas_ativas": 2118,
+  "mei_ativas": 1177,
+  "participacao_mei_pct": 55.6,
+  "mei_por_1000_hab": 60.2,
+  "mei_por_1000_idade_ativa": 88.0,
+  "rais_ano_referencia": 2025,
+  "rais_vinculos_ativos": 2279,
+  "formalizados_rais_mais_mei": 3456,
+  "razao_formalizados_por_idade_ativa_pct": 25.8,
+  "mei_inaptas_suspensas": 300,
+  "mei_baixadas": 1056,
+  "taxa_inaptidao_mei_pct": 20.3,
+  "vulnerabilidade_por_setor": [
+    {
+      "grande_setor": "Serviços",
+      "mei_ativas": 579,
+      "mei_inaptas_suspensas": 126,
+      "mei_baixadas": 473,
+      "taxa_inaptidao_pct": 17.9
+    },
+    {
+      "grande_setor": "Comércio",
+      "mei_ativas": 349,
+      "mei_inaptas_suspensas": 98,
+      "mei_baixadas": 366,
+      "taxa_inaptidao_pct": 21.9
+    },
+    {
+      "grande_setor": "Construção",
+      "mei_ativas": 122,
+      "mei_inaptas_suspensas": 46,
+      "mei_baixadas": 87,
+      "taxa_inaptidao_pct": 27.4
+    },
+    {
+      "grande_setor": "Indústria",
+      "mei_ativas": 123,
+      "mei_inaptas_suspensas": 29,
+      "mei_baixadas": 123,
+      "taxa_inaptidao_pct": 19.1
+    },
+    {
+      "grande_setor": "Agropecuária",
+      "mei_ativas": 4,
+      "mei_inaptas_suspensas": 1,
+      "mei_baixadas": 7,
+      "taxa_inaptidao_pct": 20.0
+    }
+  ],
+  "pnad_goias": {
+    "abrangencia": "Goiás (referência estadual — PNAD Contínua não publica recorte municipal de Guapó)",
+    "ultimo_trimestre": "3º trimestre 2026",
+    "taxa_informalidade_pct": 35.7,
+    "serie_informalidade": [
+      {
+        "codigo_trimestre": "202504",
+        "trimestre": "4º trimestre 2025",
+        "taxa_informalidade_pct": 35.1
+      },
+      {
+        "codigo_trimestre": "202601",
+        "trimestre": "1º trimestre 2026",
+        "taxa_informalidade_pct": 34.2
+      },
+      {
+        "codigo_trimestre": "202602",
+        "trimestre": "2º trimestre 2026",
+        "taxa_informalidade_pct": 36.1
+      },
+      {
+        "codigo_trimestre": "202603",
+        "trimestre": "3º trimestre 2026",
+        "taxa_informalidade_pct": 35.7
+      }
+    ],
+    "ocupados_total_mil": 3860,
+    "conta_propria_mil": 858,
+    "conta_propria_pct": 22.2,
+    "privado_sem_carteira_mil": 585,
+    "domestico_sem_carteira_mil": 170,
+    "familiar_auxiliar_mil": 23,
+    "fonte": "IBGE, PNAD Contínua Trimestral (SIDRA 8529 e 4097 — UF Goiás)"
+  }
+}

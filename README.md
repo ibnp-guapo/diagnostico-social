@@ -182,6 +182,26 @@ Saídas agregadas em `dados/profissao/` (sem registros individuais de trabalhado
 
 ---
 
+## 🏪 Setores econômicos, densidade de MEIs e informalidade
+
+Mapeamento agregado das empresas ativas e microempreendedores individuais (MEIs) de Guapó (`5209200`) por atividade econômica (CNAE), evolução anual das aberturas, distribuição territorial por bairro, composição do PIB/VAB setorial (IBGE SIDRA `5938`) e indicadores secundários de informalidade e vulnerabilidade cadastral (Censo 2022 `9514` × RAIS × MEIs inaptos/baixados + referência estadual PNAD Contínua Goiás `8529` e `4097`):
+
+```bash
+python scripts/baixar_economia.py           # baixa Minha Receita + IBGE SIDRA e grava tabelas agregadas em dados/profissao/
+python scripts/gerar_painel_economia.py     # gera painel/economia.html, sem rede
+python -m unittest discover -s tests -v     # valida schema, conservação de totais, LGPD e painel sem rede
+```
+
+Saídas agregadas em `dados/profissao/` e `painel/` (**LGPD:** nenhum CNPJ, nome civil, CPF, telefone, e-mail ou endereço individual é armazenado):
+
+- `empresas_cnae.csv` — empresas ativas, MEIs ativos, ME/EPP/Demais e MEIs inaptos/suspensos ou baixados por grande setor e CNAE.
+- `empresas_evolucao_anual.csv` — série histórica anual de aberturas (total vs. MEI) e sobrevivência cadastral por grande setor.
+- `empresas_bairros.csv` — distribuição territorial agregada por bairro padronizado de `dados/educacao/bairros.geojson`, com densidade de MEIs por 100 endereços CNEFE.
+- `pib_guapo.csv`, `informalidade_contexto.json` e `fontes_economia.json` — PIB e VAB setorial oficial do IBGE, indicadores de formalização/vulnerabilidade e metadados das fontes.
+- `painel/economia.html` — painel estático autocontido (zero recursos externos, `default-src 'none'`) com filtros por segmento econômico, porte/MEI e busca por CNAE, mapa coroplético por bairro e exportação CSV.
+
+---
+
 ## 📌 Épicos no GitHub
 
 - [#1 - [Epic] Monitor de Educação & Infância](https://github.com/ibnp-guapo/diagnostico-social/issues/1)
